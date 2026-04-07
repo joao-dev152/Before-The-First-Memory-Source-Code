@@ -1,0 +1,599 @@
+[gd_scene format=3 uid="uid://dtcn0km63cxha"]
+
+[ext_resource type="Texture2D" uid="uid://pb1r0g2slyb3" path="res://assets/UI/UI_Flat_Frame01a.png" id="1_5oslu"]
+[ext_resource type="Script" uid="uid://dfq277iu4vcd4" path="res://scripts/inventory.gd" id="1_icm5y"]
+[ext_resource type="Texture2D" uid="uid://csek3irbnbr3n" path="res://assets/UI/UI_Flat_Banner02a.png" id="2_cxorc"]
+[ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="2_sxtrk"]
+[ext_resource type="FontFile" uid="uid://lwxvk0rx6ijs" path="res://assets/at01.ttf" id="3_brc0a"]
+[ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="4_sxtrk"]
+[ext_resource type="Theme" uid="uid://bn7hkhhnky4hp" path="res://data/action-amulet-theme.tres" id="7_dwm2s"]
+[ext_resource type="Script" uid="uid://bg1d4ny4m8xyc" path="res://classes/slot-button.gd" id="7_n7y8o"]
+[ext_resource type="Resource" uid="uid://dhs04qvy13r8" path="res://amulets/SkillAmulets/dash_amulet.tres" id="9_1g3se"]
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="9_n7y8o"]
+[ext_resource type="Resource" uid="uid://ddmta1pmv3hwn" path="res://amulets/ActionAmulets/explosion_amulet.tres" id="9_s41nd"]
+[ext_resource type="Resource" uid="uid://dmh6jucghmmqp" path="res://amulets/SinergyAmulets/static_charge_amulet.tres" id="10_1g3se"]
+[ext_resource type="Theme" uid="uid://d0gw17ljlkqnk" path="res://data/skill-amulet-theme.tres" id="10_s41nd"]
+[ext_resource type="Resource" uid="uid://dse4i2d6mp1yk" path="res://amulets/ActionAmulets/ancestral_thunder.tres" id="11_bcikf"]
+[ext_resource type="Theme" uid="uid://dboh0bf34w4q6" path="res://data/synergy-amulet-theme.tres" id="12_bcikf"]
+[ext_resource type="Script" uid="uid://bq3khrtf4w2c0" path="res://classes/build-slot-button.gd" id="15_s41nd"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_s41nd"]
+action = &"open_inventory"
+
+[sub_resource type="Shortcut" id="Shortcut_bcikf"]
+events = [SubResource("InputEventAction_s41nd")]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dwm2s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s41nd"]
+
+[node name="build-menu" type="CanvasLayer" unique_id=2083953788]
+
+[node name="Control" type="Control" parent="." unique_id=461583531]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_icm5y")
+
+[node name="menu-holder" type="MarginContainer" parent="Control" unique_id=1037350971]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="menu-holder" type="NinePatchRect" parent="Control/menu-holder" unique_id=1595807504]
+layout_mode = 2
+texture = ExtResource("1_5oslu")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="banner-holder" type="Control" parent="Control" unique_id=230354334]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+mouse_filter = 1
+
+[node name="banner" type="NinePatchRect" parent="Control/banner-holder" unique_id=1589463383]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -116.0
+offset_right = 116.0
+offset_bottom = 43.0
+grow_horizontal = 2
+texture = ExtResource("2_cxorc")
+patch_margin_left = 13
+patch_margin_top = 5
+patch_margin_right = 13
+patch_margin_bottom = 6
+
+[node name="LabeTraduction" type="Label" parent="Control/banner-holder" unique_id=840706285]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.51900005
+offset_left = -130.0
+offset_top = -8.0
+offset_right = 109.67993
+offset_bottom = 43.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_brc0a")
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_sxtrk")
+portuguese_text = "Equipamento"
+english_text = "Equipment"
+spanish_text = "Equipo"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="Labels" type="Control" parent="Control" unique_id=686935748]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="actionLabel" type="Label" parent="Control/Labels" unique_id=1972696190]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 400.0
+offset_right = 144.0
+offset_bottom = 439.0
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("9_n7y8o")
+theme_override_font_sizes/font_size = 16
+text = "Ações:"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_sxtrk")
+portuguese_text = "Ações:"
+english_text = "Actions:"
+spanish_text = "acciones:"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HabilityLabel" type="Label" parent="Control/Labels" unique_id=1220741463]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 400.0
+offset_right = 274.0
+offset_bottom = 439.0
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("9_n7y8o")
+theme_override_font_sizes/font_size = 16
+text = "Habilidades:"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_sxtrk")
+portuguese_text = "Habilidades:"
+english_text = "Skills"
+spanish_text = "Habilidades"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="SinergyLabel" type="Label" parent="Control/Labels" unique_id=1143798806]
+layout_mode = 0
+offset_left = 406.0
+offset_top = 400.0
+offset_right = 496.0
+offset_bottom = 439.0
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("9_n7y8o")
+theme_override_font_sizes/font_size = 16
+text = "Sinergias:"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_sxtrk")
+portuguese_text = "Sinergias:"
+english_text = "Synergies:"
+spanish_text = "Sinergias"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="LabelTraduction" type="Label" parent="Control/Labels" unique_id=2128404696]
+layout_mode = 0
+offset_left = 889.0
+offset_top = 439.0
+offset_right = 1028.0
+offset_bottom = 462.0
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("9_n7y8o")
+theme_override_font_sizes/font_size = 16
+text = "Artefatos Ativos"
+script = ExtResource("4_sxtrk")
+portuguese_text = "Artefatos Ativos"
+english_text = "Active Artifacts"
+spanish_text = "Artefactos activos"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="quit-holder" type="MarginContainer" parent="Control" unique_id=1011215399]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="quit-btn" type="Button" parent="Control/quit-holder" unique_id=957684455]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+shortcut = SubResource("Shortcut_bcikf")
+icon = ExtResource("2_sxtrk")
+
+[node name="collection" type="MarginContainer" parent="Control" unique_id=1114001303]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 400.0
+offset_right = -640.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/collection" unique_id=328534946]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=397340584]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ActionContainer" type="GridContainer" parent="Control/collection/HBoxContainer" unique_id=775580126]
+layout_mode = 2
+focus_mode = 2
+theme_override_constants/v_separation = 32
+columns = 2
+
+[node name="slot01" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=1295071542]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+amulet = ExtResource("9_s41nd")
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot02" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=1144973634]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+amulet = ExtResource("11_bcikf")
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot03" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=2005150529]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot04" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=1478123997]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot05" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=430041147]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot06" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=1681983166]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="VSeparator2" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=747836156]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="VSeparator5" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=2020311774]
+layout_mode = 2
+theme_override_constants/separation = 8
+theme_override_styles/separator = SubResource("StyleBoxEmpty_dwm2s")
+
+[node name="VSeparator6" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=671086089]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HabilityContainer" type="GridContainer" parent="Control/collection/HBoxContainer" unique_id=196134027]
+layout_mode = 2
+focus_mode = 2
+theme_override_constants/v_separation = 32
+columns = 2
+
+[node name="slot01" type="Button" parent="Control/collection/HBoxContainer/HabilityContainer" unique_id=634193713]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+amulet = ExtResource("9_1g3se")
+type = 1
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot02" type="Button" parent="Control/collection/HBoxContainer/HabilityContainer" unique_id=138701327]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 1
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot03" type="Button" parent="Control/collection/HBoxContainer/HabilityContainer" unique_id=2147203253]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 1
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot04" type="Button" parent="Control/collection/HBoxContainer/HabilityContainer" unique_id=1005184547]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 1
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot05" type="Button" parent="Control/collection/HBoxContainer/HabilityContainer" unique_id=1226311416]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 1
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot06" type="Button" parent="Control/collection/HBoxContainer/HabilityContainer" unique_id=1392994783]
+custom_minimum_size = Vector2(48, 60)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 1
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="VSeparator3" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=256226699]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="VSeparator7" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=1399914573]
+layout_mode = 2
+theme_override_constants/separation = 8
+theme_override_styles/separator = SubResource("StyleBoxEmpty_s41nd")
+
+[node name="VSeparator8" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=1300097262]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SinergyContainer" type="GridContainer" parent="Control/collection/HBoxContainer" unique_id=1399351091]
+layout_mode = 2
+focus_mode = 2
+columns = 4
+
+[node name="slot01" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1950748035]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+amulet = ExtResource("10_1g3se")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot02" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1744911760]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot03" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=54383509]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot04" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1215697238]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot05" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=853150869]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot06" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1961336858]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot07" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1573801165]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot08" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1465257888]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot09" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=2145798836]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot10" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=2108086054]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot11" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=1009902017]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot12" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=599497842]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="slot13" type="Button" parent="Control/collection/HBoxContainer/SinergyContainer" unique_id=756142802]
+custom_minimum_size = Vector2(60, 48)
+layout_mode = 2
+theme = ExtResource("12_bcikf")
+disabled = true
+text = "."
+script = ExtResource("7_n7y8o")
+type = 2
+metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
+
+[node name="VSeparator4" type="VSeparator" parent="Control/collection/HBoxContainer" unique_id=351567744]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Build" type="MarginContainer" parent="Control" unique_id=900147154]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 640.0
+offset_top = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 64
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Build" unique_id=1924863627]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Control/Build/VBoxContainer" unique_id=1922944016]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SynergySlot" type="Button" parent="Control/Build/VBoxContainer/HBoxContainer2" unique_id=838030732]
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("12_bcikf")
+disabled = true
+script = ExtResource("15_s41nd")
+type = 2
+metadata/_custom_type_script = "uid://bq3khrtf4w2c0"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/Build/VBoxContainer" unique_id=1682457608]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ActionSlot" type="Button" parent="Control/Build/VBoxContainer/HBoxContainer" unique_id=300964761]
+custom_minimum_size = Vector2(48, 64)
+layout_mode = 2
+theme = ExtResource("7_dwm2s")
+disabled = true
+script = ExtResource("15_s41nd")
+metadata/_custom_type_script = "uid://bq3khrtf4w2c0"
+
+[node name="SkillSlot" type="Button" parent="Control/Build/VBoxContainer/HBoxContainer" unique_id=1452878651]
+custom_minimum_size = Vector2(48, 64)
+layout_mode = 2
+theme = ExtResource("10_s41nd")
+disabled = true
+script = ExtResource("15_s41nd")
+type = 1
+metadata/_custom_type_script = "uid://bq3khrtf4w2c0"
+
+[connection signal="pressed" from="Control/quit-holder/quit-btn" to="Control" method="_on_quitbtn_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot01" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot02" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot03" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot04" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot05" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot06" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/HabilityContainer/slot01" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/HabilityContainer/slot02" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/HabilityContainer/slot03" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/HabilityContainer/slot04" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/HabilityContainer/slot05" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/HabilityContainer/slot06" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot01" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot02" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot03" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot04" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot05" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot06" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot07" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot08" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot09" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot10" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot11" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot12" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/collection/HBoxContainer/SinergyContainer/slot13" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/Build/VBoxContainer/HBoxContainer2/SynergySlot" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/Build/VBoxContainer/HBoxContainer/ActionSlot" to="Control" method="_on_slot_pressed"]
+[connection signal="pressed" from="Control/Build/VBoxContainer/HBoxContainer/SkillSlot" to="Control" method="_on_slot_pressed"]

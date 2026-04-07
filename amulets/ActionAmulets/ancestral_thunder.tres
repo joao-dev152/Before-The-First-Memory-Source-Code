@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ActionAmulet" format=3 uid="uid://dse4i2d6mp1yk"]
+
+[ext_resource type="Texture2D" uid="uid://d0rtootmljau5" path="res://assets/Amulets/Action/ancestral-thunder.png" id="1_7b28d"]
+[ext_resource type="PackedScene" uid="uid://cfwur83k0aisr" path="res://prefabs/ancestral_thunder.tscn" id="1_pj7we"]
+[ext_resource type="Script" uid="uid://bl8b5pp1dsow3" path="res://classes/ActionAmulet.gd" id="1_vlhkq"]
+
+[resource]
+script = ExtResource("1_vlhkq")
+action_scene = ExtResource("1_pj7we")
+icon = ExtResource("1_7b28d")
+min_progress = 1
+id = "ancestral_thunder"
+amulet_name = "Ancestral Thunder"
+weight = 4
+metadata/_custom_type_script = "uid://bl8b5pp1dsow3"

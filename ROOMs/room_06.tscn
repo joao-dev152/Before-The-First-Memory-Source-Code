@@ -1,0 +1,369 @@
+[gd_scene format=4 uid="uid://cvwr6082gg5ks"]
+
+[ext_resource type="Script" uid="uid://b7k6i13s1h7qo" path="res://scripts/world.gd" id="1_us13c"]
+[ext_resource type="PackedScene" uid="uid://c3ppvj8ltmn6q" path="res://data/world.tscn" id="2_15am7"]
+[ext_resource type="Script" uid="uid://c1dg5y8m4ln1k" path="res://addons/TrackVision/TrackVision2D.gd" id="3_8177a"]
+[ext_resource type="PackedScene" uid="uid://dtyvgx5orxb6g" path="res://data/resources.tscn" id="4_7idfe"]
+[ext_resource type="PackedScene" uid="uid://tdjfbm6ga3vy" path="res://actors/player.tscn" id="5_i8n4k"]
+[ext_resource type="PackedScene" uid="uid://bf5exbavakbcj" path="res://actors/the_slow_walker.tscn" id="6_efyvn"]
+[ext_resource type="PackedScene" uid="uid://cg3rg8p0rf3wy" path="res://actors/shooter_ball.tscn" id="7_15am7"]
+[ext_resource type="PackedScene" uid="uid://buty0oyqskcee" path="res://Menu/ui.tscn" id="7_itmtd"]
+[ext_resource type="PackedScene" uid="uid://cqoj6sfbqp7f7" path="res://actors/yellow_shooter_ball.tscn" id="8_8177a"]
+[ext_resource type="PackedScene" uid="uid://nnxs0d051wgj" path="res://Menu/pause.tscn" id="9_7idfe"]
+[ext_resource type="PackedScene" uid="uid://dtcn0km63cxha" path="res://Menu/build_menu.tscn" id="11_i8n4k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcsb2"]
+size = Vector2(40, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1bl1"]
+size = Vector2(40, 20)
+
+[node name="room" type="Node2D" unique_id=2067472914 node_paths=PackedStringArray("player")]
+script = ExtResource("1_us13c")
+max_progress = 1
+must_clear = true
+weight = 5
+player = NodePath("y-sort/player")
+
+[node name="world" parent="." unique_id=1496120770 instance=ExtResource("2_15am7")]
+tile_map_data = PackedByteArray("AADz//j/AAACAAYAAADz//n/AAACAAYAAADz//r/AAACAAYAAADz//v/AAACAAYAAADz//z/AAACAAYAAADz//3/AAACAAYAAADz//7/AAACAAYAAADz////AAACAAYAAADz/wAAAAACAAYAAADz/wEAAAACAAYAAADz/wIAAAACAAYAAADz/wMAAAACAAYAAADz/wQAAAACAAYAAADz/wUAAAACAAYAAADz/wYAAAACAAYAAADz/wcAAAACAAYAAADz/wgAAAACAAYAAADz/wkAAAACAAcAAAD0//j/AAACAAYAAAD0//n/AAACAAYAAAD0//r/AAACAAYAAAD0//v/AAACAAYAAAD0//z/AAACAAYAAAD0//3/AAACAAYAAAD0//7/AAACAAYAAAD0////AAACAAYAAAD0/wAAAAACAAYAAAD0/wEAAAACAAYAAAD0/wIAAAACAAYAAAD0/wMAAAACAAYAAAD0/wQAAAACAAYAAAD0/wUAAAACAAYAAAD0/wYAAAACAAYAAAD0/wcAAAACAAYAAAD0/wgAAAACAAYAAAD0/wkAAAACAAcAAAD1//j/AAACAAYAAAD1//n/AAACAAYAAAD1//r/AAACAAYAAAD1//v/AAACAAYAAAD1//z/AAACAAYAAAD1//3/AAACAAYAAAD1//7/AAACAAYAAAD1////AAACAAYAAAD1/wAAAAACAAYAAAD1/wEAAAACAAYAAAD1/wIAAAACAAYAAAD1/wMAAAACAAYAAAD1/wQAAAACAAYAAAD1/wUAAAACAAYAAAD1/wYAAAACAAYAAAD1/wcAAAACAAYAAAD1/wgAAAACAAYAAAD1/wkAAAACAAcAAAD2//j/AAACAAYAAAD2//n/AAACAAYAAAD2//r/AAACAAYAAAD2//v/AAACAAYAAAD2//z/AAACAAYAAAD2//3/AAAEAAUAAAD2//7/AAADAAYAAAD2////AAADAAYAAAD2/wAAAAADAAYAAAD2/wEAAAADAAYAAAD2/wIAAAADAAYAAAD2/wMAAAAEAAYAAAD2/wQAAAACAAYAAAD2/wUAAAACAAYAAAD2/wYAAAACAAYAAAD2/wcAAAACAAYAAAD2/wgAAAACAAYAAAD2/wkAAAACAAcAAAD3//j/AAACAAYAAAD3//n/AAACAAYAAAD3//r/AAACAAYAAAD3//v/AAACAAYAAAD3//z/AAACAAYAAAD3//3/AAACAAcAAAD3//7/AAAJAAcAAAD3////AAAJAAcAAAD3/wAAAAAJAAcAAAD3/wEAAAAJAAcAAAD3/wIAAAAJAAcAAAD3/wMAAAACAAUAAAD3/wQAAAACAAYAAAD3/wUAAAACAAYAAAD3/wYAAAACAAYAAAD3/wcAAAACAAYAAAD3/wgAAAACAAYAAAD3/wkAAAACAAcAAAD4//j/AAACAAYAAAD4//n/AAACAAYAAAD4//r/AAACAAYAAAD4//v/AAACAAYAAAD4//z/AAACAAYAAAD4//3/AAACAAcAAAD4//7/AAAJAAcAAAD4////AAAJAAcAAAD4/wAAAAAJAAcAAAD4/wEAAAAJAAcAAAD4/wIAAAAJAAcAAAD4/wMAAAACAAUAAAD4/wQAAAACAAYAAAD4/wUAAAACAAYAAAD4/wYAAAACAAYAAAD4/wcAAAACAAYAAAD4/wgAAAACAAYAAAD4/wkAAAACAAcAAAD5//j/AAACAAYAAAD5//n/AAACAAYAAAD5//r/AAACAAYAAAD5//v/AAACAAYAAAD5//z/AAACAAYAAAD5//3/AAACAAcAAAD5//7/AAAJAAcAAAD5////AAAJAAcAAAD5/wAAAAAJAAcAAAD5/wEAAAAJAAcAAAD5/wIAAAAJAAcAAAD5/wMAAAACAAUAAAD5/wQAAAACAAYAAAD5/wUAAAACAAYAAAD5/wYAAAACAAYAAAD5/wcAAAACAAYAAAD5/wgAAAACAAYAAAD5/wkAAAACAAcAAAD6//j/AAACAAYAAAD6//n/AAACAAYAAAD6//r/AAACAAYAAAD6//v/AAACAAYAAAD6//z/AAACAAYAAAD6//3/AAACAAcAAAD6//7/AAAJAAcAAAD6////AAAJAAcAAAD6/wAAAAAJAAcAAAD6/wEAAAAJAAcAAAD6/wIAAAAJAAcAAAD6/wMAAAACAAUAAAD6/wQAAAACAAYAAAD6/wUAAAACAAYAAAD6/wYAAAACAAYAAAD6/wcAAAACAAYAAAD6/wgAAAACAAYAAAD6/wkAAAAFAAUAAAD7//j/AAACAAYAAAD7//n/AAACAAYAAAD7//r/AAACAAYAAAD7//v/AAACAAYAAAD7//z/AAACAAYAAAD7//3/AAACAAcAAAD7//7/AAAJAAcAAAD7////AAAJAAcAAAD7/wAAAAAJAAcAAAD7/wEAAAAJAAcAAAD7/wIAAAAJAAcAAAD7/wMAAAACAAUAAAD7/wQAAAACAAYAAAD7/wUAAAACAAYAAAD7/wYAAAACAAIAAAD7/wcAAAACAAIAAAD7/wgAAAACAAIAAAD7/wkAAAACAAYAAAD8//j/AAAEAAYAAAD8//n/AAACAAYAAAD8//r/AAACAAYAAAD8//v/AAACAAYAAAD8//z/AAACAAYAAAD8//3/AAACAAcAAAD8//7/AAAJAAcAAAD8////AAAJAAcAAAD8/wAAAAAJAAcAAAD8/wEAAAAJAAcAAAD8/wIAAAAJAAcAAAD8/wMAAAADAAUAAAD8/wQAAAADAAYAAAD8/wUAAAAEAAYAAAD8/wYAAAACAAIAAAD8/wcAAAACAAIAAAD8/wgAAAACAAIAAAD8/wkAAAACAAIAAAD9//j/AAACAAUAAAD9//n/AAACAAYAAAD9//r/AAACAAYAAAD9//v/AAACAAYAAAD9//z/AAAEAAUAAAD9//3/AAADAAcAAAD9//7/AAAJAAcAAAD9////AAAJAAcAAAD9/wAAAAAJAAcAAAD9/wEAAAAJAAcAAAD9/wIAAAAJAAcAAAD9/wMAAAAEAAcAAAD9/wQAAAAEAAcAAAD9/wUAAAACAAUAAAD9/wYAAAACAAIAAAD9/wcAAAACAAIAAAD9/wgAAAACAAIAAAD9/wkAAAAEAAUAAAD+//j/AAACAAUAAAD+//n/AAACAAYAAAD+//r/AAACAAYAAAD+//v/AAACAAYAAAD+//z/AAACAAcAAAD+//3/AAAJAAcAAAD+//7/AAAJAAcAAAD+////AAAJAAcAAAD+/wAAAAAJAAcAAAD+/wEAAAAJAAcAAAD+/wIAAAAJAAcAAAD+/wMAAAAEAAcAAAD+/wQAAAAEAAcAAAD+/wUAAAACAAUAAAD+/wYAAAACAAIAAAD+/wcAAAACAAIAAAD+/wgAAAACAAIAAAD+/wkAAAACAAcAAAD///j/AAACAAUAAAD///n/AAACAAYAAAD///r/AAACAAYAAAD///v/AAACAAYAAAD///z/AAACAAcAAAD///3/AAAJAAcAAAD///7/AAAJAAcAAAD/////AAAJAAcAAAD//wAAAAAJAAcAAAD//wEAAAAJAAcAAAD//wIAAAAJAAcAAAD//wMAAAAEAAcAAAD//wQAAAAEAAcAAAD//wUAAAACAAUAAAD//wYAAAACAAIAAAD//wcAAAACAAIAAAD//wgAAAACAAIAAAD//wkAAAACAAcAAAAAAPj/AAACAAUAAAAAAPn/AAACAAYAAAAAAPr/AAACAAYAAAAAAPv/AAACAAYAAAAAAPz/AAACAAcAAAAAAP3/AAAJAAcAAAAAAP7/AAAJAAcAAAAAAP//AAAJAAcAAAAAAAAAAAAJAAcAAAAAAAEAAAAJAAcAAAAAAAIAAAAJAAcAAAAAAAMAAAAEAAcAAAAAAAQAAAAEAAcAAAAAAAUAAAACAAUAAAAAAAYAAAACAAIAAAAAAAcAAAACAAIAAAAAAAgAAAACAAIAAAAAAAkAAAACAAcAAAABAPj/AAACAAUAAAABAPn/AAACAAYAAAABAPr/AAACAAYAAAABAPv/AAACAAYAAAABAPz/AAACAAcAAAABAP3/AAAJAAcAAAABAP7/AAAJAAcAAAABAP//AAAJAAcAAAABAAAAAAAJAAcAAAABAAEAAAAJAAcAAAABAAIAAAAJAAcAAAABAAMAAAABAAUAAAABAAQAAAABAAYAAAABAAUAAAAFAAYAAAABAAYAAAACAAIAAAABAAcAAAACAAIAAAABAAgAAAACAAIAAAABAAkAAAACAAcAAAACAPj/AAACAAUAAAACAPn/AAACAAYAAAACAPr/AAACAAYAAAACAPv/AAACAAYAAAACAPz/AAACAAcAAAACAP3/AAAJAAcAAAACAP7/AAAJAAcAAAACAP//AAAJAAcAAAACAAEAAAAJAAcAAAACAAIAAAAJAAcAAAACAAMAAAACAAUAAAACAAQAAAACAAYAAAACAAUAAAACAAYAAAACAAYAAAACAAYAAAACAAcAAAACAAYAAAACAAgAAAACAAYAAAACAAkAAAACAAcAAAADAPj/AAACAAUAAAADAPn/AAACAAYAAAADAPr/AAACAAYAAAADAPv/AAACAAYAAAADAPz/AAACAAcAAAADAP3/AAAJAAcAAAADAP7/AAAJAAcAAAADAP//AAAJAAcAAAADAAAAAAAJAAcAAAADAAEAAAAJAAcAAAADAAIAAAAJAAcAAAADAAMAAAACAAUAAAADAAQAAAACAAYAAAADAAUAAAACAAYAAAADAAYAAAACAAYAAAADAAcAAAACAAYAAAADAAgAAAACAAYAAAADAAkAAAACAAcAAAAEAPj/AAAFAAYAAAAEAPn/AAACAAYAAAAEAPr/AAACAAYAAAAEAPv/AAACAAYAAAAEAPz/AAAFAAUAAAAEAP3/AAABAAYAAAAEAP7/AAABAAcAAAAEAP//AAAJAAcAAAAEAAAAAAAJAAcAAAAEAAEAAAAJAAcAAAAEAAIAAAAJAAcAAAAEAAMAAAACAAUAAAAEAAQAAAACAAYAAAAEAAUAAAACAAYAAAAEAAYAAAACAAYAAAAEAAcAAAACAAYAAAAEAAgAAAACAAYAAAAEAAkAAAACAAcAAAAFAPj/AAACAAYAAAAFAPn/AAACAAYAAAAFAPr/AAACAAYAAAAFAPv/AAACAAYAAAAFAPz/AAACAAYAAAAFAP3/AAACAAYAAAAFAP7/AAACAAcAAAAFAP//AAAJAAcAAAAFAAAAAAAJAAcAAAAFAAEAAAAJAAcAAAAFAAIAAAAJAAcAAAAFAAMAAAACAAUAAAAFAAQAAAACAAYAAAAFAAUAAAACAAYAAAAFAAYAAAACAAYAAAAFAAcAAAACAAYAAAAFAAgAAAACAAYAAAAFAAkAAAACAAcAAAAGAPj/AAACAAYAAAAGAPn/AAACAAYAAAAGAPr/AAACAAYAAAAGAPv/AAACAAYAAAAGAPz/AAACAAYAAAAGAP3/AAACAAYAAAAGAP7/AAACAAcAAAAGAP//AAAJAAcAAAAGAAAAAAAJAAcAAAAGAAEAAAAJAAcAAAAGAAIAAAAJAAcAAAAGAAMAAAACAAUAAAAGAAQAAAACAAYAAAAGAAUAAAACAAYAAAAGAAYAAAACAAYAAAAGAAcAAAACAAYAAAAGAAgAAAACAAYAAAAGAAkAAAACAAcAAAAHAPj/AAACAAYAAAAHAPn/AAACAAYAAAAHAPr/AAACAAYAAAAHAPv/AAACAAYAAAAHAPz/AAACAAYAAAAHAP3/AAACAAYAAAAHAP7/AAAFAAUAAAAHAP//AAABAAYAAAAHAAAAAAABAAYAAAAHAAEAAAABAAYAAAAHAAIAAAABAAYAAAAHAAMAAAAFAAYAAAAHAAQAAAACAAYAAAAHAAUAAAACAAYAAAAHAAYAAAACAAYAAAAHAAcAAAACAAYAAAAHAAgAAAACAAYAAAAHAAkAAAACAAcAAAAIAPj/AAACAAYAAAAIAPn/AAACAAYAAAAIAPr/AAACAAYAAAAIAPv/AAACAAYAAAAIAPz/AAACAAYAAAAIAP3/AAACAAYAAAAIAP7/AAACAAYAAAAIAP//AAACAAYAAAAIAAAAAAACAAYAAAAIAAEAAAACAAYAAAAIAAIAAAACAAYAAAAIAAMAAAACAAYAAAAIAAQAAAACAAYAAAAIAAUAAAACAAYAAAAIAAYAAAACAAYAAAAIAAcAAAACAAYAAAAIAAgAAAACAAYAAAAIAAkAAAACAAcAAAAJAPj/AAACAAYAAAAJAPn/AAACAAYAAAAJAPr/AAACAAYAAAAJAPv/AAACAAYAAAAJAPz/AAACAAYAAAAJAP3/AAACAAYAAAAJAP7/AAACAAYAAAAJAP//AAACAAYAAAAJAAAAAAACAAYAAAAJAAEAAAACAAYAAAAJAAIAAAACAAYAAAAJAAMAAAACAAYAAAAJAAQAAAACAAYAAAAJAAUAAAACAAYAAAAJAAYAAAACAAYAAAAJAAcAAAACAAYAAAAJAAgAAAACAAYAAAAJAAkAAAACAAcAAAAKAPj/AAACAAYAAAAKAPn/AAACAAYAAAAKAPr/AAACAAYAAAAKAPv/AAACAAYAAAAKAPz/AAACAAYAAAAKAP3/AAACAAYAAAAKAP7/AAACAAYAAAAKAP//AAACAAYAAAAKAAAAAAACAAYAAAAKAAEAAAACAAYAAAAKAAIAAAACAAYAAAAKAAMAAAACAAYAAAAKAAQAAAACAAYAAAAKAAUAAAACAAYAAAAKAAYAAAACAAYAAAAKAAcAAAACAAYAAAAKAAgAAAACAAYAAAAKAAkAAAACAAcAAAALAPj/AAACAAYAAAALAPn/AAACAAYAAAALAPr/AAACAAYAAAALAPv/AAACAAYAAAALAPz/AAACAAYAAAALAP3/AAACAAYAAAALAP7/AAACAAYAAAALAP//AAACAAYAAAALAAAAAAACAAYAAAALAAEAAAACAAYAAAALAAIAAAACAAYAAAALAAMAAAACAAYAAAALAAQAAAACAAYAAAALAAUAAAACAAYAAAALAAYAAAACAAYAAAALAAcAAAACAAYAAAALAAgAAAACAAYAAAALAAkAAAACAAcAAAAMAPj/AAACAAYAAAAMAPn/AAACAAYAAAAMAPr/AAACAAYAAAAMAPv/AAACAAYAAAAMAPz/AAACAAYAAAAMAP3/AAACAAYAAAAMAP7/AAAJAAUAAAAMAP//AAADAAYAAAAMAAAAAAADAAYAAAAMAAEAAAADAAYAAAAMAAIAAAADAAYAAAAMAAMAAAAEAAYAAAAMAAQAAAACAAYAAAAMAAUAAAACAAYAAAAMAAYAAAACAAYAAAAMAAcAAAACAAYAAAAMAAgAAAACAAYAAAAMAAkAAAACAAcAAAANAPj/AAACAAYAAAANAPn/AAACAAYAAAANAPr/AAACAAYAAAANAPv/AAACAAYAAAANAPz/AAACAAYAAAANAP3/AAACAAYAAAANAP7/AAACAAcAAAANAP//AAAJAAcAAAANAAAAAAAJAAcAAAANAAEAAAAJAAcAAAANAAIAAAAJAAcAAAANAAMAAAACAAUAAAANAAQAAAACAAYAAAANAAUAAAACAAYAAAANAAYAAAACAAYAAAANAAcAAAACAAYAAAANAAgAAAACAAYAAAANAAkAAAACAAcAAAAOAPj/AAACAAYAAAAOAPn/AAACAAYAAAAOAPr/AAACAAYAAAAOAPv/AAACAAYAAAAOAPz/AAACAAYAAAAOAP3/AAACAAYAAAAOAP7/AAACAAcAAAAOAP//AAAJAAcAAAAOAAAAAAAJAAcAAAAOAAEAAAAJAAcAAAAOAAIAAAAJAAcAAAAOAAMAAAACAAUAAAAOAAQAAAACAAYAAAAOAAUAAAACAAYAAAAOAAYAAAACAAYAAAAOAAcAAAACAAYAAAAOAAgAAAACAAYAAAAOAAkAAAACAAcAAAAPAPj/AAACAAYAAAAPAPn/AAACAAYAAAAPAPr/AAACAAYAAAAPAPv/AAACAAYAAAAPAPz/AAACAAYAAAAPAP3/AAACAAYAAAAPAP7/AAACAAcAAAAPAP//AAAJAAcAAAAPAAAAAAAJAAcAAAAPAAEAAAAJAAcAAAAPAAIAAAAJAAcAAAAPAAMAAAADAAUAAAAPAAQAAAADAAYAAAAPAAUAAAADAAYAAAAPAAYAAAADAAYAAAAPAAcAAAADAAYAAAAPAAgAAAADAAYAAAAPAAkAAAADAAcAAADy//j/AAACAAYAAADy//n/AAACAAYAAADy//r/AAACAAYAAADy//v/AAACAAYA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AADw/wcAAAABAAYAAADw/wgAAAABAAYAAADw/wkAAAABAAcAAADw/woAAAAEAAcAAADw/wsAAAAEAAcAAADw/wwAAAAEAAcAAAD+/wwAAAAEAAcAAAD//wwAAAAEAAcAAAAAAAwAAAAEAAcAAAABAAwAAAAEAAcAAAACAAwAAAAEAAcAAAADAAwAAAAEAAcAAAAEAAwAAAAEAAcAAAAFAAwAAAAEAAcAAAAGAAwAAAAEAAcAAAAHAAwAAAAEAAcAAAAIAAwAAAAEAAcAAAAJAAwAAAAEAAcAAAAKAAwAAAAEAAcAAAALAAwAAAAEAAcAAAAMAAwAAAAEAAcAAAANAAwAAAAEAAcAAAAOAAwAAAAEAAcAAAAPAAwAAAAEAAcAAAAQAAwAAAAEAAcAAAARAAwAAAAEAAcAAAASAAwAAAAEAAcAAADv//X/AAAEAAcAAADv//b/AAAEAAcAAADv//f/AAAEAAcAAADv//j/AAAEAAcAAADv//n/AAAEAAcAAADv//r/AAAEAAcAAADv//v/AAAEAAcAAADv//z/AAAEAAcAAADv//3/AAAEAAcAAADw//X/AAAEAAcAAADw//b/AAABAAUAAADw//f/AAABAAYAAADw//j/AAABAAYAAADw//n/AAABAAYAAADw//r/AAABAAYAAADw//v/AAABAAYAAADw//z/AAABAAYAAADw//3/AAABAAcAAADx//X/AAAEAAcAAADx//b/AAACAAUAAADy//X/AAAEAAcAAADy//b/AAACAAUAAADz//X/AAAEAAcAAADz//b/AAACAAUAAAD0//X/AAAEAAcAAAD0//b/AAACAAUAAAD1//X/AAAEAAcAAAD1//b/AAACAAUAAAD2//X/AAAEAAcAAAD2//b/AAACAAUAAAD3//X/AAAEAAcAAAD3//b/AAACAAUAAAD4//X/AAAEAAcAAAD4//b/AAACAAUAAAD5//X/AAAEAAcAAAD5//b/AAACAAUAAAD6//X/AAAEAAcAAAD6//b/AAACAAUAAAD7//X/AAAEAAcAAAD7//b/AAACAAUAAAD8//X/AAAEAAcAAAD8//b/AAADAAUAAAD9//X/AAAEAAcAAAD9//b/AAAEAAcAAAD+//X/AAAEAAcAAAD+//b/AAAEAAcAAAD///X/AAAEAAcAAAD///b/AAAEAAcAAAAAAPX/AAAEAAcAAAAAAPb/AAAEAAcAAAABAPX/AAAEAAcAAAABAPb/AAAEAAcAAAACAPX/AAAEAAcAAAACAPb/AAAEAAcAAAADAPX/AAAEAAcAAAADAPb/AAAEAAcAAAAEAPX/AAAEAAcAAAAEAPb/AAABAAUAAAAFAPX/AAAEAAcAAAAFAPb/AAACAAUAAAAGAPX/AAAEAAcAAAAGAPb/AAACAAUAAAAHAPX/AAAEAAcAAAAHAPb/AAACAAUAAAAIAPX/AAAEAAcAAAAIAPb/AAACAAUAAAAJAPX/AAAEAAcAAAAJAPb/AAACAAUAAAAKAPX/AAAEAAcAAAAKAPb/AAACAAUAAAALAPX/AAAEAAcAAAALAPb/AAACAAUAAAAMAPX/AAAEAAcAAAAMAPb/AAACAAUAAAANAPX/AAAEAAcAAAANAPb/AAACAAUAAAAOAPX/AAAEAAcAAAAOAPb/AAACAAUAAAAPAPX/AAAEAAcAAAAPAPb/AAACAAUAAAAQAPX/AAAEAAcAAAAQAPb/AAADAAUAAAARAPX/AAAEAAcAAAARAPb/AAAEAAcAAAASAPX/AAAEAAcAAAASAPb/AAAEAAcAAAACAAAAAAAJAAcAAADv/w0AAAAOAAcAAADw/w0AAAAOAAcAAADx/w0AAAAOAAcAAADy/w0AAAAOAAcAAADz/w0AAAAOAAcAAAD0/w0AAAAOAAcAAAD1/w0AAAAOAAcAAAD2/w0AAAAOAAcAAAD3/w0AAAAOAAcAAAD4/w0AAAAOAAcAAAD5/w0AAAAOAAcAAAD6/w0AAAAOAAcAAAD7/w0AAAAOAAcAAAD8/w0AAAAOAAcAAAD9/w0AAAAOAAcAAAD+/w0AAAAOAAcAAAD//w0AAAAOAAcAAAAAAA0AAAAOAAcAAAABAA0AAAAOAAcAAAACAA0AAAAOAAcAAAADAA0AAAAOAAcAAAAEAA0AAAAOAAcAAAAFAA0AAAAOAAcAAAAGAA0AAAAOAAcAAAAHAA0AAAAOAAcAAAAIAA0AAAAOAAcAAAAJAA0AAAAOAAcAAAAKAA0AAAAOAAcAAAALAA0AAAAOAAcAAAAMAA0AAAAOAAcAAAANAA0AAAAOAAcAAAAOAA0AAAAOAAcAAAAPAA0AAAAOAAcAAAAQAA0AAAAOAAcAAAARAA0AAAAOAAcAAAASAA0AAAAOAAcAAAATAA0AAAAOAAcAAAATAAwAAAAOAAcAAAATAAsAAAAOAAcAAAATAAoAAAAOAAcAAAATAAkAAAAOAAcAAAATAAgAAAAOAAcAAAATAAcAAAAOAAcAAAATAAYAAAAOAAcAAAATAAUAAAAOAAcAAAATAAQAAAAOAAcAAAATAAMAAAAOAAcAAAATAAIAAAAOAAcAAAATAAEAAAAOAAcAAAATAAAAAAAOAAcAAAATAP//AAAOAAcAAAATAP7/AAAOAAcAAAATAP3/AAAOAAcAAAATAPz/AAAOAAcAAAATAPv/AAAOAAcAAAATAPr/AAAOAAcAAAATAPn/AAAOAAcAAAATAPj/AAAOAAcAAAATAPf/AAAOAAcAAAATAPb/AAAOAAcAAAATAPX/AAAOAAcAAAATAPT/AAAOAAcAAAASAPT/AAAOAAcAAAARAPT/AAAOAAcAAAAQAPT/AAAOAAcAAAAPAPT/AAAOAAcAAAAOAPT/AAAOAAcAAAANAPT/AAAOAAcAAAAMAPT/AAAOAAcAAAALAPT/AAAOAAcAAAAKAPT/AAAOAAcAAAAJAPT/AAAOAAcAAAAIAPT/AAAOAAcAAAAHAPT/AAAOAAcAAAAGAPT/AAAOAAcAAAAFAPT/AAAOAAcAAAAEAPT/AAAOAAcAAAADAPT/AAAOAAcAAAACAPT/AAAOAAcAAAABAPT/AAAOAAcAAAAAAPT/AAAOAAcAAAD///T/AAAOAAcAAAD+//T/AAAOAAcAAAD9//T/AAAOAAcAAAD8//T/AAAOAAcAAAD7//T/AAAOAAcAAAD6//T/AAAOAAcAAAD5//T/AAAOAAcAAAD4//T/AAAOAAcAAAD3//T/AAAOAAcAAAD2//T/AAAOAAcAAAD1//T/AAAOAAcAAAD0//T/AAAOAAcAAADz//T/AAAOAAcAAADy//T/AAAOAAcAAADx//T/AAAOAAcAAADw//T/AAAOAAcAAADv//T/AAAOAAcAAADu//T/AAAOAAcAAADu//X/AAAOAAcAAADu//b/AAAOAAcAAADu//f/AAAOAAcAAADu//j/AAAOAAcAAADu//n/AAAOAAcAAADu//r/AAAOAAcAAADu//v/AAAOAAcAAADu//z/AAAOAAcAAADu//3/AAAOAAcAAADu//7/AAAOAAcAAADu////AAAOAAcAAADu/wAAAAAOAAcAAADu/wEAAAAOAAcAAADu/wIAAAAOAAcAAADu/wMAAAAOAAcAAADu/wQAAAAOAAcAAADu/wUAAAAOAAcAAADu/wYAAAAOAAcAAADu/wcAAAAOAAcAAADu/wgAAAAOAAcAAADu/wkAAAAOAAcAAADu/woAAAAOAAcAAADu/wsAAAAOAAcAAADu/wwAAAAOAAcAAADu/w0AAAAOAAcAAAA=")
+
+[node name="TrackVision2D" type="Camera2D" parent="." unique_id=1759636029 node_paths=PackedStringArray("target")]
+position = Vector2(-176, -103)
+zoom = Vector2(5, 5)
+limit_left = -269
+limit_top = -175
+limit_right = 304
+limit_bottom = 205
+limit_smoothed = true
+position_smoothing_enabled = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
+script = ExtResource("3_8177a")
+target = NodePath("../y-sort/player")
+metadata/_custom_type_script = "uid://c1dg5y8m4ln1k"
+
+[node name="y-sort" type="Node2D" parent="." unique_id=611007113]
+z_as_relative = false
+y_sort_enabled = true
+
+[node name="resources" parent="y-sort" unique_id=74172516 instance=ExtResource("4_7idfe")]
+tile_map_data = PackedByteArray("AAD3//v/AAABAAEAAAAHAAYAAAABAAEAAAD9/wYAAAABAAEAAAAHAPv/AAACAAMAAAAJAAEAAAACAAMAAAD+//r/AAAEAAQAAAAEAPn/AAAEAAQAAAD1/wMAAAACAAEAAAAKAAUAAAACAAEAAAABAPr/AAADAAEAAAALAPn/AAADAAEAAADy//v/AAAGAAEAAAD3/wQAAAABAAEAAAD3//f/AAABAAEAAAAOAPn/AAABAAEAAAA=")
+
+[node name="player" parent="y-sort" unique_id=653032509 instance=ExtResource("5_i8n4k")]
+position = Vector2(-176, -103)
+_move_speed = 128.0
+
+[node name="enemies" type="Node2D" parent="y-sort" unique_id=810236139]
+z_as_relative = false
+y_sort_enabled = true
+
+[node name="the-slow-walker2" parent="y-sort/enemies" unique_id=2112323681 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(156, -56)
+target = NodePath("../../player")
+
+[node name="the-slow-walker13" parent="y-sort/enemies" unique_id=641786838 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(138, -104)
+target = NodePath("../../player")
+
+[node name="the-slow-walker15" parent="y-sort/enemies" unique_id=2072412104 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(68, -75)
+target = NodePath("../../player")
+
+[node name="the-slow-walker16" parent="y-sort/enemies" unique_id=123800409 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(3, 128)
+target = NodePath("../../player")
+
+[node name="the-slow-walker17" parent="y-sort/enemies" unique_id=544620427 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-122, 127)
+target = NodePath("../../player")
+
+[node name="the-slow-walker18" parent="y-sort/enemies" unique_id=1953906477 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-217, 92)
+target = NodePath("../../player")
+
+[node name="the-slow-walker19" parent="y-sort/enemies" unique_id=1508893201 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-187, 46)
+target = NodePath("../../player")
+
+[node name="the-slow-walker20" parent="y-sort/enemies" unique_id=1240548775 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-191, -42)
+target = NodePath("../../player")
+
+[node name="the-slow-walker21" parent="y-sort/enemies" unique_id=1998492813 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-95, -106)
+target = NodePath("../../player")
+
+[node name="the-slow-walker3" parent="y-sort/enemies" unique_id=779088394 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(173, 77)
+target = NodePath("../../player")
+
+[node name="the-slow-walker4" parent="y-sort/enemies" unique_id=2132994571 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-178, -4)
+target = NodePath("../../player")
+
+[node name="the-slow-walker5" parent="y-sort/enemies" unique_id=582784816 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(101, 109)
+target = NodePath("../../player")
+
+[node name="the-slow-walker6" parent="y-sort/enemies" unique_id=770851145 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-72, -67)
+target = NodePath("../../player")
+
+[node name="the-slow-walker7" parent="y-sort/enemies" unique_id=583072416 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(153, 131)
+target = NodePath("../../player")
+
+[node name="the-slow-walker9" parent="y-sort/enemies" unique_id=656920406 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-174, 110)
+target = NodePath("../../player")
+
+[node name="the-slow-walker10" parent="y-sort/enemies" unique_id=665907874 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(-74, 114)
+target = NodePath("../../player")
+
+[node name="the-slow-walker8" parent="y-sort/enemies" unique_id=186384631 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(57, 139)
+target = NodePath("../../player")
+
+[node name="the-slow-walker11" parent="y-sort/enemies" unique_id=11485846 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(181, 2)
+target = NodePath("../../player")
+
+[node name="the-slow-walker12" parent="y-sort/enemies" unique_id=1313717066 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(205, -70)
+target = NodePath("../../player")
+
+[node name="the-slow-walker14" parent="y-sort/enemies" unique_id=172582954 node_paths=PackedStringArray("target") instance=ExtResource("6_efyvn")]
+position = Vector2(219, 100)
+target = NodePath("../../player")
+
+[node name="shooter-ball" parent="y-sort/enemies" unique_id=1776747060 instance=ExtResource("7_15am7")]
+position = Vector2(100, 136)
+
+[node name="shooter-ball2" parent="y-sort/enemies" unique_id=1718608646 instance=ExtResource("7_15am7")]
+position = Vector2(72, 119)
+
+[node name="shooter-ball3" parent="y-sort/enemies" unique_id=836246222 instance=ExtResource("7_15am7")]
+position = Vector2(40, -62)
+
+[node name="shooter-ball4" parent="y-sort/enemies" unique_id=514732512 instance=ExtResource("7_15am7")]
+position = Vector2(45, 94)
+
+[node name="shooter-ball5" parent="y-sort/enemies" unique_id=1149856384 instance=ExtResource("7_15am7")]
+position = Vector2(-173, -44)
+
+[node name="shooter-ball6" parent="y-sort/enemies" unique_id=326162519 instance=ExtResource("7_15am7")]
+position = Vector2(-134, -105)
+
+[node name="shooter-ball7" parent="y-sort/enemies" unique_id=1933915570 instance=ExtResource("7_15am7")]
+position = Vector2(132, 82)
+
+[node name="shooter-ball8" parent="y-sort/enemies" unique_id=182462480 instance=ExtResource("7_15am7")]
+position = Vector2(136, -13)
+
+[node name="shooter-ball9" parent="y-sort/enemies" unique_id=663834546 instance=ExtResource("7_15am7")]
+position = Vector2(116, -34)
+
+[node name="shooter-ball10" parent="y-sort/enemies" unique_id=1294654940 instance=ExtResource("7_15am7")]
+position = Vector2(-35, 122)
+
+[node name="shooter-ball11" parent="y-sort/enemies" unique_id=1653115251 instance=ExtResource("7_15am7")]
+position = Vector2(86, -39)
+
+[node name="shooter-ball12" parent="y-sort/enemies" unique_id=431977775 instance=ExtResource("7_15am7")]
+position = Vector2(-147, -89)
+
+[node name="shooter-ball13" parent="y-sort/enemies" unique_id=529267714 instance=ExtResource("7_15am7")]
+position = Vector2(-112, -71)
+
+[node name="shooter-ball14" parent="y-sort/enemies" unique_id=491134719 instance=ExtResource("7_15am7")]
+position = Vector2(-128, -43)
+
+[node name="shooter-ball15" parent="y-sort/enemies" unique_id=314707457 instance=ExtResource("7_15am7")]
+position = Vector2(-107, -50)
+
+[node name="shooter-ball16" parent="y-sort/enemies" unique_id=98134561 instance=ExtResource("7_15am7")]
+position = Vector2(68, 74)
+
+[node name="shooter-ball17" parent="y-sort/enemies" unique_id=1675434553 instance=ExtResource("7_15am7")]
+position = Vector2(-19, 135)
+
+[node name="shooter-ball18" parent="y-sort/enemies" unique_id=233840297 instance=ExtResource("7_15am7")]
+position = Vector2(28, 124)
+
+[node name="shooter-ball19" parent="y-sort/enemies" unique_id=1020559830 instance=ExtResource("7_15am7")]
+position = Vector2(44, 74)
+
+[node name="shooter-ball20" parent="y-sort/enemies" unique_id=1452697060 instance=ExtResource("7_15am7")]
+position = Vector2(-95, 132)
+
+[node name="shooter-ball21" parent="y-sort/enemies" unique_id=332846630 instance=ExtResource("7_15am7")]
+position = Vector2(-189, 132)
+
+[node name="shooter-ball22" parent="y-sort/enemies" unique_id=518288885 instance=ExtResource("7_15am7")]
+position = Vector2(-179, -77)
+
+[node name="shooter-ball23" parent="y-sort/enemies" unique_id=1223593484 instance=ExtResource("7_15am7")]
+position = Vector2(-7, 106)
+
+[node name="shooter-ball24" parent="y-sort/enemies" unique_id=111540843 instance=ExtResource("7_15am7")]
+position = Vector2(-102, 90)
+
+[node name="shooter-ball25" parent="y-sort/enemies" unique_id=715601873 instance=ExtResource("7_15am7")]
+position = Vector2(-25, -68)
+
+[node name="shooter-ball26" parent="y-sort/enemies" unique_id=764161162 instance=ExtResource("7_15am7")]
+position = Vector2(-197, 24)
+
+[node name="shooter-ball27" parent="y-sort/enemies" unique_id=751862798 instance=ExtResource("7_15am7")]
+position = Vector2(-104, 108)
+
+[node name="shooter-ball28" parent="y-sort/enemies" unique_id=378457894 instance=ExtResource("7_15am7")]
+position = Vector2(-85, -48)
+
+[node name="shooter-ball29" parent="y-sort/enemies" unique_id=1903196243 instance=ExtResource("7_15am7")]
+position = Vector2(-183, 81)
+
+[node name="shooter-ball30" parent="y-sort/enemies" unique_id=1737336186 instance=ExtResource("7_15am7")]
+position = Vector2(-138, 110)
+
+[node name="shooter-ball31" parent="y-sort/enemies" unique_id=1327082526 instance=ExtResource("7_15am7")]
+position = Vector2(-88, 74)
+
+[node name="shooter-ball32" parent="y-sort/enemies" unique_id=1088552739 instance=ExtResource("7_15am7")]
+position = Vector2(-56, 108)
+
+[node name="shooter-ball33" parent="y-sort/enemies" unique_id=1753999616 instance=ExtResource("7_15am7")]
+position = Vector2(-125, 83)
+
+[node name="shooter-ball34" parent="y-sort/enemies" unique_id=1795226131 instance=ExtResource("7_15am7")]
+position = Vector2(-148, -49)
+
+[node name="shooter-ball35" parent="y-sort/enemies" unique_id=1384677551 instance=ExtResource("7_15am7")]
+position = Vector2(-161, 86)
+
+[node name="shooter-ball36" parent="y-sort/enemies" unique_id=1378548768 instance=ExtResource("7_15am7")]
+position = Vector2(-169, 19)
+
+[node name="shooter-ball37" parent="y-sort/enemies" unique_id=1350378945 instance=ExtResource("7_15am7")]
+position = Vector2(-159, 47)
+
+[node name="shooter-ball38" parent="y-sort/enemies" unique_id=583184969 instance=ExtResource("7_15am7")]
+position = Vector2(-67, 74)
+
+[node name="shooter-ball39" parent="y-sort/enemies" unique_id=1053221203 instance=ExtResource("7_15am7")]
+position = Vector2(140, 53)
+
+[node name="shooter-ball40" parent="y-sort/enemies" unique_id=357304198 instance=ExtResource("7_15am7")]
+position = Vector2(135, 8)
+
+[node name="shooter-ball41" parent="y-sort/enemies" unique_id=944758701 instance=ExtResource("7_15am7")]
+position = Vector2(93, -82)
+
+[node name="shooter-ball42" parent="y-sort/enemies" unique_id=1651681519 instance=ExtResource("7_15am7")]
+position = Vector2(107, -53)
+
+[node name="shooter-ball43" parent="y-sort/enemies" unique_id=2129074332 instance=ExtResource("7_15am7")]
+position = Vector2(-91, -73)
+
+[node name="shooter-ball44" parent="y-sort/enemies" unique_id=1658993390 instance=ExtResource("7_15am7")]
+position = Vector2(111, -98)
+
+[node name="shooter-ball45" parent="y-sort/enemies" unique_id=1626478220 instance=ExtResource("7_15am7")]
+position = Vector2(188, -97)
+
+[node name="shooter-ball46" parent="y-sort/enemies" unique_id=1068204238 instance=ExtResource("7_15am7")]
+position = Vector2(187, -49)
+
+[node name="shooter-ball47" parent="y-sort/enemies" unique_id=1096380755 instance=ExtResource("7_15am7")]
+position = Vector2(159, -29)
+
+[node name="shooter-ball48" parent="y-sort/enemies" unique_id=327068619 instance=ExtResource("7_15am7")]
+position = Vector2(75, -65)
+
+[node name="shooter-ball49" parent="y-sort/enemies" unique_id=656444729 instance=ExtResource("7_15am7")]
+position = Vector2(8, -65)
+
+[node name="shooter-ball50" parent="y-sort/enemies" unique_id=1688876993 instance=ExtResource("7_15am7")]
+position = Vector2(-51, -69)
+
+[node name="shooter-ball51" parent="y-sort/enemies" unique_id=1624852298 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(81, 92)
+target = NodePath("../../player")
+
+[node name="shooter-ball52" parent="y-sort/enemies" unique_id=1498194136 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(45, 115)
+target = NodePath("../../player")
+
+[node name="shooter-ball53" parent="y-sort/enemies" unique_id=755962603 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-37, 136)
+target = NodePath("../../player")
+
+[node name="shooter-ball54" parent="y-sort/enemies" unique_id=1358106187 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-138, 140)
+target = NodePath("../../player")
+
+[node name="shooter-ball55" parent="y-sort/enemies" unique_id=127105572 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-187, 97)
+target = NodePath("../../player")
+
+[node name="shooter-ball56" parent="y-sort/enemies" unique_id=906188176 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-198, 11)
+target = NodePath("../../player")
+
+[node name="shooter-ball57" parent="y-sort/enemies" unique_id=1848826363 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-93, -74)
+target = NodePath("../../player")
+
+[node name="shooter-ball58" parent="y-sort/enemies" unique_id=2004013547 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-45, -83)
+target = NodePath("../../player")
+
+[node name="shooter-ball59" parent="y-sort/enemies" unique_id=1030105635 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(-9, -83)
+target = NodePath("../../player")
+
+[node name="shooter-ball60" parent="y-sort/enemies" unique_id=338819614 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(43, -94)
+target = NodePath("../../player")
+
+[node name="shooter-ball61" parent="y-sort/enemies" unique_id=1783210334 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(95, -61)
+target = NodePath("../../player")
+
+[node name="shooter-ball62" parent="y-sort/enemies" unique_id=765654006 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(132, -44)
+target = NodePath("../../player")
+
+[node name="shooter-ball63" parent="y-sort/enemies" unique_id=1127733665 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(163, -7)
+target = NodePath("../../player")
+
+[node name="shooter-ball64" parent="y-sort/enemies" unique_id=305075902 node_paths=PackedStringArray("target") instance=ExtResource("8_8177a")]
+position = Vector2(181, 33)
+target = NodePath("../../player")
+
+[node name="UI" parent="." unique_id=1715664164 instance=ExtResource("7_itmtd")]
+visible = false
+
+[node name="exit-barrier" type="StaticBody2D" parent="." unique_id=1092524260]
+position = Vector2(-65, 176)
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit-barrier" unique_id=1014575062]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_lcsb2")
+
+[node name="exit" type="Area2D" parent="." unique_id=1408661910]
+position = Vector2(-64, 214)
+collision_layer = 0
+
+[node name="collision" type="CollisionShape2D" parent="exit" unique_id=19081189]
+shape = SubResource("RectangleShape2D_p1bl1")
+
+[node name="pause" parent="." unique_id=390987501 instance=ExtResource("9_7idfe")]
+
+[node name="build-menu" parent="." unique_id=2083953788 instance=ExtResource("11_i8n4k")]
+
+[connection signal="body_entered" from="exit" to="." method="_on_exit_body_entered"]

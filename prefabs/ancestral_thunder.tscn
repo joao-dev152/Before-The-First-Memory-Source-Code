@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cfwur83k0aisr"]
+
+[ext_resource type="Script" uid="uid://cmw4188nusfeb" path="res://scripts/ancestral_thunder.gd" id="1_ee5ld"]
+[ext_resource type="Texture2D" uid="uid://b7befry81qq7g" path="res://assets/light resources/light2D-pixel.png" id="3_5xoic"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_padyb"]
+radius = 20.0
+
+[node name="ancestral_thunder" type="Area2D" unique_id=64448171]
+collision_layer = 64
+collision_mask = 32
+script = ExtResource("1_ee5ld")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=145132632]
+shape = SubResource("CircleShape2D_padyb")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=2121958246]
+texture = ExtResource("3_5xoic")
+texture_scale = 0.2

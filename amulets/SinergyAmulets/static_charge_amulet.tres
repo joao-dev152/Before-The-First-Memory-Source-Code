@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SynergyAmulet" format=3 uid="uid://dmh6jucghmmqp"]
+
+[ext_resource type="Script" uid="uid://gycsxccfnt3g" path="res://classes/SinergyAmulet.gd" id="1_2qx6u"]
+[ext_resource type="Texture2D" uid="uid://db1oqjafkox32" path="res://assets/Amulets/Synergy/StaticChargeAmulet.png" id="1_82gqu"]
+
+[resource]
+script = ExtResource("1_2qx6u")
+icon = ExtResource("1_82gqu")
+id = "static_charge"
+amulet_name = "Static Charge"
+weight = 5
+metadata/_custom_type_script = "uid://gycsxccfnt3g"

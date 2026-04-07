@@ -1,0 +1,64 @@
+--- DESENVOLVIMENTO E CRIAÇÃO ---
+
+Desenvolvido por: JGminidev
+
+Godot TrackVision Plugin [https://github.com/joao-dev152/Godot-TrackVision]
+	- Criado por JGminidev em Fevereiro de 2025.
+	- Licença: MIT License.
+
+Código e Programação:
+	- Lógica de jogo e sistemas desenvolvidos por JGminidev.
+
+Arte e Design:
+	- Assets de inimigos e design original por JGminidev.
+
+------------------------------------------------------------
+
+Engine:
+
+	Godot Engine
+		Copyright (c) 2014-present Godot Engine contributors
+		Licensed under the MIT License
+
+Codes & Plugins
+
+	Dialogic - por Emilio Coppola
+		Licensed under the MIT License
+
+🎵 Music & Sound
+
+	Veil of Shattered Memories – por Loudly
+
+	Ossuary 2 - Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4 – por Kevin MacLeod (incompetech.com)
+		Licensed under Creative Commons: By Attribution 4.0 License
+
+🎨 Art & Visual Assets
+
+	Character Templates Pack – por Erisesra - [https://erisesra.itch.io/character-templates-pack]
+		Licença: Uso livre para projetos comerciais e não comerciais
+
+	Fantasy Asset Pack – por Kevin's Mom's House - [https://kevins-moms-house.itch.io/fantasy]
+		Licença CC0 1.0 Universal (public domain)
+
+	Mini FX, Items & UI – por GrafxKid - [https://grafxkid.itch.io/mini-fx-items-ui]
+		Licença: Uso livre para projetos comerciais e não comerciais
+
+	RPG Icons Pack – por ZeroMatrix - [https://zeromatrix.itch.io/rpgiab-icons]
+		Licença CC BY 4.0[https://creativecommons.org/licenses/by/4.0/]
+
+	UI Essential - por Crusenho - [https://crusenho.itch.io/complete-ui-essential-pack]
+		Licença CC BY 4.0[https://creativecommons.org/licenses/by/4.0/]
+
+	Input Prompts Pixel 16× - por Kenney - [https://kenney-assets.itch.io/input-prompts-pixel-16]
+		Licença CC0 1.0 Universal
+
+	Gamepad UI / Controller Prompts Pack - por greatdocbrown - [https://greatdocbrown.itch.io/gamepad-ui]
+		Licença CCO 1.0 Universal
+
+Fonts
+
+	at01 - por GrafxKid - [https://grafxkid.itch.io/at01]
+		Licença CC0 1.0 Universal (public domain)
+
+	PixelifySans - por Stefie Justprince - [https://fonts.google.com/specimen/Pixelify+Sans?query=pixel]
+		Licença SIL Open Font License, Version 1.1[https://openfontlicense.org/open-font-license-official-text/]

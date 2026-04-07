@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dpship7o4dpho"]
+
+[ext_resource type="Script" uid="uid://b4bh0hc74uw3o" path="res://scripts/start_timeline.gd" id="1_73q2d"]
+
+[node name="start_timeline" type="Node2D" unique_id=570389108]
+script = ExtResource("1_73q2d")

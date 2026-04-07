@@ -1,0 +1,288 @@
+[gd_scene format=3 uid="uid://bf5exbavakbcj"]
+
+[ext_resource type="Script" uid="uid://dsfkx1pgatqk3" path="res://scripts/the-slow-walker.gd" id="1_71n6b"]
+[ext_resource type="Texture2D" uid="uid://dnnjuq0qqyrsq" path="res://assets/the-slow-walker.png" id="2_e04g5"]
+[ext_resource type="AudioStream" uid="uid://p2oi6l7bj0pf" path="res://assets/sfx/damage.mp3" id="3_e04g5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1e6lm"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnu8a"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_olsao"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2os6"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l8cop"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15u5h"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sff6g"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jtdh3"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp5g0"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_71n6b"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e04g5"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3wlpc"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4j01"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g43d2"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pi7qc"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yby17"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wy2rs"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v0240"]
+atlas = ExtResource("2_e04g5")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3wlpc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1e6lm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rnu8a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_olsao")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2os6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l8cop")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15u5h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sff6g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jtdh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jp5g0")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_71n6b")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_e04g5")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_3wlpc")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_m4j01")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_g43d2")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_pi7qc")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_yby17")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_wy2rs")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_v0240")
+}],
+"loop": false,
+"name": &"explode",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m4j01"]
+size = Vector2(16, 6)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_71n6b"]
+radius = 20.0
+
+[sub_resource type="Animation" id="Animation_71n6b"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("anim:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("anim:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_rnu8a"]
+resource_name = "die"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("anim:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1e6lm"]
+resource_name = "dmg"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("anim:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 0.3019608, 0, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_e04g5"]
+resource_name = "expand"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("anim:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.5, 1.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1e6lm"]
+_data = {
+&"RESET": SubResource("Animation_71n6b"),
+&"die": SubResource("Animation_rnu8a"),
+&"dmg": SubResource("Animation_1e6lm"),
+&"expand": SubResource("Animation_e04g5")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_71n6b"]
+size = Vector2(20, 12)
+
+[node name="the-slow-walker" type="CharacterBody2D" unique_id=641786838 groups=["Enemies"]]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_71n6b")
+
+[node name="anim" type="AnimatedSprite2D" parent="." unique_id=250762307]
+y_sort_enabled = true
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_3wlpc")
+animation = &"explode"
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=706725948]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_m4j01")
+
+[node name="naviagent" type="NavigationAgent2D" parent="." unique_id=832486878]
+path_postprocessing = 1
+avoidance_enabled = true
+
+[node name="navi-timer" type="Timer" parent="." unique_id=775175938]
+wait_time = 0.1
+autostart = true
+
+[node name="player-detect" type="Area2D" parent="." unique_id=1412378034]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player-detect" unique_id=933405919]
+position = Vector2(0, -4)
+shape = SubResource("CircleShape2D_71n6b")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1961134069]
+libraries/ = SubResource("AnimationLibrary_1e6lm")
+
+[node name="hurtbox" type="Area2D" parent="." unique_id=861945831]
+collision_layer = 32
+collision_mask = 64
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox" unique_id=1715078724]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_71n6b")
+
+[node name="dmg sfx" type="AudioStreamPlayer2D" parent="." unique_id=1284425643]
+stream = ExtResource("3_e04g5")
+volume_db = -20.0
+pitch_scale = 2.0
+
+[connection signal="animation_finished" from="anim" to="." method="_on_anim_animation_finished"]
+[connection signal="timeout" from="navi-timer" to="." method="_on_navitimer_timeout"]
+[connection signal="body_entered" from="player-detect" to="." method="_on_playerdetect_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="area_entered" from="hurtbox" to="." method="_on_hurtbox_area_entered"]

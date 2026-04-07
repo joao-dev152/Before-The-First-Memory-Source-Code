@@ -1,0 +1,408 @@
+[gd_scene format=3 uid="uid://cqoj6sfbqp7f7"]
+
+[ext_resource type="Script" uid="uid://dy54jerpmkt42" path="res://scripts/yellow_shooter_ball.gd" id="1_buved"]
+[ext_resource type="Texture2D" uid="uid://dsfbqec5wd2do" path="res://assets/yellow-shooter-ball/attack.png" id="1_yy6gn"]
+[ext_resource type="Texture2D" uid="uid://dr8bkpc2vdp0y" path="res://assets/yellow-shooter-ball/die.png" id="2_buved"]
+[ext_resource type="Texture2D" uid="uid://dvg2r6i04huet" path="res://assets/yellow-shooter-ball/idle.png" id="3_ol7sc"]
+[ext_resource type="Texture2D" uid="uid://2yrcbhsmli67" path="res://assets/yellow-shooter-ball/recharge.png" id="4_7prgc"]
+[ext_resource type="AudioStream" uid="uid://p2oi6l7bj0pf" path="res://assets/sfx/damage.mp3" id="6_ol7sc"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8hamd"]
+load_path = "res://.godot/imported/idle.png-80d51fa74b22375da90011e4dc4dc375.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqvim"]
+size = Vector2(8, 3)
+
+[sub_resource type="Animation" id="Animation_gdbx1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("CompressedTexture2D_8hamd")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_abg7p"]
+resource_name = "attack"
+length = 1.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_yy6gn")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [7]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.17, 0.4, 0.56666666, 0.8333333, 1, 1.28, 1.44),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 1, 3, 4, 5, 6]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_attack"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_6jmg2"]
+resource_name = "die"
+length = 4.133333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_buved")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [10]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.41, 0.82, 1.22, 1.59, 1.98, 2.4, 2.8333333, 3.26, 3.67),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(4.0666666),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_fe6yt"]
+resource_name = "idle"
+length = 1.2666667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("3_ol7sc")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.17, 0.4, 0.56666666, 0.8333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 1, 3]
+}
+
+[sub_resource type="Animation" id="Animation_hem1q"]
+resource_name = "recharge"
+length = 1.7666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_7prgc")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.17, 0.4, 0.6, 1.0333333, 1.2333333, 1.4666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 2, 1, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qjprg"]
+_data = {
+&"RESET": SubResource("Animation_gdbx1"),
+&"attack": SubResource("Animation_abg7p"),
+&"die": SubResource("Animation_6jmg2"),
+&"idle": SubResource("Animation_fe6yt"),
+&"recharge": SubResource("Animation_hem1q")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4aejh"]
+animation = &"attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ndx7s"]
+animation = &"die"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_woma4"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_erup6"]
+animation = &"recharge"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5ld72"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_p4y26"]
+advance_mode = 2
+advance_condition = &"can_attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xwrck"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4mno8"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gd53g"]
+advance_mode = 2
+advance_condition = &"is_dead"
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_lqyom"]
+states/Start/position = Vector2(177, 91)
+states/attack/node = SubResource("AnimationNodeAnimation_4aejh")
+states/attack/position = Vector2(413, 167)
+states/die/node = SubResource("AnimationNodeAnimation_ndx7s")
+states/die/position = Vector2(288, 197)
+states/idle/node = SubResource("AnimationNodeAnimation_woma4")
+states/idle/position = Vector2(288, 91)
+states/recharge/node = SubResource("AnimationNodeAnimation_erup6")
+states/recharge/position = Vector2(601, 91)
+transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_5ld72"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_p4y26"), "attack", "recharge", SubResource("AnimationNodeStateMachineTransition_xwrck"), "recharge", "idle", SubResource("AnimationNodeStateMachineTransition_4mno8"), "idle", "die", SubResource("AnimationNodeStateMachineTransition_gd53g")]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7eu7j"]
+radius = 79.025314
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7eu7j"]
+size = Vector2(12, 7)
+
+[sub_resource type="Animation" id="Animation_7eu7j"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_3ccie"]
+resource_name = "dmg"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8hamd"]
+_data = {
+&"RESET": SubResource("Animation_7eu7j"),
+&"dmg": SubResource("Animation_3ccie")
+}
+
+[node name="shooter-ball" type="CharacterBody2D" unique_id=1776747060 groups=["Enemies"]]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_buved")
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1490845063]
+y_sort_enabled = true
+position = Vector2(0, -8)
+texture = SubResource("CompressedTexture2D_8hamd")
+hframes = 4
+
+[node name="collision" type="CollisionShape2D" parent="." unique_id=857172126]
+position = Vector2(0, -2.5)
+shape = SubResource("RectangleShape2D_dqvim")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1588726604]
+libraries/ = SubResource("AnimationLibrary_qjprg")
+speed_scale = 1.5
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1487723414]
+tree_root = SubResource("AnimationNodeStateMachine_lqyom")
+anim_player = NodePath("../AnimationPlayer")
+parameters/conditions/can_attack = false
+parameters/conditions/is_dead = false
+
+[node name="find-player-area" type="Area2D" parent="." unique_id=361647811]
+visible = false
+position = Vector2(0, -8)
+collision_layer = 0
+
+[node name="collision" type="CollisionShape2D" parent="find-player-area" unique_id=582619880]
+shape = SubResource("CircleShape2D_7eu7j")
+
+[node name="hurtbox" type="Area2D" parent="." unique_id=888805725]
+visible = false
+position = Vector2(0, -8)
+collision_layer = 32
+collision_mask = 64
+
+[node name="collision" type="CollisionShape2D" parent="hurtbox" unique_id=272183155]
+position = Vector2(0, 4.5)
+shape = SubResource("RectangleShape2D_7eu7j")
+
+[node name="fireball-spawnpoint" type="Marker2D" parent="." unique_id=1166572764]
+position = Vector2(0, -6)
+
+[node name="dmg-anim" type="AnimationPlayer" parent="." unique_id=348478829]
+libraries/ = SubResource("AnimationLibrary_8hamd")
+
+[node name="naviagent" type="NavigationAgent2D" parent="." unique_id=1871494769]
+path_postprocessing = 1
+avoidance_enabled = true
+
+[node name="navi-timer" type="Timer" parent="." unique_id=103019068]
+wait_time = 0.1
+autostart = true
+
+[node name="fireball-sfx" type="AudioStreamPlayer2D" parent="." unique_id=613849238]
+stream = ExtResource("6_ol7sc")
+volume_db = -10.0
+pitch_scale = 0.6
+
+[node name="dmg sfx" type="AudioStreamPlayer2D" parent="." unique_id=1993862752]
+stream = ExtResource("6_ol7sc")
+volume_db = -20.0
+pitch_scale = 2.0
+
+[connection signal="body_entered" from="find-player-area" to="." method="_on_findplayerarea_body_entered"]
+[connection signal="body_exited" from="find-player-area" to="." method="_on_findplayerarea_body_exited"]
+[connection signal="area_entered" from="hurtbox" to="." method="_on_hurtbox_area_entered"]
+[connection signal="timeout" from="navi-timer" to="." method="_on_navitimer_timeout"]

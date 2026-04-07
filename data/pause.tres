@@ -1,0 +1,25 @@
+[gd_resource type="Theme" format=3 uid="uid://jnbss7a6vn3s"]
+
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="1_wn7xt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u16qi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s5sj3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ua7fl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_im2fx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i1jo7"]
+
+[resource]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_focus_color = Color(0.9490196, 0.9490196, 0.29411766, 1)
+Button/colors/font_pressed_color = Color(1, 0.76862746, 0, 1)
+Button/font_sizes/font_size = 32
+Button/fonts/font = ExtResource("1_wn7xt")
+Button/styles/disabled = SubResource("StyleBoxEmpty_u16qi")
+Button/styles/focus = SubResource("StyleBoxEmpty_s5sj3")
+Button/styles/hover = SubResource("StyleBoxEmpty_ua7fl")
+Button/styles/normal = SubResource("StyleBoxEmpty_im2fx")
+Button/styles/pressed = SubResource("StyleBoxEmpty_i1jo7")

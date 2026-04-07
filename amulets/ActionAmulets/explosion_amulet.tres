@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ActionAmulet" format=3 uid="uid://ddmta1pmv3hwn"]
+
+[ext_resource type="PackedScene" uid="uid://ceu7fqptrasrs" path="res://prefabs/player_explosion.tscn" id="1_7y2dg"]
+[ext_resource type="Script" uid="uid://bl8b5pp1dsow3" path="res://classes/ActionAmulet.gd" id="1_picg4"]
+[ext_resource type="Texture2D" uid="uid://76q84mbqd0ww" path="res://assets/Amulets/Action/explosion-amulet.png" id="1_tbul4"]
+
+[resource]
+script = ExtResource("1_picg4")
+action_scene = ExtResource("1_7y2dg")
+icon = ExtResource("1_tbul4")
+id = "explosion"
+amulet_name = "Explosion"
+metadata/_custom_type_script = "uid://bl8b5pp1dsow3"

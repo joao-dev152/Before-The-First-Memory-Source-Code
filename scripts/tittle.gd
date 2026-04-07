@@ -1,0 +1,115 @@
+extends Control
+
+@onready var start_btn: Button = $"MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/start-btn"
+@onready var menu: MarginContainer = $MarginContainer
+@onready var options: Control = $options
+@onready var language_selector: OptionButton = $"options/MarginContainer/HBoxContainer/VBoxContainer/Language-selector"
+@onready var daily_run: CheckBoxTraduction = $options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun
+@onready var continue_btn: ButtonTraduction = $"MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/continue-btn"
+@onready var slot_01: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/01"
+@onready var slot_02: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/02"
+@onready var slot_03: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/03"
+@onready var load_menu: Control = $LoadMenu
+
+func _ready() -> void:
+	Game.is_in_menu = true
+	get_tree().paused = false
+	Dialogic.end_timeline()
+	start_btn.grab_focus()
+	Game.is_in_world = false
+	Game.player_life = 100
+	Game.input_enable = true
+	options.visible = false
+	load_menu.visible = false
+	menu.visible = true
+	if Savesystem.load_file(Savesystem.slot_01_path) != {} or Savesystem.load_file(Savesystem.slot_02_path) != {} or Savesystem.load_file(Savesystem.slot_03_path) != {}:
+		continue_btn.disabled = false
+	
+	if Savesystem.load_file(Savesystem.slot_01_path) != {}:
+		slot_01.disabled = false
+	else:
+		slot_01.disabled = true
+	if Savesystem.load_file(Savesystem.slot_02_path) != {}:
+		slot_02.disabled = false
+	else:
+		slot_02.disabled = true
+	if Savesystem.load_file(Savesystem.slot_03_path) != {}:
+		slot_03.disabled = false
+	else:
+		slot_03.disabled = true
+	
+	match Options.languages:
+		Enums.Languages.PORTUGUESE:
+			language_selector.select(0)
+		Enums.Languages.ENGLISH:
+			language_selector.select(1)
+		Enums.Languages.SPANISH:
+			language_selector.select(2)
+	
+	if Options.daily_seed_enabled:
+		daily_run.button_pressed = true
+	else:
+		Options.daily_seed_enabled = false
+
+func _on_startbtn_pressed() -> void:
+	get_tree().change_scene_to_file("res://ROOMs/room_01.tscn")
+	Game.is_in_menu = false
+
+func _on_creditsbtn_pressed() -> void:
+	pass # Replace with function body.
+
+func _on_config_pressed() -> void:
+	language_selector.grab_focus()
+	options.visible = true
+	menu.visible = false
+	load_menu.visible = false
+
+func _on_option_button_item_selected(index: int) -> void:
+	match index:
+		0:
+			Options.languages = Enums.Languages.PORTUGUESE
+		1:
+			Options.languages = Enums.Languages.ENGLISH
+		2:
+			Options.languages = Enums.Languages.SPANISH
+	
+	Options.update_config()
+
+func _on_quitcfg_pressed() -> void:
+	start_btn.grab_focus()
+	options.visible = false
+	menu.visible = true
+	load_menu.visible = false
+
+func _on_daily_run_pressed() -> void:
+	if !Options.daily_seed_enabled:
+		Options.daily_seed_enabled = true
+	else:
+		Options.daily_seed_enabled = false
+	Game.set_rng()
+	
+	Options.update_config()
+
+func _on_continuebtn_pressed() -> void:
+	slot_01.grab_focus()
+	load_menu.visible = true
+	menu.visible = false
+	options.visible = false
+
+func _on_01_slot_pressed() -> void:
+	Game.is_in_menu = false
+	Game.load_save_file(Savesystem.slot_01_path)
+
+func _on_02_slot_pressed() -> void:
+	Game.is_in_menu = false
+	Game.load_save_file(Savesystem.slot_02_path)
+
+func _on_03_slot_pressed() -> void:
+	Game.is_in_menu = false
+	Game.load_save_file(Savesystem.slot_03_path)
+
+func _on_cancel_pressed() -> void:
+	menu.visible = true
+	options.visible = false
+	load_menu.visible = false
+	start_btn.grab_focus()

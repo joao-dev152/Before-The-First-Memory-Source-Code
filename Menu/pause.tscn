@@ -1,0 +1,284 @@
+[gd_scene format=3 uid="uid://nnxs0d051wgj"]
+
+[ext_resource type="Script" uid="uid://d0e1c3nloltw" path="res://scripts/pause.gd" id="1_ie01w"]
+[ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/pause.tres" id="1_ym1l5"]
+[ext_resource type="Script" uid="uid://dv7eqsh3xa7k0" path="res://classes/ButtonTraduction.gd" id="2_ie01w"]
+[ext_resource type="Texture2D" uid="uid://q0umttdepeve" path="res://assets/extra icons/gear.png" id="4_72ij8"]
+[ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="4_yifk1"]
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="5_785i7"]
+[ext_resource type="Script" uid="uid://bolw450yoaetq" path="res://autoloads/CheckBoxTraduction.gd" id="6_c61q8"]
+[ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="7_c61q8"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_72ij8"]
+action = &"pause"
+
+[sub_resource type="Shortcut" id="Shortcut_bnxpl"]
+events = [SubResource("InputEventAction_72ij8")]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_72ij8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bnxpl"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_bnxpl"]
+action = &"close cfg"
+
+[sub_resource type="Shortcut" id="Shortcut_785i7"]
+events = [SubResource("InputEventAction_bnxpl")]
+
+[sub_resource type="InputEventAction" id="InputEventAction_c61q8"]
+action = &"close cfg"
+
+[sub_resource type="Shortcut" id="Shortcut_mvy8i"]
+events = [SubResource("InputEventAction_c61q8")]
+
+[node name="pause" type="CanvasLayer" unique_id=390987501]
+process_mode = 3
+layer = 8
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=502499269]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.43137255)
+
+[node name="Control" type="Control" parent="." unique_id=1974077106]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ie01w")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=2131531480]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/MarginContainer" unique_id=838739232]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer/HBoxContainer" unique_id=1800808216]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="resume-btn" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1764888528]
+layout_mode = 2
+theme = ExtResource("1_ym1l5")
+shortcut = SubResource("Shortcut_bnxpl")
+text = "Retomar"
+script = ExtResource("2_ie01w")
+portuguese_text = "Retomar"
+english_text = "Resume"
+spanish_text = "Reanudar"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="back-to-title-btn" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=110135266]
+layout_mode = 2
+theme = ExtResource("1_ym1l5")
+text = "Salvar e sair"
+script = ExtResource("2_ie01w")
+portuguese_text = "Salvar e sair"
+english_text = "Save and quit"
+spanish_text = "Guardar e salir"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="save-btn" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=436154358]
+layout_mode = 2
+theme = ExtResource("1_ym1l5")
+text = "Salvar"
+script = ExtResource("2_ie01w")
+portuguese_text = "Salvar"
+english_text = "Save"
+spanish_text = "Guardar"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="config" type="Button" parent="Control/MarginContainer" unique_id=582900830]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+icon = ExtResource("4_72ij8")
+
+[node name="options" type="Control" parent="." unique_id=1906457539]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="options" unique_id=266302936]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="options/MarginContainer" unique_id=282162109]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="options/MarginContainer/HBoxContainer" unique_id=683157472]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1102331673]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
+
+[node name="HSeparator2" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1279327099]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_bnxpl")
+
+[node name="LanguageButton" type="OptionButton" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1487392345]
+layout_mode = 2
+selected = 0
+item_count = 3
+popup/item_0/text = "Português"
+popup/item_0/id = 0
+popup/item_1/text = "English"
+popup/item_1/id = 1
+popup/item_2/text = "Español"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=655718874]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
+
+[node name="HSeparator4" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1280916636]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_bnxpl")
+
+[node name="DailyRun" type="CheckBox" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=194353196]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_785i7")
+text = "Daily Run"
+script = ExtResource("6_c61q8")
+portuguese_text = "Run Diária"
+english_text = "Daily Run"
+spanish_text = "Ejecución diaria"
+metadata/_custom_type_script = "uid://bolw450yoaetq"
+
+[node name="LabelTraduction" type="Label" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=728962609]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Ative para obter melhor desempenho em speedruns"
+script = ExtResource("7_c61q8")
+portuguese_text = "Ative para obter melhor desempenho em speedruns"
+english_text = "Enable for better performance in speedruns"
+spanish_text = "Habilitar para un mejor rendimiento en speedruns"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="options/MarginContainer" unique_id=2128859609]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="quit-cfg" type="Button" parent="options/MarginContainer/HBoxContainer2" unique_id=2000302155]
+layout_mode = 2
+size_flags_horizontal = 0
+shortcut = SubResource("Shortcut_785i7")
+icon = ExtResource("4_yifk1")
+
+[node name="SaveMenu" type="Control" parent="." unique_id=677110006]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="SaveMenu" unique_id=1227301557]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SaveMenu/MarginContainer" unique_id=2056543435]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SaveMenu/MarginContainer/HBoxContainer" unique_id=1053202605]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="01" type="Button" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1964855991]
+layout_mode = 2
+theme = ExtResource("1_ym1l5")
+text = "Espaço Vazio - 01"
+script = ExtResource("2_ie01w")
+portuguese_text = "Espaço Vazio - 01"
+english_text = "Empty Slot - 01"
+spanish_text = "Espacio Vacío - 01"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="HSeparator" type="HSeparator" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=574037790]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
+
+[node name="02" type="Button" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=371424642]
+layout_mode = 2
+theme = ExtResource("1_ym1l5")
+text = "Espaço Vazio - 02"
+script = ExtResource("2_ie01w")
+portuguese_text = "Espaço Vazio - 02"
+english_text = "Empty Slot - 02"
+spanish_text = "Espacio Vacío - 02"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="HSeparator2" type="HSeparator" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=498726993]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
+
+[node name="03" type="Button" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1369728750]
+layout_mode = 2
+theme = ExtResource("1_ym1l5")
+text = "Espaço Vazio - 03"
+script = ExtResource("2_ie01w")
+portuguese_text = "Espaço Vazio - 03"
+english_text = "Empty Slot - 03"
+spanish_text = "Espacio Vacío - 03"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="cancel" type="Button" parent="SaveMenu/MarginContainer" unique_id=1902100580]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+shortcut = SubResource("Shortcut_mvy8i")
+icon = ExtResource("4_yifk1")
+
+[connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/resume-btn" to="Control" method="_on_resumebtn_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/back-to-title-btn" to="Control" method="_on_backtotitlebtn_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/save-btn" to="Control" method="_on_savebtn_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/config" to="Control" method="_on_config_pressed"]
+[connection signal="item_selected" from="options/MarginContainer/HBoxContainer/VBoxContainer/LanguageButton" to="Control" method="_on_option_button_item_selected"]
+[connection signal="pressed" from="options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun" to="Control" method="_on_daily_run_pressed"]
+[connection signal="pressed" from="options/MarginContainer/HBoxContainer2/quit-cfg" to="Control" method="_on_quitcfg_pressed"]
+[connection signal="pressed" from="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer/01" to="Control" method="_on_01_pressed"]
+[connection signal="pressed" from="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer/02" to="Control" method="_on_02_pressed"]
+[connection signal="pressed" from="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer/03" to="Control" method="_on_03_pressed"]
+[connection signal="pressed" from="SaveMenu/MarginContainer/cancel" to="Control" method="_on_cancel_pressed"]

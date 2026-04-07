@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://csn6u7g1dpt8x"]
+
+[ext_resource type="Texture2D" uid="uid://vfochpv5qpaq" path="res://assets/Mouse_Icons_Outlined_Drop-shadowed (16 x 16).png" id="1_0bdy4"]
+[ext_resource type="Script" uid="uid://dspioabrow3yu" path="res://scripts/mouse.gd" id="2_6qg43"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wry3"]
+atlas = ExtResource("1_0bdy4")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qg43"]
+atlas = ExtResource("1_0bdy4")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ndes"]
+atlas = ExtResource("1_0bdy4")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37ksm"]
+atlas = ExtResource("1_0bdy4")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6qg43"]
+animations = [{
+"frames": [],
+"loop": false,
+"name": &"busy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wry3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qg43")
+}],
+"loop": false,
+"name": &"click",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ndes")
+}],
+"loop": false,
+"name": &"hover",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_37ksm")
+}],
+"loop": false,
+"name": &"normal",
+"speed": 5.0
+}]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1073787165]
+layer = 128
+
+[node name="mouse" type="Node2D" parent="." unique_id=1726758913]
+process_mode = 3
+top_level = true
+z_index = 10
+scale = Vector2(5, 5)
+script = ExtResource("2_6qg43")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="mouse" unique_id=665395060]
+position = Vector2(8, 7)
+sprite_frames = SubResource("SpriteFrames_6qg43")
+animation = &"normal"
+autoplay = "normal"

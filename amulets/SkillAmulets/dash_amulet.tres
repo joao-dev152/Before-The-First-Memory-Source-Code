@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillAmulet" format=3 uid="uid://dhs04qvy13r8"]
+
+[ext_resource type="Texture2D" uid="uid://ds80wtqlo0w1b" path="res://assets/Amulets/Skill/dash-amulet.png" id="1_lax2b"]
+[ext_resource type="Script" uid="uid://dbw00ry8mtl7d" path="res://classes/SkillAmulet.gd" id="2_7o031"]
+
+[resource]
+script = ExtResource("2_7o031")
+skill_callabe = &"dash"
+icon = ExtResource("1_lax2b")
+id = "dash"
+amulet_name = "Dash"
+weight = 7
+metadata/_custom_type_script = "uid://dbw00ry8mtl7d"

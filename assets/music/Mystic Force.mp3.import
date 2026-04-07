@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://o1vjt6p04yrh"
+path="res://.godot/imported/Mystic Force.mp3-d6d7a8a3eeaee700318c20a2eb50ccc6.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Mystic Force.mp3"
+dest_files=["res://.godot/imported/Mystic Force.mp3-d6d7a8a3eeaee700318c20a2eb50ccc6.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
