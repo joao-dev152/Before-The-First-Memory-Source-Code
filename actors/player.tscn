@@ -1571,7 +1571,6 @@ libraries/ = SubResource("AnimationLibrary_sweqy")
 
 [node name="dmg-sfx" type="AudioStreamPlayer2D" parent="." unique_id=325239138]
 stream = ExtResource("4_esgq3")
-
-[node name="dash-verify" type="RayCast2D" parent="." unique_id=710398532]
+bus = &"SFX"
 
 [connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]

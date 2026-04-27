@@ -13,14 +13,16 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("open_inventory"):
 		visible = true
 		Game.input_enable = false
-		Game.is_in_world = false
+		Game.is_in_menu = true
+		Game.can_attack = false
 		slot_01.grab_focus()
-
 
 func _on_quitbtn_pressed() -> void:
 	visible = false
 	Game.input_enable = true
-	Game.is_in_world = true
+	Game.is_in_menu = false
+	if !Game.is_in_village:
+		Game.can_attack = true
 	if MouseSwordControl.action_amulet == null:
 		MouseSwordControl.action_amulet = preload("res://amulets/ActionAmulets/explosion_amulet.tres")
 

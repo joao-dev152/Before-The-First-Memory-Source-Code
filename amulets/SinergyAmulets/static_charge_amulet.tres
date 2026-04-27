@@ -8,5 +8,5 @@ script = ExtResource("1_2qx6u")
 icon = ExtResource("1_82gqu")
 id = "static_charge"
 amulet_name = "Static Charge"
-weight = 5
+weight = 3
 metadata/_custom_type_script = "uid://gycsxccfnt3g"

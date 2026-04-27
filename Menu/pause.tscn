@@ -25,12 +25,6 @@ action = &"close cfg"
 [sub_resource type="Shortcut" id="Shortcut_785i7"]
 events = [SubResource("InputEventAction_bnxpl")]
 
-[sub_resource type="InputEventAction" id="InputEventAction_c61q8"]
-action = &"close cfg"
-
-[sub_resource type="Shortcut" id="Shortcut_mvy8i"]
-events = [SubResource("InputEventAction_c61q8")]
-
 [node name="pause" type="CanvasLayer" unique_id=390987501]
 process_mode = 3
 layer = 8
@@ -88,21 +82,21 @@ metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 [node name="back-to-title-btn" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=110135266]
 layout_mode = 2
 theme = ExtResource("1_ym1l5")
-text = "Salvar e sair"
+text = "Sair"
 script = ExtResource("2_ie01w")
-portuguese_text = "Salvar e sair"
-english_text = "Save and quit"
-spanish_text = "Guardar e salir"
+portuguese_text = "Sair"
+english_text = "Quit"
+spanish_text = "Salir"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
-[node name="save-btn" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=436154358]
+[node name="back-to-village" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1828630491]
 layout_mode = 2
 theme = ExtResource("1_ym1l5")
-text = "Salvar"
+text = "Voltar à vila"
 script = ExtResource("2_ie01w")
-portuguese_text = "Salvar"
-english_text = "Save"
-spanish_text = "Guardar"
+portuguese_text = "Voltar à vila"
+english_text = "Back to the village"
+spanish_text = "Regreso al pueblo"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="config" type="Button" parent="Control/MarginContainer" unique_id=582900830]
@@ -196,89 +190,10 @@ size_flags_horizontal = 0
 shortcut = SubResource("Shortcut_785i7")
 icon = ExtResource("4_yifk1")
 
-[node name="SaveMenu" type="Control" parent="." unique_id=677110006]
-visible = false
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="MarginContainer" type="MarginContainer" parent="SaveMenu" unique_id=1227301557]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/margin_left = 64
-theme_override_constants/margin_top = 64
-theme_override_constants/margin_right = 64
-theme_override_constants/margin_bottom = 64
-
-[node name="HBoxContainer" type="HBoxContainer" parent="SaveMenu/MarginContainer" unique_id=2056543435]
-layout_mode = 2
-size_flags_horizontal = 4
-
-[node name="VBoxContainer" type="VBoxContainer" parent="SaveMenu/MarginContainer/HBoxContainer" unique_id=1053202605]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-
-[node name="01" type="Button" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1964855991]
-layout_mode = 2
-theme = ExtResource("1_ym1l5")
-text = "Espaço Vazio - 01"
-script = ExtResource("2_ie01w")
-portuguese_text = "Espaço Vazio - 01"
-english_text = "Empty Slot - 01"
-spanish_text = "Espacio Vacío - 01"
-metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
-
-[node name="HSeparator" type="HSeparator" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=574037790]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
-
-[node name="02" type="Button" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=371424642]
-layout_mode = 2
-theme = ExtResource("1_ym1l5")
-text = "Espaço Vazio - 02"
-script = ExtResource("2_ie01w")
-portuguese_text = "Espaço Vazio - 02"
-english_text = "Empty Slot - 02"
-spanish_text = "Espacio Vacío - 02"
-metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
-
-[node name="HSeparator2" type="HSeparator" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=498726993]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
-
-[node name="03" type="Button" parent="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1369728750]
-layout_mode = 2
-theme = ExtResource("1_ym1l5")
-text = "Espaço Vazio - 03"
-script = ExtResource("2_ie01w")
-portuguese_text = "Espaço Vazio - 03"
-english_text = "Empty Slot - 03"
-spanish_text = "Espacio Vacío - 03"
-metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
-
-[node name="cancel" type="Button" parent="SaveMenu/MarginContainer" unique_id=1902100580]
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 0
-shortcut = SubResource("Shortcut_mvy8i")
-icon = ExtResource("4_yifk1")
-
 [connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/resume-btn" to="Control" method="_on_resumebtn_pressed"]
 [connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/back-to-title-btn" to="Control" method="_on_backtotitlebtn_pressed"]
-[connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/save-btn" to="Control" method="_on_savebtn_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/back-to-village" to="Control" method="_on_backtovillage_pressed"]
 [connection signal="pressed" from="Control/MarginContainer/config" to="Control" method="_on_config_pressed"]
 [connection signal="item_selected" from="options/MarginContainer/HBoxContainer/VBoxContainer/LanguageButton" to="Control" method="_on_option_button_item_selected"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun" to="Control" method="_on_daily_run_pressed"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer2/quit-cfg" to="Control" method="_on_quitcfg_pressed"]
-[connection signal="pressed" from="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer/01" to="Control" method="_on_01_pressed"]
-[connection signal="pressed" from="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer/02" to="Control" method="_on_02_pressed"]
-[connection signal="pressed" from="SaveMenu/MarginContainer/HBoxContainer/VBoxContainer/03" to="Control" method="_on_03_pressed"]
-[connection signal="pressed" from="SaveMenu/MarginContainer/cancel" to="Control" method="_on_cancel_pressed"]

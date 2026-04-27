@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bxvegnohal7ae"]
+
+[ext_resource type="Script" uid="uid://bon047pr1hylb" path="res://scripts/console_no_control.gd" id="1_on233"]
+[ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="2_xg58o"]
+
+[node name="Console-no-control" type="CanvasLayer" unique_id=1630959201]
+script = ExtResource("1_on233")
+
+[node name="Control" type="Control" parent="." unique_id=608137939]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=180820876]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.25882354)
+
+[node name="Label" type="Label" parent="Control" unique_id=942393311]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Conecte um controle para continuar"
+script = ExtResource("2_xg58o")
+portuguese_text = "Conecte um controle para continuar"
+english_text = "Connect a controller to continue."
+spanish_text = "Conecta un control para continuar."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"

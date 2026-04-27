@@ -13,7 +13,7 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	#se não estiver no mundo, se deleta da cena
-	if !Game.is_in_world:
+	if Game.is_in_menu:
 		queue_free()
 
 func _on_animated_sprite_2d_animation_finished() -> void:

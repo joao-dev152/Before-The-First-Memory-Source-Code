@@ -10,9 +10,10 @@ func _ready() -> void:
 	danger_vignette.material.set_shader_parameter("intensity", 0.0)
 
 func _process(_delta: float) -> void:
-	if !Game.is_in_world:
+	if Game.is_in_menu:
 		_fade_to_zero()
 		return
+	
 	if Engine.time_scale == 0.15:
 		danger_vignette.material.set_shader_parameter("intensity", 0.0)
 		return
@@ -37,8 +38,7 @@ func start_danger_pulse():
 	
 	# Em vez de set_loops, chamamos a função de novo ao terminar se a vida continuar baixa
 	active_tween.finished.connect(func(): 
-		if Game.player_life <= 25: start_danger_pulse()
-	, CONNECT_ONE_SHOT)
+		if Game.player_life <= 25: start_danger_pulse(), CONNECT_ONE_SHOT)
 
 func _fade_to_zero():
 	if active_tween:

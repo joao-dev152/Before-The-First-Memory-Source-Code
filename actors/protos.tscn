@@ -1,16 +1,13 @@
 [gd_scene format=3 uid="uid://culdia04gk5l"]
 
 [ext_resource type="Script" uid="uid://b82xdgqgwifmk" path="res://scripts/protos.gd" id="1_7gfp6"]
-[ext_resource type="Texture2D" uid="uid://dpm0nxki6610n" path="res://assets/Memory-Guardian/attack.png" id="2_7gfp6"]
-[ext_resource type="Texture2D" uid="uid://b8bimfe36og87" path="res://assets/Memory-Guardian/die.png" id="3_i5j3o"]
-[ext_resource type="Texture2D" uid="uid://dfk0vjgsm0x5g" path="res://assets/Memory-Guardian/idle.png" id="4_xuby2"]
-[ext_resource type="Texture2D" uid="uid://bxqdy16bc1qs3" path="res://assets/Memory-Guardian/recharge.png" id="5_grlen"]
+[ext_resource type="Texture2D" uid="uid://dpm0nxki6610n" path="res://assets/Protos/attack.png" id="2_7gfp6"]
+[ext_resource type="Texture2D" uid="uid://b8bimfe36og87" path="res://assets/Protos/die.png" id="3_i5j3o"]
+[ext_resource type="Texture2D" uid="uid://dfk0vjgsm0x5g" path="res://assets/Protos/idle.png" id="4_xuby2"]
+[ext_resource type="Texture2D" uid="uid://bxqdy16bc1qs3" path="res://assets/Protos/recharge.png" id="5_grlen"]
 [ext_resource type="AudioStream" uid="uid://p2oi6l7bj0pf" path="res://assets/sfx/damage.mp3" id="6_qh7y2"]
 [ext_resource type="Script" uid="uid://dnedkty58qv0t" path="res://scripts/death_vfx.gd" id="7_3dev1"]
 [ext_resource type="Texture2D" uid="uid://b7befry81qq7g" path="res://assets/light resources/light2D-pixel.png" id="8_tnnet"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8hamd"]
-load_path = "res://.godot/imported/idle.png-80d51fa74b22375da90011e4dc4dc375.ctex"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dqvim"]
 size = Vector2(32, 9)
@@ -27,7 +24,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [SubResource("CompressedTexture2D_8hamd")]
+"values": [ExtResource("4_xuby2")]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -394,7 +391,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
+tracks/0/path = NodePath("sprite:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -409,7 +406,7 @@ resource_name = "dmg"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
+tracks/0/path = NodePath("sprite:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -433,7 +430,7 @@ script = ExtResource("1_7gfp6")
 [node name="sprite" type="Sprite2D" parent="." unique_id=1490845063]
 y_sort_enabled = true
 position = Vector2(0, -32)
-texture = SubResource("CompressedTexture2D_8hamd")
+texture = ExtResource("4_xuby2")
 hframes = 4
 
 [node name="collision" type="CollisionShape2D" parent="." unique_id=857172126]
@@ -487,11 +484,13 @@ wait_time = 5.0
 [node name="fireball-sfx" type="AudioStreamPlayer2D" parent="." unique_id=702094856]
 stream = ExtResource("6_qh7y2")
 pitch_scale = 0.6
+bus = &"SFX"
 
 [node name="dmg sfx" type="AudioStreamPlayer2D" parent="." unique_id=1755632199]
 stream = ExtResource("6_qh7y2")
-volume_db = -20.0
+volume_db = -10.0
 pitch_scale = 2.0
+bus = &"SFX"
 
 [node name="DeathVFX" type="Node2D" parent="." unique_id=1796464689]
 z_index = 10

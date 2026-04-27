@@ -1,13 +1,16 @@
 extends Node
 
 var player: Player
-var player_life = 100
-var is_in_world = false
+var max_life := 100
+var player_life := 100
+var is_diyng := false
+var can_attack := false
 var is_in_menu = false
 var progress = 0
 var input_enable := true
 var room_to_boss = 0
 var cleaned_rooms = 0
+var is_in_village = false
 var defeated_bosses := {}
 var recent_rooms = []
 var recent_limit = 5
@@ -36,10 +39,10 @@ func set_rng():
 		rng.seed = get_daily_seed()
 
 func _process(_delta: float) -> void:
-	if player_life > 100:
+	if player_life > max_life and not is_diyng:
 		player_life = 100
 	
-	if not is_in_world:
+	if not can_attack:
 		for node in get_tree().get_nodes_in_group("Attacks"):
 			node.queue_free()
 	
@@ -51,7 +54,11 @@ func _on_timer_timeout() -> void:
 	_update_life()
 
 func player_die():
-	get_tree().change_scene_to_file("res://Menu/tittle.tscn")
+	for music in get_tree().current_scene.get_children():
+		if music is not AudioStreamPlayer or music is not AudioStreamPlayer2D or music is not AudioStreamPlayer3D:
+			music.queue_free()
+
+	get_tree().change_scene_to_file("res://Menu/gameover.tscn")
 
 func get_daily_seed() -> int:
 	var date = Time.get_date_dict_from_system()
@@ -67,6 +74,7 @@ func update_file(slot:int):
 	
 	var new_file = {
 		"progress": progress,
+		"defeated_bosses": defeated_bosses,
 		"collected_amulets": collected_paths,
 		"action_path": MouseSwordControl.action_amulet.resource_path if MouseSwordControl.action_amulet != null else "",
 		"skill_path": MouseSwordControl.skill_amulet.resource_path if MouseSwordControl.skill_amulet != null else "",
@@ -91,11 +99,10 @@ func load_save_file(file_path: String):
 	for amulet in file.get("collected_amulets"):
 		if load(amulet) is Amulets:
 			collected_amulets.append(load(amulet))
+	defeated_bosses = file.get("defeated_bosses")
 	MouseSwordControl.action_amulet = load(file.get("action_path", "res://amulets/ActionAmulets/explosion_amulet.tres")) if file.get("action_path") != "" else preload("res://amulets/ActionAmulets/explosion_amulet.tres")
 	MouseSwordControl.skill_amulet = load(file.get("skill_path")) if file.get("skill_path") != "" else null
 	MouseSwordControl.synergy_amulet = load(file.get("synergy_path")) if file.get("synergy_path") != "" else null
-	get_tree().change_scene_to_file("res://ROOMs/room_save_load.tscn")
-	
 	cleaned_rooms = 0
 	
 	match progress:
@@ -111,3 +118,21 @@ func load_save_file(file_path: String):
 		11, 12, 13, 14, 15:
 			#pós game
 			room_to_boss = randi_range(7, 15)
+	
+	is_in_village = true
+	get_tree().change_scene_to_file("res://village/village.tscn")
+
+func calculate_progress(file_slot: int):
+	var file
+	match file_slot:
+		1:
+			file = Savesystem.load_file(Savesystem.slot_01_path)
+		2:
+			file = Savesystem.load_file(Savesystem.slot_02_path)
+		3:
+			file = Savesystem.load_file(Savesystem.slot_03_path)
+	
+	var prog_ponts = file.get("progress") * 3
+	var collectable_points = file.get("collected_amulets").size()
+	
+	return int(prog_ponts + collectable_points)

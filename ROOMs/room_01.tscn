@@ -5,11 +5,11 @@
 [ext_resource type="PackedScene" uid="uid://dtyvgx5orxb6g" path="res://data/resources.tscn" id="2_mw7j2"]
 [ext_resource type="PackedScene" uid="uid://tdjfbm6ga3vy" path="res://actors/player.tscn" id="3_w5apk"]
 [ext_resource type="Script" uid="uid://c1dg5y8m4ln1k" path="res://addons/TrackVision/TrackVision2D.gd" id="4_hkvwc"]
-[ext_resource type="PackedScene" uid="uid://buty0oyqskcee" path="res://Menu/ui.tscn" id="6_sirew"]
+[ext_resource type="PackedScene" uid="uid://buty0oyqskcee" path="res://UX/ui.tscn" id="6_sirew"]
 [ext_resource type="PackedScene" uid="uid://dpship7o4dpho" path="res://prefabs/start_timeline.tscn" id="7_evthb"]
 [ext_resource type="PackedScene" uid="uid://nnxs0d051wgj" path="res://Menu/pause.tscn" id="8_mdhno"]
 [ext_resource type="AudioStream" uid="uid://dmy244ctk8q6i" path="res://assets/music/Comfortable Mystery 4.mp3" id="9_nr6rp"]
-[ext_resource type="PackedScene" uid="uid://dtcn0km63cxha" path="res://Menu/build_menu.tscn" id="10_m6h8u"]
+[ext_resource type="PackedScene" uid="uid://dtcn0km63cxha" path="res://UX/build_menu.tscn" id="10_m6h8u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_evthb"]
 size = Vector2(18, 38)
@@ -57,7 +57,6 @@ collision_layer = 0
 [node name="collision" type="CollisionShape2D" parent="player-teleporter" unique_id=1548773078]
 position = Vector2(1, 0)
 shape = SubResource("RectangleShape2D_evthb")
-disabled = true
 
 [node name="pause" parent="." unique_id=390987501 instance=ExtResource("8_mdhno")]
 

@@ -386,11 +386,13 @@ libraries/ = SubResource("AnimationLibrary_8hamd")
 stream = ExtResource("5_3ccie")
 volume_db = -10.0
 pitch_scale = 0.6
+bus = &"SFX"
 
 [node name="dmg sfx" type="AudioStreamPlayer2D" parent="." unique_id=1413851867]
 stream = ExtResource("5_3ccie")
-volume_db = -20.0
+volume_db = -10.0
 pitch_scale = 2.0
+bus = &"SFX"
 
 [connection signal="body_entered" from="find-player-area" to="." method="_on_findplayerarea_body_entered"]
 [connection signal="body_exited" from="find-player-area" to="." method="_on_findplayerarea_body_exited"]

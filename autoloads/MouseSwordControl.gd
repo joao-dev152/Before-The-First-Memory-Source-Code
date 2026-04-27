@@ -13,36 +13,17 @@ var static_charge_ready := false
 
 #chama as funções
 func _process(_delta: float) -> void:
-	#chama os controles do mouse
-	#pc_controls()
 	#chama a verificação dos amuletos de sinergia
 	_synergy_manager()
 
-#controles no pc com teclado e mouse ou com controladores joystick
-func pc_controls():
-	#clique esquerdo(amuleto de ação)
-	if Input.is_action_just_pressed("click_left") and Game.is_in_world and action_amulet != null:
-		#cria a instância do ataque e instancia
-		var action_instance := action_amulet.action_scene.instantiate()
-		get_tree().current_scene.add_child(action_instance)
-		#a posição global do ataque é igual a posição do mouse
-		action_instance.global_position = mouse_pos
-	
-	#clique direito(amuleto de habilidade)
-	if Input.is_action_just_pressed("click_right") and Game.is_in_world and skill_amulet != null and Game.player != null:
-		#chama as funções no player
-		Game.player.call("use_skills")
-		Game.player.call(skill_amulet.skill_callabe)
-
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("click_left") and Game.is_in_world and action_amulet:
+	if event.is_action_pressed("click_left") and Game.can_attack and action_amulet:
 		_spawn_attack()
 	
 	#clique direito(amuleto de habilidade)
-	if event.is_action_pressed("click_right") and Game.is_in_world and skill_amulet and Game.player:
+	if event.is_action_pressed("click_right") and Game.can_attack and skill_amulet and Game.player:
 		#chama as funções no player
-		Game.player.call("use_skills")
-		Game.player.call(skill_amulet.skill_callabe)
+		_use_skills()
 
 #gerenciador de sinergias
 func _synergy_manager():
@@ -58,7 +39,17 @@ func _synergy_manager():
 			#não trabalhamos a lógica deste amuleto aqui
 			pass
 
+func _use_skills():
+	if not Game.input_enable:
+		return
+	
+	Game.player.call("use_skills")
+	Game.player.call(skill_amulet.skill_callabe)
+
 func _spawn_attack():
+	if not Game.input_enable:
+		return
+	
 	#cria a instância do ataque e instancia
 	var action_instance := action_amulet.action_scene.instantiate()
 	get_tree().current_scene.add_child(action_instance)

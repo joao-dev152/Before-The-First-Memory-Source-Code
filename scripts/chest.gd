@@ -2,6 +2,24 @@ extends Area2D
 
 #variável para verificar se o player está dentro da área ou não
 var player_is_in := false
+@onready var prompt: Sprite2D = $prompt
+@onready var prompt_joystick: Sprite2D = $"prompt-joystick"
+
+func _ready() -> void:
+	if !Options.using_controler:
+		prompt_joystick.hide()
+		prompt.show()
+	else:
+		prompt.hide()
+		prompt_joystick.show()
+
+func _process(_delta: float) -> void:
+	if !Options.using_controler:
+		prompt_joystick.hide()
+		prompt.show()
+	else:
+		prompt.hide()
+		prompt_joystick.show()
 
 #verifica se a a tecla de interação foi pressionada e o player está dentro da área e toca a animação de abrir
 func _unhandled_input(event: InputEvent) -> void:

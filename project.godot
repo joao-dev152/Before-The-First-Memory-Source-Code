@@ -10,29 +10,37 @@ config_version=5
 
 [application]
 
-config/name="BeforeTheFirstMemory"
+config/name="Before The First Memory"
+config/version="0.4 alpha"
 config/tags=PackedStringArray("roguelike")
 run/main_scene="uid://w25mejeci8ot"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 boot_splash/image="uid://lbx3uj5qtoel"
 config/icon="uid://o3vycfesnut4"
 
+[audio]
+
+buses/default_bus_layout="uid://cfy7uof1xl4pk"
+
 [autoload]
 
-Mouse="*uid://csn6u7g1dpt8x"
-Game="*uid://b2f4xok2o4wh8"
-RoomManager="*uid://cl6bcrjjjqrs4"
-Dialogic="*uid://ds2q0uclmolvu"
 Enums="*uid://dqwur33lo25ap"
+Savesystem="*uid://il1djtc0xskv"
+ModLoader="*uid://b5uwf4kq80k6u"
 Options="*uid://fko2lu0vwwct"
+Game="*uid://b2f4xok2o4wh8"
+Dialogic="*uid://ds2q0uclmolvu"
+Mouse="*uid://csn6u7g1dpt8x"
+RoomManager="*uid://cl6bcrjjjqrs4"
 MouseSwordControl="*uid://cj21o0j3eb20r"
 LootManager="*uid://dnmb5a2rvnr07"
 ProjectSettingsGame="*uid://bwi18oe6j40a8"
-Savesystem="*uid://il1djtc0xskv"
 ThunderEfect="*uid://dx534hbsrjpof"
 PlatformManager="*uid://o2d1tgcsyegr"
 ScreenEffects="*uid://cguvspgccm4cl"
 BossUI="*uid://c8u25i1u27wrr"
+ControlFeedback="*uid://c4arpugacxpj2"
+ConsoleNoControl="*uid://bxvegnohal7ae"
 
 [debug]
 
@@ -101,6 +109,13 @@ movie_writer/movie_file="D:/game dev/projects/Before-The-First-Memory/gravacao.o
 
 enabled=PackedStringArray("res://addons/TrackVision/plugin.cfg", "res://addons/dialogic/plugin.cfg")
 
+[file_customization]
+
+folder_colors={
+"res://addons/": "gray",
+"res://data/": "gray"
+}
+
 [global_group]
 
 Enemies="Um grupo para armazenar inimigos"
@@ -121,6 +136,38 @@ ui_cancel={
 "deadzone": 0.5,
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194305,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
 , Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":1,"pressure":0.0,"pressed":true,"script":null)
+]
+}
+ui_left={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194319,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":13,"pressure":0.0,"pressed":false,"script":null)
+, Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":0,"axis_value":-1.0,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":65,"key_label":0,"unicode":97,"location":0,"echo":false,"script":null)
+]
+}
+ui_right={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194321,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":14,"pressure":0.0,"pressed":false,"script":null)
+, Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":0,"axis_value":1.0,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":68,"key_label":0,"unicode":100,"location":0,"echo":false,"script":null)
+]
+}
+ui_up={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194320,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":11,"pressure":0.0,"pressed":false,"script":null)
+, Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":1,"axis_value":-1.0,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":87,"key_label":0,"unicode":119,"location":0,"echo":false,"script":null)
+]
+}
+ui_down={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194322,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":12,"pressure":0.0,"pressed":false,"script":null)
+, Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":1,"axis_value":1.0,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":83,"key_label":0,"unicode":115,"location":0,"echo":false,"script":null)
 ]
 }
 move_left={

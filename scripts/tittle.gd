@@ -6,22 +6,37 @@ extends Control
 @onready var language_selector: OptionButton = $"options/MarginContainer/HBoxContainer/VBoxContainer/Language-selector"
 @onready var daily_run: CheckBoxTraduction = $options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun
 @onready var continue_btn: ButtonTraduction = $"MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/continue-btn"
-@onready var slot_01: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/01"
-@onready var slot_02: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/02"
-@onready var slot_03: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/03"
+@onready var slot_01: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01/slot-01"
+@onready var slot_02: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/slot-02"
+@onready var slot_03: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/slot-03"
 @onready var load_menu: Control = $LoadMenu
+@onready var version: Label = $MarginContainer/MarginContainer/VBoxContainer/version
+@onready var itch_io: Button = $MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Itch_io
+@onready var youtube: Button = $MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Youtube
+@onready var discord: Button = $MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Discord
+@onready var label_1: Label = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01/Label1
+@onready var label_traduction: LabelTraduction = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01/LabelTraduction
+@onready var label_2: Label = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/Label2
+@onready var label_traduction_2: LabelTraduction = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/LabelTraduction2
+@onready var label_3: Label = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/Label3
+@onready var label_traduction_3: LabelTraduction = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/LabelTraduction3
 
 func _ready() -> void:
 	Game.is_in_menu = true
 	get_tree().paused = false
 	Dialogic.end_timeline()
 	start_btn.grab_focus()
-	Game.is_in_world = false
+	Game.is_in_menu = true
+	Game.defeated_bosses.clear()
+	Game.collected_amulets.clear()
+	Game.can_attack = false
 	Game.player_life = 100
 	Game.input_enable = true
 	options.visible = false
 	load_menu.visible = false
 	menu.visible = true
+	_set_saves_porcent()
+	version.text = ProjectSettings.get_setting("application/config/version")
 	if Savesystem.load_file(Savesystem.slot_01_path) != {} or Savesystem.load_file(Savesystem.slot_02_path) != {} or Savesystem.load_file(Savesystem.slot_03_path) != {}:
 		continue_btn.disabled = false
 	
@@ -52,8 +67,8 @@ func _ready() -> void:
 		Options.daily_seed_enabled = false
 
 func _on_startbtn_pressed() -> void:
-	get_tree().change_scene_to_file("res://ROOMs/room_01.tscn")
 	Game.is_in_menu = false
+	get_tree().change_scene_to_file("res://ROOMs/room_01.tscn")
 
 func _on_creditsbtn_pressed() -> void:
 	pass # Replace with function body.
@@ -113,3 +128,44 @@ func _on_cancel_pressed() -> void:
 	options.visible = false
 	load_menu.visible = false
 	start_btn.grab_focus()
+
+func _on_itch_io_pressed() -> void:
+	OS.shell_open("https://jgminidev.itch.io/before-the-first-memory")
+
+func _on_youtube_pressed() -> void:
+	OS.shell_open("https://www.youtube.com/@Jgminidev")
+
+func _on_discord_pressed() -> void:
+	OS.shell_open("https://discord.gg/7JDW8d9SDF")
+
+func _set_saves_porcent():
+	@warning_ignore("shadowed_variable")
+	var slot_01 = Savesystem.load_file(Savesystem.slot_01_path)
+	@warning_ignore("shadowed_variable")
+	var slot_02 = Savesystem.load_file(Savesystem.slot_02_path)
+	@warning_ignore("shadowed_variable")
+	var slot_03 = Savesystem.load_file(Savesystem.slot_03_path)
+	
+	if slot_01 != {}:
+		label_1.show()
+		label_traduction.hide()
+		label_1.text = str("%02d%%" % Game.calculate_progress(1))
+	else:
+		label_traduction.show()
+		label_1.hide()
+	
+	if slot_02 != {}:
+		label_2.show()
+		label_traduction_2.hide()
+		label_2.text = str("%02d%%" % Game.calculate_progress(2))
+	else:
+		label_2.hide()
+		label_traduction_2.show()
+	
+	if slot_03 != {}:
+		label_3.show()
+		label_traduction_3.hide()
+		label_3.text = str("%02d%%" % Game.calculate_progress(3))
+	else:
+		label_3.hide()
+		label_traduction_3.show()

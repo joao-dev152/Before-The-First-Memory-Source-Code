@@ -4,7 +4,9 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Game.is_in_world = true
+	Game.is_in_menu = false
+	Game.can_attack = true
+	Game.is_in_village = false
 	Game.cleaned_rooms = 0
 	Game.defeated_bosses.clear()
 	Game.input_enable = true
@@ -19,5 +21,6 @@ func _ready() -> void:
 	MouseSwordControl.static_charge_ready = false
 
 func _on_playerteleporter_body_entered(_body: Node2D) -> void:
-	Game.input_enable = true
+	Game.input_enable = false
+	await get_tree().create_timer(0.01).timeout
 	get_tree().change_scene_to_packed(RoomManager.get_next_room())

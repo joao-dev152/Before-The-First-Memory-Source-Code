@@ -9,5 +9,5 @@ skill_callabe = &"dash"
 icon = ExtResource("1_lax2b")
 id = "dash"
 amulet_name = "Dash"
-weight = 7
+weight = 8
 metadata/_custom_type_script = "uid://dbw00ry8mtl7d"

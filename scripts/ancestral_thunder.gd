@@ -19,7 +19,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	#se não estiver no mundo, se deleta da cena
-	if !Game.is_in_world:
+	if Game.is_in_menu:
 		queue_free()
 
 func _on_animation_player_animation_finished(_anim_name: StringName) -> void:

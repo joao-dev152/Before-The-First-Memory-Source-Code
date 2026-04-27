@@ -1,0 +1,367 @@
+[gd_scene format=3 uid="uid://cuiv0b3xmlklq"]
+
+[ext_resource type="Script" uid="uid://v2c56n5y80dl" path="res://scripts/gameover.gd" id="1_et7cf"]
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="2_283ng"]
+[ext_resource type="Theme" uid="uid://b3mt2ft7itg75" path="res://data/tittle-btn.tres" id="3_r4hdr"]
+[ext_resource type="Script" uid="uid://dv7eqsh3xa7k0" path="res://classes/ButtonTraduction.gd" id="4_0w34b"]
+[ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/pause.tres" id="5_0w34b"]
+[ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="6_05nnf"]
+[ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="7_36pc6"]
+[ext_resource type="AudioStream" uid="uid://crw6n57wggb0r" path="res://assets/music/Fairytale Waltz.mp3" id="8_05nnf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_05nnf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_36pc6"]
+
+[sub_resource type="Animation" id="Animation_r16jb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VBoxContainer:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_m3gxu"]
+resource_name = "show"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VBoxContainer:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ymaco"]
+_data = {
+&"RESET": SubResource("Animation_r16jb"),
+&"show": SubResource("Animation_m3gxu")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yr66m"]
+bg_color = Color(0, 0, 0, 0.50980395)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Theme" id="Theme_r16jb"]
+Panel/styles/panel = SubResource("StyleBoxFlat_yr66m")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m3gxu"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_d2bdk"]
+action = &"close cfg"
+
+[sub_resource type="Shortcut" id="Shortcut_ymaco"]
+events = [SubResource("InputEventAction_d2bdk")]
+
+[node name="Control" type="Control" unique_id=448010529]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_et7cf")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2127614970]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=78029899]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -324.5
+offset_top = -77.0
+offset_right = 324.5
+offset_bottom = 77.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1731034709]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.5058824)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 16
+theme_override_fonts/font = ExtResource("2_283ng")
+theme_override_font_sizes/font_size = 128
+text = "Game Over"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer" unique_id=2075813253]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_05nnf")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1445546280]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ButtonTraduction" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1333826051]
+layout_mode = 2
+theme = ExtResource("3_r4hdr")
+text = "Continuar"
+script = ExtResource("4_0w34b")
+portuguese_text = "Continuar"
+english_text = "Continue"
+spanish_text = "Continuar"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="VSeparator" type="VSeparator" parent="VBoxContainer/HBoxContainer" unique_id=2076309599]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_36pc6")
+
+[node name="ButtonTraduction2" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=2025844975]
+custom_minimum_size = Vector2(188, 53)
+layout_mode = 2
+theme = ExtResource("3_r4hdr")
+text = "Sair"
+script = ExtResource("4_0w34b")
+portuguese_text = "Sair"
+english_text = "Quit"
+spanish_text = "Salir"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1634552745]
+libraries/ = SubResource("AnimationLibrary_ymaco")
+autoplay = &"show"
+speed_scale = 0.5
+
+[node name="LoadMenu" type="Control" parent="." unique_id=1652342202]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="LoadMenu" unique_id=808406744]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LoadMenu/MarginContainer" unique_id=628381600]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LoadMenu/MarginContainer/HBoxContainer" unique_id=20275307]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Panel01" type="Panel" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1175144353]
+custom_minimum_size = Vector2(512, 128)
+layout_mode = 2
+theme = SubResource("Theme_r16jb")
+
+[node name="slot-01" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=1796621021]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("5_0w34b")
+text = "Slot 01"
+script = ExtResource("4_0w34b")
+portuguese_text = "Slot 01"
+english_text = "Slot 01"
+spanish_text = "Slot 01"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="Label1" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=918998664]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_283ng")
+
+[node name="LabelTraduction" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=123318905]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_283ng")
+script = ExtResource("6_05nnf")
+portuguese_text = "Slot Vazio"
+english_text = "Empty Slot"
+spanish_text = "Ranura vacía"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HSeparator3" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1246602387]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_m3gxu")
+
+[node name="Panel02" type="Panel" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=768082273]
+custom_minimum_size = Vector2(512, 128)
+layout_mode = 2
+theme = SubResource("Theme_r16jb")
+
+[node name="slot-02" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=622074637]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("5_0w34b")
+text = "Slot 02"
+script = ExtResource("4_0w34b")
+portuguese_text = "Slot 02"
+english_text = "Slot 02"
+spanish_text = "Slot 02"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="Label2" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=1006176767]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_283ng")
+
+[node name="LabelTraduction2" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=1660399118]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_283ng")
+script = ExtResource("6_05nnf")
+portuguese_text = "Slot Vazio"
+english_text = "Empty Slot"
+spanish_text = "Ranura vacía"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HSeparator4" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1162463792]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_m3gxu")
+
+[node name="Panel03" type="Panel" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1503344503]
+custom_minimum_size = Vector2(512, 128)
+layout_mode = 2
+theme = SubResource("Theme_r16jb")
+
+[node name="slot-03" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=1962270317]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("5_0w34b")
+disabled = true
+text = "Slot 03"
+script = ExtResource("4_0w34b")
+portuguese_text = "Slot 03"
+english_text = "Slot 03"
+spanish_text = "Slot 03"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="Label3" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=756629605]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_283ng")
+
+[node name="LabelTraduction3" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=474555637]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_283ng")
+script = ExtResource("6_05nnf")
+portuguese_text = "Slot Vazio"
+english_text = "Empty Slot"
+spanish_text = "Ranura vacía"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="cancel" type="Button" parent="LoadMenu/MarginContainer" unique_id=797828103]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+shortcut = SubResource("Shortcut_ymaco")
+icon = ExtResource("7_36pc6")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=885834967]
+stream = ExtResource("8_05nnf")
+pitch_scale = 0.6
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/ButtonTraduction" to="." method="_on_button_traduction_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/ButtonTraduction2" to="." method="_on_button_traduction_2_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01/slot-01" to="." method="_on_slot_01_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/slot-02" to="." method="_on_slot_02_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/slot-03" to="." method="_on_slot_03_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/cancel" to="." method="_on_cancel_pressed"]

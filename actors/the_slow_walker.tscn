@@ -278,8 +278,9 @@ shape = SubResource("RectangleShape2D_71n6b")
 
 [node name="dmg sfx" type="AudioStreamPlayer2D" parent="." unique_id=1284425643]
 stream = ExtResource("3_e04g5")
-volume_db = -20.0
+volume_db = -10.0
 pitch_scale = 2.0
+bus = &"SFX"
 
 [connection signal="animation_finished" from="anim" to="." method="_on_anim_animation_finished"]
 [connection signal="timeout" from="navi-timer" to="." method="_on_navitimer_timeout"]

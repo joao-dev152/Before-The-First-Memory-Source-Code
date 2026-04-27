@@ -80,12 +80,18 @@ func _on_hurtbox_body_entered(body: Node2D) -> void:
 		body.queue_free()
 
 func _die():
+	#coloca reverb no áudio
+	AudioEffectManager.toggle_master_reverb(true)
+	
 	#impede que o jogador ande ou ataque
-	Game.is_in_world = false
+	Game.is_in_menu = true
+	Game.can_attack = false
 	Game.input_enable = false
 	#desativa a colisão do dano
 	$hurtbox/collision.disabled = true
 	#chama a animação de die
+	_animation_tree.active = false
+	$AnimationPlayer.active = false
 	$"dmg-anim".play("die")
 	#espera 1,5 segundos e chama a função de morte do player e deleta o jogador da cena
 	await get_tree().create_timer(1.5).timeout
@@ -103,19 +109,8 @@ func use_skills():
 
 #dash
 func dash():
-	#posição do alvo, direção até o alvo e distância entre o jogador e o alvo
+	#posição do alvo
 	var target_pos := get_canvas_transform().affine_inverse() * MouseSwordControl.mouse_pos
-	var direction := (target_pos - global_position).normalized()
-	var distance := global_position.distance_to(target_pos)
-	
-	#verifica se existe alguma colisão no local alvo
-	$"dash-verify".target_position = direction * distance
-	$"dash-verify".force_raycast_update()
-	
-	#define o destino final
-	var final_destination = target_pos
-	if $"dash-verify".is_colliding():
-		final_destination = $"dash-verify".get_collision_point() - (direction * 10)
 	
 	#cria o tween que fará o dash
 	var tween := create_tween()
@@ -125,7 +120,7 @@ func dash():
 	$hurtbox/collision.disabled = true
 	#faz o movimento e a animação
 	tween.tween_property(self, "scale", Vector2(1.0, 0.5), 0.05)
-	tween.parallel().tween_property(self, "global_position", final_destination, 0.1)
+	tween.parallel().tween_property(self, "global_position", target_pos, 0.1)
 	tween.tween_property(self, "scale", Vector2(1.0, 1.0), 0.05)
 	#quando a animação terminar retoma o movimento e o dano
 	await tween.finished

@@ -7,9 +7,12 @@
 [ext_resource type="Theme" uid="uid://b3mt2ft7itg75" path="res://data/tittle-btn.tres" id="3_xijtx"]
 [ext_resource type="Texture2D" uid="uid://q0umttdepeve" path="res://assets/extra icons/gear.png" id="5_5xn6o"]
 [ext_resource type="Script" uid="uid://dv7eqsh3xa7k0" path="res://classes/ButtonTraduction.gd" id="5_bmgog"]
+[ext_resource type="Texture2D" uid="uid://bgl78kve3huhg" path="res://assets/Itch io.png" id="7_cn2dt"]
 [ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="7_ieuy6"]
 [ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="8_dq8gj"]
+[ext_resource type="Texture2D" uid="uid://c1317mquhh6ou" path="res://assets/Youtube.png" id="8_kag6k"]
 [ext_resource type="Script" uid="uid://bolw450yoaetq" path="res://autoloads/CheckBoxTraduction.gd" id="8_tekb3"]
+[ext_resource type="Texture2D" uid="uid://1fxdvld51klp" path="res://assets/Discord.png" id="9_116hn"]
 [ext_resource type="AudioStream" uid="uid://b387euermcd1h" path="res://assets/music/Comfortable Mystery 3.mp3" id="9_x0ybw"]
 [ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="10_yhj8i"]
 [ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/pause.tres" id="13_d2bdk"]
@@ -26,13 +29,18 @@ action = &"close cfg"
 [sub_resource type="Shortcut" id="Shortcut_tekb3"]
 events = [SubResource("InputEventAction_x0ybw")]
 
-[sub_resource type="InputEventAction" id="InputEventAction_72ij8"]
-action = &"pause"
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yr66m"]
+bg_color = Color(0, 0, 0, 0.50980395)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
 
-[sub_resource type="Shortcut" id="Shortcut_bnxpl"]
-events = [SubResource("InputEventAction_72ij8")]
+[sub_resource type="Theme" id="Theme_cn2dt"]
+Panel/styles/panel = SubResource("StyleBoxFlat_yr66m")
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_72ij8"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kag6k"]
 
 [sub_resource type="InputEventAction" id="InputEventAction_d2bdk"]
 action = &"close cfg"
@@ -164,6 +172,35 @@ layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 8
 icon = ExtResource("5_5xn6o")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/MarginContainer" unique_id=673037657]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="version" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=1264967806]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=1362487337]
+layout_mode = 2
+
+[node name="Itch_io" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1468664230]
+layout_mode = 2
+focus_behavior_recursive = 1
+icon = ExtResource("7_cn2dt")
+flat = true
+
+[node name="Youtube" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1038874028]
+layout_mode = 2
+focus_behavior_recursive = 1
+icon = ExtResource("8_kag6k")
+flat = true
+
+[node name="Discord" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=18462176]
+layout_mode = 2
+focus_behavior_recursive = 1
+icon = ExtResource("9_116hn")
+flat = true
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1691722108]
 color = Color(0.16862746, 0.16862746, 0.3019608, 1)
@@ -316,49 +353,166 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="01" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=702933091]
+[node name="Panel01" type="Panel" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=8745939]
+custom_minimum_size = Vector2(512, 128)
 layout_mode = 2
+theme = SubResource("Theme_cn2dt")
+
+[node name="slot-01" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=1272539056]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme = ExtResource("13_d2bdk")
-disabled = true
-shortcut = SubResource("Shortcut_bnxpl")
-text = "Espaço Vazio - 01"
+text = "Slot 01"
 script = ExtResource("5_bmgog")
-portuguese_text = "Espaço 01"
+portuguese_text = "Slot 01"
 english_text = "Slot 01"
-spanish_text = "Espacio 01"
+spanish_text = "Slot 01"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
-[node name="HSeparator" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=327064996]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
+[node name="Label1" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=1442244131]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_dq8gj")
 
-[node name="02" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1315869240]
+[node name="LabelTraduction" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=1394844544]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_dq8gj")
+script = ExtResource("10_yhj8i")
+portuguese_text = "Slot Vazio"
+english_text = "Empty Slot"
+spanish_text = "Ranura vacía"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HSeparator3" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=828430648]
 layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_kag6k")
+
+[node name="Panel02" type="Panel" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=2014772729]
+custom_minimum_size = Vector2(512, 128)
+layout_mode = 2
+theme = SubResource("Theme_cn2dt")
+
+[node name="slot-02" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=1667690368]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme = ExtResource("13_d2bdk")
-disabled = true
-shortcut = SubResource("Shortcut_bnxpl")
-text = "Espaço Vazio - 02"
+text = "Slot 02"
 script = ExtResource("5_bmgog")
-portuguese_text = "Espaço 02"
+portuguese_text = "Slot 02"
 english_text = "Slot 02"
-spanish_text = "Espacio 02"
+spanish_text = "Slot 02"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
-[node name="HSeparator2" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=985849008]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
+[node name="Label2" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=140983249]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_dq8gj")
 
-[node name="03" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=122996964]
+[node name="LabelTraduction2" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=53877314]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_dq8gj")
+script = ExtResource("10_yhj8i")
+portuguese_text = "Slot Vazio"
+english_text = "Empty Slot"
+spanish_text = "Ranura vacía"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HSeparator4" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=246898445]
 layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_kag6k")
+
+[node name="Panel03" type="Panel" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1905317843]
+custom_minimum_size = Vector2(512, 128)
+layout_mode = 2
+theme = SubResource("Theme_cn2dt")
+
+[node name="slot-03" type="Button" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=1080205814]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme = ExtResource("13_d2bdk")
-disabled = true
-shortcut = SubResource("Shortcut_bnxpl")
-text = "Espaço Vazio - 03"
+text = "Slot 03"
 script = ExtResource("5_bmgog")
-portuguese_text = "Espaço 03"
+portuguese_text = "Slot 03"
 english_text = "Slot 03"
-spanish_text = "Espacio 03"
+spanish_text = "Slot 03"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="Label3" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=971382205]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_dq8gj")
+
+[node name="LabelTraduction3" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=134418728]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_dq8gj")
+script = ExtResource("10_yhj8i")
+portuguese_text = "Slot Vazio"
+english_text = "Empty Slot"
+spanish_text = "Ranura vacía"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="cancel" type="Button" parent="LoadMenu/MarginContainer" unique_id=619125647]
 layout_mode = 2
@@ -371,10 +525,13 @@ icon = ExtResource("7_ieuy6")
 [connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/continue-btn" to="." method="_on_continuebtn_pressed"]
 [connection signal="pressed" from="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/credits-btn" to="." method="_on_creditsbtn_pressed"]
 [connection signal="pressed" from="MarginContainer/MarginContainer/config" to="." method="_on_config_pressed"]
+[connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Itch_io" to="." method="_on_itch_io_pressed"]
+[connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Youtube" to="." method="_on_youtube_pressed"]
+[connection signal="pressed" from="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/Discord" to="." method="_on_discord_pressed"]
 [connection signal="item_selected" from="options/MarginContainer/HBoxContainer/VBoxContainer/Language-selector" to="." method="_on_option_button_item_selected"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun" to="." method="_on_daily_run_pressed"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer2/quit-cfg" to="." method="_on_quitcfg_pressed"]
-[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/01" to="." method="_on_01_slot_pressed"]
-[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/02" to="." method="_on_02_slot_pressed"]
-[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/03" to="." method="_on_03_slot_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01/slot-01" to="." method="_on_01_slot_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/slot-02" to="." method="_on_02_slot_pressed"]
+[connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/slot-03" to="." method="_on_03_slot_pressed"]
 [connection signal="pressed" from="LoadMenu/MarginContainer/cancel" to="." method="_on_cancel_pressed"]

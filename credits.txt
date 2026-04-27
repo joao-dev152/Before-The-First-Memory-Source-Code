@@ -25,11 +25,13 @@ Codes & Plugins
 	Dialogic - por Emilio Coppola
 		Licensed under the MIT License
 
+
+
 🎵 Music & Sound
 
 	Veil of Shattered Memories – por Loudly
 
-	Ossuary 2 - Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4 – por Kevin MacLeod (incompetech.com)
+	Ossuary 2 - Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4, Water Prelude, Phantom from Space, Ghostpocalypse 4 Temptress, Dreamlike, Gnarled Situation, Noble Race, Constance, Exotic Battle – por Kevin MacLeod, To the Ends, Arcadia (incompetech.com)
 		Licensed under Creative Commons: By Attribution 4.0 License
 
 🎨 Art & Visual Assets
@@ -54,6 +56,23 @@ Codes & Plugins
 
 	Gamepad UI / Controller Prompts Pack - por greatdocbrown - [https://greatdocbrown.itch.io/gamepad-ui]
 		Licença CCO 1.0 Universal
+
+	forestVillage_ - por Kevin's Mom's House - [https://kevins-moms-house.itch.io/village]
+		Licença CC0 1.0 Universal (public domain)
+
+	Gizmo Pixel Art FREE 16 x16 items pack - por lhthhh - [https://lht-hhh.itch.io/gizmo-pixel-art]
+		Licença: Uso livre para projetos comerciais e não comerciais
+
+	Pocket Inventory Series #5 : Player Status - por Humble Pixel - [https://humblepixel.itch.io/pocket-inventory-series-5-player-status]
+		Licença: Uso livre para projetos comerciais e não comerciais
+
+	Kyrise's Free 16x16 RPG Icon Pack - por Kyrise - [https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack]
+		Licença: CC BY 4.0[https://creativecommons.org/licenses/by/4.0/]
+
+	shikashis-fantasy-icons-pack - por Matt Firth (shikashipx) e game-icons.net - [https://shikashipx.itch.io/shikashis-fantasy-icons-pack]
+		Licença: CC BY 4.0[https://creativecommons.org/licenses/by/4.0/]
+
+
 
 Fonts
 
