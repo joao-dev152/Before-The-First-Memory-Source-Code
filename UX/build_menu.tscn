@@ -14,8 +14,11 @@
 [ext_resource type="Resource" uid="uid://dmh6jucghmmqp" path="res://amulets/SinergyAmulets/static_charge_amulet.tres" id="10_1g3se"]
 [ext_resource type="Theme" uid="uid://d0gw17ljlkqnk" path="res://data/skill-amulet-theme.tres" id="10_s41nd"]
 [ext_resource type="Resource" uid="uid://dse4i2d6mp1yk" path="res://amulets/ActionAmulets/ancestral_thunder.tres" id="11_bcikf"]
+[ext_resource type="Resource" uid="uid://bwhjpaf1myuc5" path="res://amulets/ActionAmulets/boomerang-gun.tres" id="11_ntx1a"]
 [ext_resource type="Theme" uid="uid://dboh0bf34w4q6" path="res://data/synergy-amulet-theme.tres" id="12_bcikf"]
 [ext_resource type="Script" uid="uid://bq3khrtf4w2c0" path="res://classes/build-slot-button.gd" id="15_s41nd"]
+[ext_resource type="Resource" uid="uid://b4rf3l1q1ot0b" path="res://amulets/SkillAmulets/memory-shield.tres" id="15_tdyfb"]
+[ext_resource type="Resource" uid="uid://dtme6sonso2jl" path="res://amulets/SinergyAmulets/lost_ice.tres" id="17_pm2p4"]
 
 [sub_resource type="InputEventAction" id="InputEventAction_s41nd"]
 action = &"open_inventory"
@@ -26,6 +29,13 @@ events = [SubResource("InputEventAction_s41nd")]
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dwm2s"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s41nd"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_tdyfb"]
+thickness = 2
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_rf6p8"]
+thickness = 2
+vertical = true
 
 [node name="build-menu" type="CanvasLayer" unique_id=2083953788]
 
@@ -244,7 +254,7 @@ theme = ExtResource("7_dwm2s")
 disabled = true
 text = "."
 script = ExtResource("7_n7y8o")
-amulet = ExtResource("11_bcikf")
+amulet = ExtResource("11_ntx1a")
 metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
 
 [node name="slot03" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=2005150529]
@@ -254,6 +264,7 @@ theme = ExtResource("7_dwm2s")
 disabled = true
 text = "."
 script = ExtResource("7_n7y8o")
+amulet = ExtResource("11_bcikf")
 metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
 
 [node name="slot04" type="Button" parent="Control/collection/HBoxContainer/ActionContainer" unique_id=1478123997]
@@ -320,6 +331,7 @@ theme = ExtResource("10_s41nd")
 disabled = true
 text = "."
 script = ExtResource("7_n7y8o")
+amulet = ExtResource("15_tdyfb")
 type = 1
 metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
 
@@ -399,6 +411,7 @@ theme = ExtResource("12_bcikf")
 disabled = true
 text = "."
 script = ExtResource("7_n7y8o")
+amulet = ExtResource("17_pm2p4")
 type = 2
 metadata/_custom_type_script = "uid://bg1d4ny4m8xyc"
 
@@ -567,6 +580,131 @@ disabled = true
 script = ExtResource("15_s41nd")
 type = 1
 metadata/_custom_type_script = "uid://bq3khrtf4w2c0"
+
+[node name="amulet-description" type="MarginContainer" parent="Control" unique_id=531894042]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -640.0
+offset_bottom = -400.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 16
+
+[node name="holder" type="Label" parent="Control/amulet-description" unique_id=1660074856]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("9_n7y8o")
+horizontal_alignment = 1
+vertical_alignment = 2
+script = ExtResource("4_sxtrk")
+portuguese_text = "Descrição:"
+english_text = "Description:"
+spanish_text = "Descripción:"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="Description" type="Label" parent="Control/amulet-description" unique_id=130010967]
+custom_minimum_size = Vector2(576, 165)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("9_n7y8o")
+horizontal_alignment = 1
+autowrap_mode = 2
+script = ExtResource("4_sxtrk")
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="amulet-general" type="MarginContainer" parent="Control" unique_id=125714661]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 640.0
+offset_bottom = -400.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 16
+
+[node name="amulet icon" type="TextureRect" parent="Control/amulet-general" unique_id=726530058]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+stretch_mode = 5
+
+[node name="amulet name" type="Label" parent="Control/amulet-general" unique_id=1762725930]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("9_n7y8o")
+script = ExtResource("4_sxtrk")
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/amulet-general" unique_id=493984498]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="amulet type" type="Label" parent="Control/amulet-general/VBoxContainer" unique_id=1337325863]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("9_n7y8o")
+horizontal_alignment = 1
+script = ExtResource("4_sxtrk")
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="action amulet type" type="Label" parent="Control/amulet-general/VBoxContainer" unique_id=7411638]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("9_n7y8o")
+horizontal_alignment = 1
+script = ExtResource("4_sxtrk")
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="HSeparator" type="HSeparator" parent="Control" unique_id=564394627]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 24.0
+offset_top = -8.0
+offset_right = -24.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+theme_override_styles/separator = SubResource("StyleBoxLine_tdyfb")
+
+[node name="VSeparator" type="VSeparator" parent="Control" unique_id=1674799459]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = 40.0
+offset_right = 2.0
+offset_bottom = -400.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_rf6p8")
 
 [connection signal="pressed" from="Control/quit-holder/quit-btn" to="Control" method="_on_quitbtn_pressed"]
 [connection signal="pressed" from="Control/collection/HBoxContainer/ActionContainer/slot01" to="Control" method="_on_slot_pressed"]

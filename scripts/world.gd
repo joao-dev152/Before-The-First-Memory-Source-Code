@@ -21,6 +21,7 @@ func _ready() -> void:
 	Game.is_in_village = false
 	Game.player = player
 	Game.input_enable = true
+	MemoryShield.reset_counter()
 	if must_clear and exit:
 		for collision in exit.get_children():
 			exit_collision = collision

@@ -7,5 +7,7 @@ extends Resource
 @export_multiline() var description_en: String
 @export_multiline() var description_es: String
 @export var id:String
-@export var amulet_name:String
+@export var amulet_name_pt_br:String
+@export var amulet_name_en:String
+@export var amulet_name_es:String
 @export var weight:int=10

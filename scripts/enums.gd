@@ -24,3 +24,8 @@ enum Platforms{
 	PC,
 	CONSOLE
 }
+#tipos de ação
+enum ActionType{
+	CLICK_POS,
+	PROJECTILES
+}

@@ -424,7 +424,7 @@ _data = {
 
 [node name="Protos" type="CharacterBody2D" unique_id=1776747060 groups=["Enemies"]]
 collision_layer = 4
-collision_mask = 2
+collision_mask = 258
 script = ExtResource("1_7gfp6")
 
 [node name="sprite" type="Sprite2D" parent="." unique_id=1490845063]

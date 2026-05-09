@@ -38,6 +38,9 @@ func _synergy_manager():
 		"static_charge":
 			#não trabalhamos a lógica deste amuleto aqui
 			pass
+		"lost_ice":
+			#não trabalhamos a lógica deste amuleto aqui
+			pass
 
 func _use_skills():
 	if not Game.input_enable:
@@ -50,9 +53,18 @@ func _spawn_attack():
 	if not Game.input_enable:
 		return
 	
-	#cria a instância do ataque e instancia
-	var action_instance := action_amulet.action_scene.instantiate()
-	get_tree().current_scene.add_child(action_instance)
-	#a posição global do ataque é igual a posição no mundo do mouse
-	var world_pos := get_canvas_transform().affine_inverse() * mouse_pos
-	action_instance.global_position = world_pos
+	#chama ações de click pos
+	if action_amulet.action_type == Enums.ActionType.CLICK_POS:
+		#cria a instância do ataque e instancia
+		var action_instance := action_amulet.action_scene.instantiate()
+		get_tree().current_scene.add_child(action_instance)
+		#a posição global do ataque é igual a posição no mundo do mouse
+		var world_pos := get_canvas_transform().affine_inverse() * mouse_pos
+		action_instance.global_position = world_pos
+	elif action_amulet.action_type == Enums.ActionType.PROJECTILES:
+		#cria a instância do ataque e instancia
+		var action_instance := action_amulet.action_scene.instantiate()
+		get_tree().current_scene.add_child(action_instance)
+		#a posição global do ataque é igual a posição do player e a posição do clique é igual a posição do mouse no mundo
+		action_instance.global_position = Game.player.global_position
+		action_instance.click_pos = get_canvas_transform().affine_inverse() * mouse_pos

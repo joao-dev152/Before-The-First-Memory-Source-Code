@@ -40,4 +40,6 @@ func _on_body_exited(_body: Node2D) -> void:
 func _get_loot():
 	$collision.disabled = true
 	$AnimationPlayer.play("hide_prompt")
-	Game.collected_amulets.append(LootManager.get_loot())
+	var loot = LootManager.get_loot()
+	if loot:
+		Game.collected_amulets.append(loot)

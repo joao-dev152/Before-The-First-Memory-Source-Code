@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SkillAmulet" format=3 uid="uid://b4rf3l1q1ot0b"]
+
+[ext_resource type="Texture2D" uid="uid://myw5db3jnvk5" path="res://assets/Amulets/Skill/memory-shield-amulet.png" id="1_ae8tm"]
+[ext_resource type="Script" uid="uid://dbw00ry8mtl7d" path="res://classes/SkillAmulet.gd" id="1_osu6g"]
+
+[resource]
+script = ExtResource("1_osu6g")
+skill_callabe = &"shield"
+icon = ExtResource("1_ae8tm")
+description_pt_br = "Este amuleto te permite criar um escudo com 50 de PS que impede a aproximação de inimigos e te protege contra ataques. Você pode usar somente três deles por sala."
+description_en = "This amulet allows you to create a shield with 50 HP that prevents enemies from approaching and protects you from attacks. You can only use three of them per room."
+description_es = "Este amuleto te permite crear un escudo con 50 puntos de vida que impide que los enemigos se acerquen y te protege de los ataques. Solo puedes usar tres por habitación."
+id = "memory_shield"
+amulet_name_pt_br = "Escudo de Memória"
+amulet_name_en = "Memory Shield"
+amulet_name_es = "Escudo de Memoria"
+weight = 3
+metadata/_custom_type_script = "uid://dbw00ry8mtl7d"

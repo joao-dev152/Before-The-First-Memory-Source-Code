@@ -7,7 +7,12 @@
 script = ExtResource("2_7o031")
 skill_callabe = &"dash"
 icon = ExtResource("1_lax2b")
+description_pt_br = "Este amuleto faz com que você vá, rapidamente, da sua posição atual até o local desejado sem tomar dano ou bater em paredes durante o percurso."
+description_en = "This amulet allows you to quickly travel from your current position to your desired location without taking damage or bumping into walls along the way."
+description_es = "Este amuleto te permite viajar rápidamente desde tu posición actual hasta el lugar deseado sin sufrir daños ni chocar contra las paredes en el camino."
 id = "dash"
-amulet_name = "Dash"
+amulet_name_pt_br = "Traço"
+amulet_name_en = "Dash"
+amulet_name_es = "Estrellarse"
 weight = 8
 metadata/_custom_type_script = "uid://dbw00ry8mtl7d"

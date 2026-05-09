@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bocuyu3eqgf4r"]
+
+[ext_resource type="Script" uid="uid://btgxefwu5q4rn" path="res://scripts/shield.gd" id="1_kd85v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i742n"]
+radius = 30.016663
+
+[node name="shield" type="StaticBody2D" unique_id=606799460]
+collision_layer = 256
+collision_mask = 4
+script = ExtResource("1_kd85v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1607466883]
+shape = SubResource("CircleShape2D_i742n")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1194300392]
+points = PackedVector2Array(-30, 0, -27, 12, -20, 22, -10, 28, 2, 29, 15, 26, 24, 19, 28, 8, 29, -6, 21, -20, 7, -28, -9, -28, -25, -18, -30, 2)
+width = 2.0
+default_color = Color(0.3180198, 0.31801978, 0.31801975, 0.16078432)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1199114680]
+collision_layer = 8
+collision_mask = 16
+
+[node name="Collision" type="CollisionShape2D" parent="Area2D" unique_id=1737974629]
+shape = SubResource("CircleShape2D_i742n")
+debug_color = Color(0, 0, 0, 0.41960785)
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

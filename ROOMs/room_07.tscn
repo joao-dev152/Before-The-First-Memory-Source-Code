@@ -19,7 +19,6 @@ size = Vector2(62, 20)
 [node name="room" type="Node2D" unique_id=2067472914 node_paths=PackedStringArray("player", "exit")]
 script = ExtResource("1_b4odr")
 max_progress = 1
-weight = 7
 player = NodePath("y-sort/player")
 exit = NodePath("exit")
 

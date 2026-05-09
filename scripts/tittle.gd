@@ -20,6 +20,8 @@ extends Control
 @onready var label_traduction_2: LabelTraduction = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/LabelTraduction2
 @onready var label_3: Label = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/Label3
 @onready var label_traduction_3: LabelTraduction = $LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/LabelTraduction3
+@onready var light_effect: PointLight2D = $"light-effect"
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 func _ready() -> void:
 	Game.is_in_menu = true
@@ -68,7 +70,7 @@ func _ready() -> void:
 
 func _on_startbtn_pressed() -> void:
 	Game.is_in_menu = false
-	get_tree().change_scene_to_file("res://ROOMs/room_01.tscn")
+	animation_player.play("fade_out")
 
 func _on_creditsbtn_pressed() -> void:
 	pass # Replace with function body.
@@ -169,3 +171,13 @@ func _set_saves_porcent():
 	else:
 		label_3.hide()
 		label_traduction_3.show()
+
+func _on_timer_timeout() -> void:
+	var light_tween := create_tween()
+	
+	light_tween.tween_property(light_effect, "global_position", Vector2(653.0, randi_range(1229, 1046)), randf_range(0.5, 1.0))
+	light_tween.tween_property(light_effect, "global_position", Vector2(653.0, 1371.0), randf_range(0.5, 1.0))
+
+func _on_animation_player_animation_finished(anim_name: StringName) -> void:
+	if anim_name == "fade_out":
+		get_tree().change_scene_to_file("res://ROOMs/room_01.tscn")

@@ -13,7 +13,7 @@ config_version=5
 config/name="Before The First Memory"
 config/version="0.4 alpha"
 config/tags=PackedStringArray("roguelike")
-run/main_scene="uid://w25mejeci8ot"
+run/main_scene="uid://f7x2hsdnnkgf"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 boot_splash/image="uid://lbx3uj5qtoel"
 config/icon="uid://o3vycfesnut4"
@@ -121,6 +121,7 @@ folder_colors={
 Enemies="Um grupo para armazenar inimigos"
 projectiles=""
 Attacks=""
+"Enemy Attacks"=""
 
 [input]
 
@@ -284,6 +285,7 @@ pointing/emulate_touch_from_mouse=true
 2d_physics/layer_6="enemy hurtbox"
 2d_physics/layer_7="player hitbox"
 2d_physics/layer_8="teleporter"
+2d_physics/layer_9="shield"
 
 [my_game]
 

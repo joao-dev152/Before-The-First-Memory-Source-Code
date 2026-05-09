@@ -5,7 +5,7 @@ var max_life := 100
 var player_life := 100
 var is_diyng := false
 var can_attack := false
-var is_in_menu = false
+var is_in_menu := true
 var progress = 0
 var input_enable := true
 var room_to_boss = 0
@@ -18,7 +18,10 @@ var all_amulets := [
 	preload("res://amulets/ActionAmulets/explosion_amulet.tres"),
 	preload("res://amulets/SkillAmulets/dash_amulet.tres"),
 	preload("res://amulets/SinergyAmulets/static_charge_amulet.tres"),
-	preload("res://amulets/ActionAmulets/ancestral_thunder.tres")
+	preload("res://amulets/ActionAmulets/ancestral_thunder.tres"),
+	preload("res://amulets/ActionAmulets/boomerang-gun.tres"),
+	preload("res://amulets/SinergyAmulets/lost_ice.tres"),
+	preload("res://amulets/SkillAmulets/memory-shield.tres")
 ]
 var collected_amulets := [
 	preload("res://amulets/ActionAmulets/explosion_amulet.tres")
@@ -45,7 +48,6 @@ func _process(_delta: float) -> void:
 	if not can_attack:
 		for node in get_tree().get_nodes_in_group("Attacks"):
 			node.queue_free()
-	
 
 func _update_life():
 	player_life += 10
@@ -69,7 +71,7 @@ func get_daily_seed() -> int:
 func update_file(slot:int):
 	var collected_paths := []
 	for amulet in collected_amulets:
-		if amulet is Amulets:
+		if amulet is Amulets and amulet != null:
 			collected_paths.append(amulet.resource_path)
 	
 	var new_file = {
@@ -96,10 +98,10 @@ func load_save_file(file_path: String):
 	var file = Savesystem.load_file(file_path)
 	
 	progress = file.get("progress", 0)
-	for amulet in file.get("collected_amulets"):
+	for amulet in file.get("collected_amulets", ["res://amulets/ActionAmulets/explosion_amulet.tres"]):
 		if load(amulet) is Amulets:
 			collected_amulets.append(load(amulet))
-	defeated_bosses = file.get("defeated_bosses")
+	defeated_bosses = file.get("defeated_bosses", [])
 	MouseSwordControl.action_amulet = load(file.get("action_path", "res://amulets/ActionAmulets/explosion_amulet.tres")) if file.get("action_path") != "" else preload("res://amulets/ActionAmulets/explosion_amulet.tres")
 	MouseSwordControl.skill_amulet = load(file.get("skill_path")) if file.get("skill_path") != "" else null
 	MouseSwordControl.synergy_amulet = load(file.get("synergy_path")) if file.get("synergy_path") != "" else null

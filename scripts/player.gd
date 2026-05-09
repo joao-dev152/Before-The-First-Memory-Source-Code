@@ -15,6 +15,9 @@ var _state_machine
 #representa o efeito sonoro de dano
 @onready var dmg_sfx: AudioStreamPlayer2D = $"dmg-sfx"
 
+#armazena o escudo do amuleto Memory Shield
+var _shield := preload("res://prefabs/shield.tscn")
+
 func _ready() -> void:
 	#define a state machine como o playback do animation_tree
 	_state_machine = _animation_tree["parameters/playback"]
@@ -79,10 +82,14 @@ func _on_hurtbox_body_entered(body: Node2D) -> void:
 	if body.is_in_group("projectiles"):
 		body.queue_free()
 
+#funcções para ativar e desativar as colisões da hurtbox
+func disable_collision():
+	$hurtbox/collision.disabled = true
+
+func enable_collision():
+	$hurtbox/collision.disabled = false
+
 func _die():
-	#coloca reverb no áudio
-	AudioEffectManager.toggle_master_reverb(true)
-	
 	#impede que o jogador ande ou ataque
 	Game.is_in_menu = true
 	Game.can_attack = false
@@ -104,7 +111,7 @@ func _die():
 #prepara tudo para o uso da habilidade
 func use_skills():
 	#faz a verificação da carga estática
-	if MouseSwordControl.synergy_amulet and MouseSwordControl.synergy_amulet.id == "static_charge":
+	if MouseSwordControl.synergy_amulet and MouseSwordControl.synergy_amulet.id == "static_charge" and !MemoryShield.is_spawned:
 		MouseSwordControl.static_charge_ready = true
 
 #dash
@@ -126,3 +133,11 @@ func dash():
 	await tween.finished
 	Game.input_enable = true
 	$hurtbox/collision.disabled = false
+
+#shield
+func shield():
+	#instância o escudo
+	var shield_instance = _shield.instantiate()
+	
+	#adiciona o escudo a cena
+	add_child(shield_instance)

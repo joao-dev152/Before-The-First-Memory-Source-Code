@@ -17,7 +17,6 @@ func get_loot():
 	
 	if possible_loot.is_empty():
 		return null
-		
 	
 	return pick_weighted_loot_seeded(possible_loot)
 

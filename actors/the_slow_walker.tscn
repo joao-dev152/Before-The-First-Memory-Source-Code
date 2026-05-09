@@ -191,6 +191,17 @@ tracks/0/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
 
 [sub_resource type="Animation" id="Animation_1e6lm"]
 resource_name = "dmg"
@@ -237,7 +248,7 @@ size = Vector2(20, 12)
 
 [node name="the-slow-walker" type="CharacterBody2D" unique_id=641786838 groups=["Enemies"]]
 collision_layer = 4
-collision_mask = 3
+collision_mask = 258
 script = ExtResource("1_71n6b")
 
 [node name="anim" type="AnimatedSprite2D" parent="." unique_id=250762307]

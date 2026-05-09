@@ -6,7 +6,12 @@
 [resource]
 script = ExtResource("1_2qx6u")
 icon = ExtResource("1_82gqu")
+description_pt_br = "Este amuleto faz com que, toda vez que usar uma habilidade, o próximo ataque tenha o dobro do tamanho e dano."
+description_en = "This amulet causes your next attack to be twice as large and damaging every time you use a skill."
+description_es = "Este amuleto hace que tu próximo ataque sea el doble de grande y dañino cada vez que uses una habilidad."
 id = "static_charge"
-amulet_name = "Static Charge"
+amulet_name_pt_br = "Carga Estática"
+amulet_name_en = "Static Charge"
+amulet_name_es = "Carga Estática"
 weight = 3
 metadata/_custom_type_script = "uid://gycsxccfnt3g"
