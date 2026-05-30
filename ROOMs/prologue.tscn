@@ -1,0 +1,404 @@
+[gd_scene format=4 uid="uid://hrvfgai4xjg4"]
+
+[ext_resource type="Script" uid="uid://ikik55htri0i" path="res://scripts/prologue.gd" id="1_bigaa"]
+[ext_resource type="PackedScene" uid="uid://c3ppvj8ltmn6q" path="res://data/tileset/world.tscn" id="1_ivk1i"]
+[ext_resource type="Script" uid="uid://c1dg5y8m4ln1k" path="res://addons/TrackVision/TrackVision2D.gd" id="2_o0o6l"]
+[ext_resource type="PackedScene" uid="uid://tdjfbm6ga3vy" path="res://actors/player.tscn" id="3_bigaa"]
+[ext_resource type="Shader" uid="uid://orbjyprvk2y4" path="res://data/shaders/vignette.gdshader" id="4_o0o6l"]
+[ext_resource type="Script" uid="uid://bhld55a50oq61" path="res://classes/BrokenPhrasesArea.gd" id="6_vnt1c"]
+[ext_resource type="Shape2D" uid="uid://cvrsi3l684t20" path="res://data/collision defaults/prologue areas.tres" id="7_qbaya"]
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="7_qu56p"]
+[ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="8_m1aa0"]
+[ext_resource type="AudioStream" uid="uid://cat8jvl2hu6xg" path="res://assets/sfx/638434__the_isot_is_back__cold-howling-windbreeze-loopable.wav" id="9_m1aa0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vnt1c"]
+size = Vector2(16, 48)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bigaa"]
+shader = ExtResource("4_o0o6l")
+shader_parameter/outerRadius = 1.50000007125
+shader_parameter/MainAlpha = 1.0
+
+[node name="prologue" type="Node2D" unique_id=1174579069]
+script = ExtResource("1_bigaa")
+
+[node name="world" parent="." unique_id=1496120770 instance=ExtResource("1_ivk1i")]
+tile_map_data = PackedByteArray("AAABAAUAAAABAAYAAAABAAYAAAABAAYAAAABAAQAAAABAAYAAAABAAMAAAABAAUAAAACAAMAAAACAAUAAAADAAMAAAACAAUAAAAEAAMAAAACAAUAAAAFAAMAAAADAAUAAAAFAAQAAAAEAAYAAAAEAAQAAAACAAYAAAAEAAUAAAACAAYAAAAEAAYAAAACAAYAAAADAAYAAAACAAYAAAADAAUAAAACAAYAAAADAAQAAAACAAYAAAACAAQAAAACAAYAAAACAAUAAAACAAYAAAACAAYAAAACAAYAAAAFAAUAAAACAAYAAAAFAAYAAAACAAYAAAAGAAUAAAACAAYAAAAGAAYAAAACAAYAAAAHAAUAAAACAAYAAAAHAAYAAAACAAYAAAAIAAUAAAACAAYAAAAIAAYAAAACAAYAAAAJAAUAAAACAAYAAAAJAAYAAAACAAYAAAAKAAUAAAACAAYAAAAKAAYAAAACAAYAAAALAAUAAAACAAYAAAALAAYAAAACAAYAAAAMAAUAAAACAAYAAAAMAAYAAAACAAYAAAANAAUAAAACAAYAAAANAAYAAAACAAYAAAAOAAUAAAACAAYAAAAOAAYAAAACAAYAAAAPAAUAAAACAAYAAAAPAAYAAAACAAYAAAAQAAUAAAACAAYAAAAQAAYAAAACAAYAAAARAAUAAAACAAYAAAARAAYAAAACAAYAAAASAAUAAAACAAYAAAASAAYAAAACAAYAAAATAAUAAAACAAYAAAATAAYAAAACAAYAAAAUAAUAAAACAAYAAAAUAAYAAAACAAYAAAAVAAUAAAACAAYAAAAVAAYAAAACAAYAAAAWAAUAAAACAAYAAAAWAAYAAAACAAYAAAAXAAUAAAACAAYAAAAXAAYAAAACAAYAAAAYAAUAAAACAAYAAAAYAAYAAAACAAYAAAAZAAUAAAACAAYAAAAZAAYAAAACAAYAAAAaAAUAAAACAAYAAAAaAAYAAAACAAYAAAAbAAUAAAACAAYAAAAbAAYAAAACAAYAAAAcAAUAAAACAAYAAAAcAAYAAAACAAYAAAAdAAUAAAACAAYAAAAdAAYAAAACAAYAAAAeAAUAAAACAAYAAAAeAAYAAAACAAYAAAAfAAUAAAACAAYAAAAfAAYAAAACAAYAAAAgAAUAAAACAAYAAAAgAAYAAAACAAYAAAAhAAUAAAACAAYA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AAABAAwAAAAEAAcAAAACAAoAAAAEAAcAAAACAAsAAAAEAAcAAAACAAwAAAAEAAcAAAADAAoAAAAEAAcAAAADAAsAAAAEAAcAAAADAAwAAAAEAAcAAAAEAAoAAAAEAAcAAAAEAAsAAAAEAAcAAAAEAAwAAAAEAAcAAAAFAAoAAAAEAAcAAAAFAAsAAAAEAAcAAAAFAAwAAAAEAAcAAAAGAAoAAAAEAAcAAAAGAAsAAAAEAAcAAAAGAAwAAAAEAAcAAAAHAAoAAAAEAAcAAAAHAAsAAAAEAAcAAAAHAAwAAAAEAAcAAAAGAAkAAAAEAAcAAAAHAAkAAAAEAAcAAAAIAAkAAAAEAAcAAAAIAAoAAAAEAAcAAAAIAAsAAAAEAAcAAAAIAAwAAAAEAAcAAAAJAAkAAAAEAAcAAAAJAAoAAAAEAAcAAAAJAAsAAAAEAAcAAAAJAAwAAAAEAAcAAAAKAAkAAAAEAAcAAAAKAAoAAAAEAAcAAAAKAAsAAAAEAAcAAAAKAAwAAAAEAAcAAAALAAkAAAAEAAcAAAALAAoAAAAEAAcAAAALAAsAAAAEAAcAAAALAAwAAAAEAAcAAAABAAAAAAAEAAcAAAABAAEAAAAEAAcAAAABAAIAAAAEAAcAAAACAAAAAAAEAAcAAAACAAEAAAAEAAcAAAACAAIAAAAEAAcAAAADAAAAAAAEAAcAAAADAAEAAAAEAAcAAAADAAIAAAAEAAcAAAAEAAAAAAAEAAcAAAAEAAEAAAAEAAcAAAAEAAIAAAAEAAcAAAAFAAAAAAAEAAcAAAAFAAEAAAAEAAcAAAAFAAIAAAAEAAcAAAAGAAAAAAAEAAcAAAAGAAEAAAAEAAcAAAAGAAIAAAAEAAcAAAAHAAAAAAAEAAcAAAAHAAEAAAAEAAcAAAAHAAIAAAAEAAcAAAAIAAAAAAAEAAcAAAAIAAEAAAAEAAcAAAAIAAIAAAAEAAcAAAAJAAAAAAAEAAcAAAAJAAEAAAAEAAcAAAAJAAIAAAAEAAcAAAAKAAAAAAAEAAcAAAAKAAEAAAAEAAcAAAAKAAIAAAAEAAcAAAALAAAAAAAEAAcAAAALAAEAAAAEAAcAAAALAAIAAAAEAAcAAAAMAAAAAAAEAAcAAAAMAAEAAAAEAAcAAAAMAAIAAAAEAAcAAAANAAAAAAAEAAcAAAANAAEAAAAEAAcAAAANAAIAAAAEAAcAAAAGAAMAAAAEAAcAAAAHAAMAAAAEAAcAAAAIAAMAAAAEAAcAAAAJAAMAAAAEAAcAAAAKAAMAAAAEAAcAAAALAAMAAAAEAAcAAAAMAAMAAAAEAAcAAAANAAMAAAAEAAcAAAAOAAAAAAAEAAcAAAAOAAEAAAAEAAcAAAAOAAIAAAAEAAcAAAAOAAMAAAAEAAcAAAAPAAAAAAAEAAcAAAAPAAEAAAAEAAcAAAAPAAIAAAAEAAcAAAAPAAMAAAAEAAcAAAAQAAAAAAAEAAcAAAAQAAEAAAAEAAcAAAAQAAIAAAAEAAcAAAAQAAMAAAAEAAcAAAARAAAAAAAEAAcAAAARAAEAAAAEAAcAAAARAAIAAAAEAAcAAAARAAMAAAAEAAcAAAASAAAAAAAEAAcAAAASAAEAAAAEAAcAAAASAAIAAAAEAAcAAAASAAMAAAAEAAcAAAATAAAAAAAEAAcAAAATAAEAAAAEAAcAAAATAAIAAAAEAAcAAAATAAMAAAAEAAcAAAAUAAAAAAAEAAcAAAAUAAEAAAAEAAcAAAAUAAIAAAAEAAcAAAAUAAMAAAAEAAcAAAAVAAAAAAAEAAcAAAAVAAEAAAAEAAcAAAAVAAIAAAAEAAcAAAAVAAMAAAAEAAcAAAAWAAAAAAAEAAcAAAAWAAEAAAAEAAcAAAAWAAIAAAAEAAcAAAAWAAMAAAAEAAcAAAAXAAAAAAAEAAcAAAAXAAEAAAAEAAcAAAAXAAIAAAAEAAcAAAAXAAMAAAAEAAcAAAAYAAAAAAAEAAcAAAAYAAEAAAAEAAcAAAAYAAIAAAAEAAcAAAAYAAMAAAAEAAcAAAAZAAAAAAAEAAcAAAAZAAEAAAAEAAcAAAAZAAIAAAAEAAcAAAAZAAMAAAAEAAcAAAAaAAAAAAAEAAcAAAAaAAEAAAAEAAcAAAAaAAIAAAAEAAcAAAAaAAMAAAAEAAcAAAAbAAAAAAAEAAcAAAAbAAEAAAAEAAcAAAAbAAIAAAAEAAcAAAAbAAMAAAAEAAcAAAAcAAAAAAAEAAcAAAAcAAEAAAAEAAcAAAAcAAIAAAAEAAcAAAAcAAMAAAAEAAcAAAAdAAAAAAAEAAcAAAAdAAEAAAAEAAcAAAAdAAIAAAAEAAcAAAAdAAMAAAAEAAcAAAAeAAAAAAAEAAcAAAAeAAEAAAAEAAcAAAAeAAIAAAAEAAcAAAAeAAMAAAAEAAcAAAAfAAAAAAAEAAcAAAAfAAEAAAAEAAcAAAAfAAIAAAAEAAcAAAAfAAMAAAAEAAcAAAAgAAAAAAAEAAcAAAAgAAEAAAAEAAcAAAAgAAIAAAAEAAcAAAAgAAMAAAAEAAcAAAAhAAAAAAAEAAcAAAAhAAEAAAAEAAcAAAAhAAIAAAAEAAcAAAAhAAMAAAAEAAcAAAAiAAAAAAAEAAcAAAAiAAEAAAAEAAcAAAAiAAIAAAAEAAcAAAAiAAMAAAAEAAcAAAAjAAAAAAAEAAcAAAAjAAEAAAAEAAcAAAAjAAIAAAAEAAcAAAAjAAMAAAAEAAcAAAAkAAAAAAAEAAcAAAAkAAEAAAAEAAcAAAAkAAIAAAAEAAcAAAAkAAMAAAAEAAcAAAAlAAAAAAAEAAcAAAAlAAEAAAAEAAcAAAAlAAIAAAAEAAcAAAAlAAMAAAAEAAcAAAAmAAAAAAAEAAcAAAAmAAEAAAAEAAcAAAAmAAIAAAAEAAcAAAAmAAMAAAAEAAcAAAAnAAAAAAAEAAcAAAAnAAEAAAAEAAcAAAAnAAIAAAAEAAcAAAAnAAMAAAAEAAcAAAAoAAAAAAAEAAcAAAAoAAEAAAAEAAcAAAAoAAIAAAAEAAcAAAAoAAMAAAAEAAcAAAApAAAAAAAEAAcAAAApAAEAAAAEAAcAAAApAAIAAAAEAAcAAAApAAMAAAAEAAcAAAAqAAAAAAAEAAcAAAAqAAEAAAAEAAcAAAAqAAIAAAAEAAcAAAAqAAMAAAAEAAcAAAArAAAAAAAEAAcAAAArAAEAAAAEAAcAAAArAAIAAAAEAAcAAAArAAMAAAAEAAcAAAAsAAAAAAAEAAcAAAAsAAEAAAAEAAcAAAAsAAIAAAAEAAcAAAAsAAMAAAAEAAcAAAAtAAAAAAAEAAcAAAAtAAEAAAAEAAcAAAAtAAIAAAAEAAcAAAAtAAMAAAAEAAcAAAAuAAAAAAAEAAcAAAAuAAEAAAAEAAcAAAAuAAIAAAAEAAcAAAAuAAMAAAAEAAcAAAAvAAAAAAAEAAcAAAAvAAEAAAAEAAcAAAAvAAIAAAAEAAcAAAAvAAMAAAAEAAcAAAAwAAAAAAAEAAcAAAAwAAEAAAAEAAcAAAAwAAIAAAAEAAcAAAAwAAMAAAAEAAcAAAAxAAAAAAAEAAcAAAAxAAEAAAAEAAcAAAAxAAIAAAAEAAcAAAAxAAMAAAAEAAcAAAAyAAAAAAAEAAcAAAAyAAEAAAAEAAcAAAAyAAIAAAAEAAcAAAAyAAMAAAAEAAcAAAAzAAAAAAAEAAcAAAAzAAEAAAAEAAcAAAAzAAIAAAAEAAcAAAAzAAMAAAAEAAcAAAA0AAAAAAAEAAcAAAA0AAEAAAAEAAcAAAA0AAIAAAAEAAcAAAA0AAMAAAAEAAcAAAA1AAAAAAAEAAcAAAA1AAEAAAAEAAcAAAA1AAIAAAAEAAcAAAA1AAMAAAAEAAcAAAA2AAAAAAAEAAcAAAA2AAEAAAAEAAcAAAA2AAIAAAAEAAcAAAA2AAMAAAAEAAcAAAA3AAAAAAAEAAcAAAA3AAEAAAAEAAcAAAA3AAIAAAAEAAcAAAA3AAMAAAAEAAcAAAAMAAkAAAAEAAcAAAAMAAoAAAAEAAcAAAAMAAsAAAAEAAcAAAANAAkAAAAEAAcAAAANAAoAAAAEAAcAAAANAAsAAAAEAAcAAAAOAAkAAAAEAAcAAAAOAAoAAAAEAAcAAAAOAAsAAAAEAAcAAAAPAAkAAAAEAAcAAAAPAAoAAAAEAAcAAAAPAAsAAAAEAAcAAAAQAAkAAAAEAAcAAAAQAAoAAAAEAAcAAAAQAAsAAAAEAAcAAAARAAkAAAAEAAcAAAARAAoAAAAEAAcAAAARAAsAAAAEAAcAAAASAAkAAAAEAAcAAAASAAoAAAAEAAcAAAASAAsAAAAEAAcAAAATAAkAAAAEAAcAAAATAAoAAAAEAAcAAAATAAsAAAAEAAcAAAAUAAkAAAAEAAcAAAAUAAoAAAAEAAcAAAAUAAsAAAAEAAcAAAAVAAkAAAAEAAcAAAAVAAoAAAAEAAcAAAAVAAsAAAAEAAcAAAAWAAkAAAAEAAcAAAAWAAoAAAAEAAcAAAAWAAsAAAAEAAcAAAAXAAkAAAAEAAcAAAAXAAoAAAAEAAcAAAAXAAsAAAAEAAcAAAAYAAkAAAAEAAcAAAAYAAoAAAAEAAcAAAAYAAsAAAAEAAcAAAAZAAkAAAAEAAcAAAAZAAoAAAAEAAcAAAAZAAsAAAAEAAcAAAAaAAkAAAAEAAcAAAAaAAoAAAAEAAcAAAAaAAsAAAAEAAcAAAAbAAkAAAAEAAcAAAAbAAoAAAAEAAcAAAAbAAsAAAAEAAcAAAAcAAkAAAAEAAcAAAAcAAoAAAAEAAcAAAAcAAsAAAAEAAcAAAAdAAkAAAAEAAcAAAAdAAoAAAAEAAcAAAAdAAsAAAAEAAcAAAAeAAkAAAAEAAcAAAAeAAoAAAAEAAcAAAAeAAsAAAAEAAcAAAAfAAkAAAAEAAcAAAAfAAoAAAAEAAcAAAAfAAsAAAAEAAcAAAAgAAkAAAAEAAcAAAAgAAoAAAAEAAcAAAAgAAsAAAAEAAcAAAAhAAkAAAAEAAcAAAAhAAoAAAAEAAcAAAAhAAsAAAAEAAcAAAAiAAkAAAAEAAcAAAAiAAoAAAAEAAcAAAAiAAsAAAAEAAcAAAAjAAkAAAAEAAcAAAAjAAoAAAAEAAcAAAAjAAsAAAAEAAcAAAAkAAkAAAAEAAcAAAAkAAoAAAAEAAcAAAAkAAsAAAAEAAcAAAAlAAkAAAAEAAcAAAAlAAoAAAAEAAcAAAAlAAsAAAAEAAcAAAAmAAkAAAAEAAcAAAAmAAoAAAAEAAcAAAAmAAsAAAAEAAcAAAAnAAkAAAAEAAcAAAAnAAoAAAAEAAcAAAAnAAsAAAAEAAcAAAAoAAkAAAAEAAcAAAAoAAoAAAAEAAcAAAAoAAsAAAAEAAcAAAApAAkAAAAEAAcAAAApAAoAAAAEAAcAAAApAAsAAAAEAAcAAAAqAAkAAAAEAAcAAAAqAAoAAAAEAAcAAAAqAAsAAAAEAAcAAAArAAkAAAAEAAcAAAArAAoAAAAEAAcAAAArAAsAAAAEAAcAAAAsAAkAAAAEAAcAAAAsAAoAAAAEAAcAAAAsAAsAAAAEAAcAAAAtAAkAAAAEAAcAAAAtAAoAAAAEAAcAAAAtAAsAAAAEAAcAAAAuAAkAAAAEAAcAAAAuAAoAAAAEAAcAAAAuAAsAAAAEAAcAAAAvAAkAAAAEAAcAAAAvAAoAAAAEAAcAAAAvAAsAAAAEAAcAAAAwAAkAAAAEAAcAAAAwAAoAAAAEAAcAAAAwAAsAAAAEAAcAAAAxAAkAAAAEAAcAAAAxAAoAAAAEAAcAAAAxAAsAAAAEAAcAAAAyAAkAAAAEAAcAAAAyAAoAAAAEAAcAAAAyAAsAAAAEAAcAAAAzAAkAAAAEAAcAAAAzAAoAAAAEAAcAAAAzAAsAAAAEAAcAAAA0AAkAAAAEAAcAAAA0AAoAAAAEAAcAAAA0AAsAAAAEAAcAAAA1AAkAAAAEAAcAAAA1AAoAAAAEAAcAAAA1AAsAAAAEAAcAAAA2AAkAAAAEAAcAAAA2AAoAAAAEAAcAAAA2AAsAAAAEAAcAAAA3AAkAAAAEAAcAAAA3AAoAAAAEAAcAAAA3AAsAAAAEAAcAAAAMAAwAAAAEAAcAAAANAAwAAAAEAAcAAAAOAAwAAAAEAAcAAAAPAAwAAAAEAAcAAAAQAAwAAAAEAAcAAAARAAwAAAAEAAcAAAASAAwAAAAEAAcAAAATAAwAAAAEAAcAAAAUAAwAAAAEAAcAAAAVAAwAAAAEAAcAAAAWAAwAAAAEAAcAAAAXAAwAAAAEAAcAAAAYAAwAAAAEAAcAAAAZAAwAAAAEAAcAAAAaAAwAAAAEAAcAAAAbAAwAAAAEAAcAAAAcAAwAAAAEAAcAAAAdAAwAAAAEAAcAAAAeAAwAAAAEAAcAAAAfAAwAAAAEAAcAAAAgAAwAAAAEAAcAAAAhAAwAAAAEAAcAAAAiAAwAAAAEAAcAAAAjAAwAAAAEAAcAAAAkAAwAAAAEAAcAAAAlAAwAAAAEAAcAAAAmAAwAAAAEAAcAAAAnAAwAAAAEAAcAAAAoAAwAAAAEAAcAAAApAAwAAAAEAAcAAAAqAAwAAAAEAAcAAAArAAwAAAAEAAcAAAAsAAwAAAAEAAcAAAAtAAwAAAAEAAcAAAAuAAwAAAAEAAcAAAAvAAwAAAAEAAcAAAAwAAwAAAAEAAcAAAAxAAwAAAAEAAcAAAAyAAwAAAAEAAcAAAAzAAwAAAAEAAcAAAA0AAwAAAAEAAcAAAA1AAwAAAAEAAcAAAA2AAwAAAAEAAcAAAA3AAwAAAAEAAcAAAA4AAAAAAAEAAcAAAA4AAEAAAAEAAcAAAA4AAIAAAAEAAcAAAA4AAMAAAAEAAcAAAA4AAQAAAACAAUAAAA4AAUAAAACAAYAAAA4AAYAAAACAAYAAAA4AAcAAAACAAYAAAA4AAgAAAACAAcAAAA4AAkAAAAEAAcAAAA4AAoAAAAEAAcAAAA4AAsAAAAEAAcAAAA4AAwAAAAEAAcAAAA5AAAAAAAEAAcAAAA5AAEAAAAEAAcAAAA5AAIAAAAEAAcAAAA5AAMAAAAEAAcAAAA5AAQAAAACAAUAAAA5AAUAAAACAAYAAAA5AAYAAAACAAYAAAA5AAcAAAACAAYAAAA5AAgAAAACAAcAAAA5AAkAAAAEAAcAAAA5AAoAAAAEAAcAAAA5AAsAAAAEAAcAAAA5AAwAAAAEAAcAAAA6AAAAAAAEAAcAAAA6AAEAAAAEAAcAAAA6AAIAAAAEAAcAAAA6AAMAAAAEAAcAAAA6AAQAAAACAAUAAAA6AAUAAAACAAYAAAA6AAYAAAACAAYAAAA6AAcAAAACAAYAAAA6AAgAAAACAAcAAAA6AAkAAAAEAAcAAAA6AAoAAAAEAAcAAAA6AAsAAAAEAAcAAAA6AAwAAAAEAAcAAAA7AAAAAAAEAAcAAAA7AAEAAAAEAAcAAAA7AAIAAAAEAAcAAAA7AAMAAAAEAAcAAAA7AAQAAAACAAUAAAA7AAUAAAACAAYAAAA7AAYAAAACAAYAAAA7AAcAAAACAAYAAAA7AAgAAAACAAcAAAA7AAkAAAAEAAcAAAA7AAoAAAAEAAcAAAA7AAsAAAAEAAcAAAA7AAwAAAAEAAcAAAA8AAAAAAAEAAcAAAA8AAEAAAAEAAcAAAA8AAIAAAAEAAcAAAA8AAMAAAAEAAcAAAA8AAQAAAACAAUAAAA8AAUAAAACAAYAAAA8AAYAAAACAAYAAAA8AAcAAAACAAYAAAA8AAgAAAACAAcAAAA8AAkAAAAEAAcAAAA8AAoAAAAEAAcAAAA8AAsAAAAEAAcAAAA8AAwAAAAEAAcAAAA9AAAAAAAEAAcAAAA9AAEAAAAEAAcAAAA9AAIAAAAEAAcAAAA9AAMAAAAEAAcAAAA9AAQAAAACAAUAAAA9AAUAAAACAAYAAAA9AAYAAAACAAYAAAA9AAcAAAACAAYAAAA9AAgAAAACAAcAAAA9AAkAAAAEAAcAAAA9AAoAAAAEAAcAAAA9AAsAAAAEAAcAAAA9AAwAAAAEAAcAAAA+AAAAAAAEAAcAAAA+AAEAAAAEAAcAAAA+AAIAAAAEAAcAAAA+AAMAAAAEAAcAAAA+AAQAAAACAAUAAAA+AAUAAAACAAYAAAA+AAYAAAACAAYAAAA+AAcAAAACAAYAAAA+AAgAAAACAAcAAAA+AAkAAAAEAAcAAAA+AAoAAAAEAAcAAAA+AAsAAAAEAAcAAAA+AAwAAAAEAAcAAAA/AAAAAAAEAAcAAAA/AAEAAAAEAAcAAAA/AAIAAAAEAAcAAAA/AAMAAAAEAAcAAAA/AAQAAAACAAUAAAA/AAUAAAACAAYAAAA/AAYAAAACAAYAAAA/AAcAAAACAAYAAAA/AAgAAAACAAcAAAA/AAkAAAAEAAcAAAA/AAoAAAAEAAcAAAA/AAsAAAAEAAcAAAA/AAwAAAAEAAcAAABAAAAAAAAEAAcAAABAAAEAAAAEAAcAAABAAAIAAAAEAAcAAABAAAMAAAAEAAcAAABAAAQAAAACAAUAAABAAAUAAAACAAYAAABAAAYAAAACAAYAAABAAAcAAAACAAYAAABAAAgAAAACAAcAAABAAAkAAAAEAAcAAABAAAoAAAAEAAcAAABAAAsAAAAEAAcAAABAAAwAAAAEAAcAAABBAAAAAAAEAAcAAABBAAEAAAAEAAcAAABBAAIAAAAEAAcAAABBAAMAAAAEAAcAAABBAAQAAAACAAUAAABBAAUAAAACAAYAAABBAAYAAAACAAYAAABBAAcAAAACAAYAAABBAAgAAAACAAcAAABBAAkAAAAEAAcAAABBAAoAAAAEAAcAAABBAAsAAAAEAAcAAABBAAwAAAAEAAcAAABCAAAAAAAEAAcAAABCAAEAAAAEAAcAAABCAAIAAAAEAAcAAABCAAMAAAAEAAcAAABCAAQAAAACAAUAAABCAAUAAAACAAYAAABCAAYAAAACAAYAAABCAAcAAAACAAYAAABCAAgAAAACAAcAAABCAAkAAAAEAAcAAABCAAoAAAAEAAcAAABCAAsAAAAEAAcAAABCAAwAAAAEAAcAAABDAAAAAAAEAAcAAABDAAEAAAAEAAcAAABDAAIAAAAEAAcAAABDAAMAAAAEAAcAAABDAAQAAAACAAUAAABDAAUAAAACAAYAAABDAAYAAAACAAYAAABDAAcAAAACAAYAAABDAAgAAAACAAcAAABDAAkAAAAEAAcAAABDAAoAAAAEAAcAAABDAAsAAAAEAAcAAABDAAwAAAAEAAcAAABEAAAAAAAEAAcAAABEAAEAAAAEAAcAAABEAAIAAAAEAAcAAABEAAMAAAAEAAcAAABEAAQAAAACAAUAAABEAAUAAAACAAYAAABEAAYAAAACAAYAAABEAAcAAAACAAYAAABEAAgAAAACAAcAAABEAAkAAAAEAAcAAABEAAoAAAAEAAcAAABEAAsAAAAEAAcAAABEAAwAAAAEAAcAAABFAAAAAAAEAAcAAABFAAEAAAAEAAcAAABFAAIAAAAEAAcAAABFAAMAAAAEAAcAAABFAAQAAAACAAUAAABFAAUAAAACAAYAAABFAAYAAAACAAYAAABFAAcAAAACAAYAAABFAAgAAAACAAcAAABFAAkAAAAEAAcAAABFAAoAAAAEAAcAAABFAAsAAAAEAAcAAABFAAwAAAAEAAcAAAA=")
+
+[node name="TrackVision2D" type="Camera2D" parent="." unique_id=1350844688 node_paths=PackedStringArray("target")]
+position = Vector2(56, 112)
+zoom = Vector2(5, 5)
+limit_left = 0
+limit_right = 1120
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+editor_draw_limits = true
+script = ExtResource("2_o0o6l")
+target = NodePath("../player")
+move_y = false
+metadata/_custom_type_script = "uid://c1dg5y8m4ln1k"
+
+[node name="player" parent="." unique_id=653032509 instance=ExtResource("3_bigaa")]
+position = Vector2(56, 112)
+collision_mask = 514
+
+[node name="room end" type="Area2D" parent="." unique_id=46844617]
+position = Vector2(1120, 104)
+collision_layer = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="room end" unique_id=2042987783]
+position = Vector2(-8, 0)
+shape = SubResource("RectangleShape2D_vnt1c")
+
+[node name="text_areas" type="Node" parent="." unique_id=463139168]
+
+[node name="BrokenPhrasesArea" type="Area2D" parent="text_areas" unique_id=2030270127 node_paths=PackedStringArray("label")]
+position = Vector2(128, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea" unique_id=859667401]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea2" type="Area2D" parent="text_areas" unique_id=1616548377 node_paths=PackedStringArray("label")]
+position = Vector2(192, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction2")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea2" unique_id=265782801]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea3" type="Area2D" parent="text_areas" unique_id=769079198 node_paths=PackedStringArray("label")]
+position = Vector2(232, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction6")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea3" unique_id=370812514]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea4" type="Area2D" parent="text_areas" unique_id=619574823 node_paths=PackedStringArray("label")]
+position = Vector2(288, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction3")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea4" unique_id=1200297659]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea5" type="Area2D" parent="text_areas" unique_id=2132583884 node_paths=PackedStringArray("label")]
+position = Vector2(376, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction4")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea5" unique_id=94467351]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea6" type="Area2D" parent="text_areas" unique_id=641433594 node_paths=PackedStringArray("label")]
+position = Vector2(456, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction5")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea6" unique_id=90915680]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea7" type="Area2D" parent="text_areas" unique_id=1003658181 node_paths=PackedStringArray("label")]
+position = Vector2(528, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction7")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea7" unique_id=2042724239]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea8" type="Area2D" parent="text_areas" unique_id=2033541423 node_paths=PackedStringArray("label")]
+position = Vector2(576, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction7")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea8" unique_id=758045861]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea9" type="Area2D" parent="text_areas" unique_id=1652992486 node_paths=PackedStringArray("label")]
+position = Vector2(624, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction8")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea9" unique_id=423489505]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea10" type="Area2D" parent="text_areas" unique_id=1377970696 node_paths=PackedStringArray("label")]
+position = Vector2(688, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction8")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea10" unique_id=182294384]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea11" type="Area2D" parent="text_areas" unique_id=548765819 node_paths=PackedStringArray("label")]
+position = Vector2(768, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction9")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea11" unique_id=910187076]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea12" type="Area2D" parent="text_areas" unique_id=782928745 node_paths=PackedStringArray("label")]
+position = Vector2(840, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction10")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea12" unique_id=605290625]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea13" type="Area2D" parent="text_areas" unique_id=1102343787 node_paths=PackedStringArray("label")]
+position = Vector2(888, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction11")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea13" unique_id=398427426]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="BrokenPhrasesArea14" type="Area2D" parent="text_areas" unique_id=1135433302 node_paths=PackedStringArray("label")]
+position = Vector2(936, 104)
+collision_layer = 512
+script = ExtResource("6_vnt1c")
+label = NodePath("../../broken_phrases/LabelTraduction11")
+metadata/_custom_type_script = "uid://bhld55a50oq61"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="text_areas/BrokenPhrasesArea14" unique_id=794255491]
+position = Vector2(7, 0)
+shape = ExtResource("7_qbaya")
+
+[node name="broken_phrases" type="Node" parent="." unique_id=129251866]
+
+[node name="LabelTraduction" type="Label" parent="broken_phrases" unique_id=2980804]
+top_level = true
+offset_left = 144.0
+offset_top = 40.0
+offset_right = 184.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 12
+text = "!#@... É você?"
+script = ExtResource("8_m1aa0")
+portuguese_text = "!#@... É você?"
+english_text = "!#@... It's you?"
+spanish_text = "!#@... ¿Es tú?"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction2" type="Label" parent="broken_phrases" unique_id=2088458380]
+top_level = true
+offset_left = 216.0
+offset_top = 144.0
+offset_right = 256.0
+offset_bottom = 167.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Um caminhão..."
+script = ExtResource("8_m1aa0")
+portuguese_text = "Um caminhão..."
+english_text = "A Truck..."
+spanish_text = "Un camión..."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction3" type="Label" parent="broken_phrases" unique_id=414375392]
+top_level = true
+offset_left = 328.0
+offset_top = 48.0
+offset_right = 368.0
+offset_bottom = 71.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Mouse + amuleto = arma poderosa"
+script = ExtResource("8_m1aa0")
+portuguese_text = "Mouse + amuleto = arma poderosa"
+english_text = "Mouse + amulet = powerful weapon"
+spanish_text = "Ratón + amuleto = arma poderosa"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction4" type="Label" parent="broken_phrases" unique_id=556585163]
+top_level = true
+offset_left = 408.0
+offset_top = 144.0
+offset_right = 504.0
+offset_bottom = 167.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Clique esquerdo... ataque"
+script = ExtResource("8_m1aa0")
+portuguese_text = "Clique esquerdo... ataque"
+english_text = "Left click...attack"
+spanish_text = "Clic izquierdo...atacar"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction5" type="Label" parent="broken_phrases" unique_id=508329787]
+top_level = true
+offset_left = 480.0
+offset_top = 40.0
+offset_right = 581.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Clique direito... habilidade?"
+script = ExtResource("8_m1aa0")
+portuguese_text = "Clique direito... habilidade?"
+english_text = "Right-click... skill?"
+spanish_text = "Clic derecho... ¿habilidad?"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction6" type="Label" parent="broken_phrases" unique_id=675538359]
+top_level = true
+offset_left = 248.0
+offset_top = 40.0
+offset_right = 288.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Sinergia... Funciona sem comando?"
+script = ExtResource("8_m1aa0")
+portuguese_text = "Sinergia... Funciona sem comando?"
+english_text = "Synergy... Does it work without being commanded?"
+spanish_text = "Sinergia... ¿Funciona sin necesidad de órdenes?"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction7" type="Label" parent="broken_phrases" unique_id=120564702]
+top_level = true
+offset_left = 616.0
+offset_top = 32.0
+offset_right = 656.0
+offset_bottom = 55.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Não sei onde estou?"
+script = ExtResource("8_m1aa0")
+portuguese_text = "Não sei onde estou?"
+english_text = "I don't know where I am?"
+spanish_text = "No sé dónde estoy."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction8" type="Label" parent="broken_phrases" unique_id=50722010]
+top_level = true
+offset_left = 680.0
+offset_top = 152.0
+offset_right = 772.0
+offset_bottom = 175.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Está escuro, mas claro"
+script = ExtResource("8_m1aa0")
+portuguese_text = "Está escuro, mas claro"
+english_text = "It's dark, but bright."
+spanish_text = "Está oscuro, pero luminoso."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction9" type="Label" parent="broken_phrases" unique_id=147962751]
+top_level = true
+offset_left = 792.0
+offset_top = 48.0
+offset_right = 832.0
+offset_bottom = 71.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Como..."
+script = ExtResource("8_m1aa0")
+portuguese_text = "Como..."
+english_text = "As..."
+spanish_text = "Como..."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction10" type="Label" parent="broken_phrases" unique_id=973653273]
+top_level = true
+offset_left = 880.0
+offset_top = 48.0
+offset_right = 920.0
+offset_bottom = 71.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Acorde..."
+script = ExtResource("8_m1aa0")
+portuguese_text = "Acorde..."
+english_text = "Get up..."
+spanish_text = "Acorde..."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelTraduction11" type="Label" parent="broken_phrases" unique_id=1142442480]
+top_level = true
+offset_left = 936.0
+offset_top = 144.0
+offset_right = 976.0
+offset_bottom = 167.0
+theme_override_fonts/font = ExtResource("7_qu56p")
+theme_override_font_sizes/font_size = 8
+text = "Volte..."
+script = ExtResource("8_m1aa0")
+portuguese_text = "Volte..."
+english_text = "Come back..."
+spanish_text = "Regresar..."
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=483152688]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=2013225561]
+material = SubResource("ShaderMaterial_bigaa")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1431176801]
+process_mode = 3
+stream = ExtResource("9_m1aa0")
+autoplay = true
+
+[connection signal="body_entered" from="room end" to="." method="_on_room_end_body_entered"]
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]

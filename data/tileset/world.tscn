@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c3ppvj8ltmn6q"]
+
+[ext_resource type="TileSet" uid="uid://bamh7g2o0pegb" path="res://data/tileset/World.tres" id="1_fh8d7"]
+
+[node name="world" type="TileMapLayer" unique_id=1496120770]
+z_index = -1
+tile_set = ExtResource("1_fh8d7")

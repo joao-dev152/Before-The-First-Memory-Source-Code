@@ -80,3 +80,23 @@ func movement_camera(duration : float, to : Vector2, need_to_back:bool=true, cal
 	
 	target.set_physics_process(true)
 	target.set_process(true)
+
+func _change_pivot(new_target:Node2D, pause_game_during_anim = false, time_scale = 0.001, change_target_animated = false, duration: float = 0.4):
+	if new_target == null:
+		return
+	
+	if pause_game_during_anim:
+		Engine.time_scale = time_scale
+	
+	if change_target_animated:
+		follow_player = false
+		var movement_tween := create_tween()
+		movement_tween.tween_property(self, "global_position", new_target.global_position, duration)
+		await movement_tween.finished
+		Engine.time_scale = 1.0
+		target = new_target
+		follow_player = true
+	else:
+		target = new_target
+		Engine.time_scale = 1.0
+		follow_player = true

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dtyvgx5orxb6g"]
+
+[ext_resource type="TileSet" uid="uid://dsaul4vdhui2" path="res://data/tileset/Resources.tres" id="1_1vw17"]
+
+[node name="resources" type="TileMapLayer" unique_id=74172516]
+y_sort_enabled = true
+tile_set = ExtResource("1_1vw17")

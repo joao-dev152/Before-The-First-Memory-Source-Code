@@ -1,0 +1,16 @@
+[style name="Narrator_style"]
+\---: From here on out, you'll have to face every kind of threat and danger you can imagine.
+\---: Are you sure you want to continue?
+- Yes.
+	\---: A courageous choice... or perhaps a foolish one. Let me prepare you for what comes next.
+	\---: You will use this mouse on your screen to protect yourself. Your will is manifested through the left click\: your Action Amulet will attack.
+	\---: Your skill lies in the right click\: your Skill Amulet will be used.
+	\---: Synergy charms are passive and will give you advantages under certain conditions.
+	\---: From now on, you have decided that you will face great dangers to discover your origin.
+	Narrator: I'm sorry, I forgot to introduce myself. I am The Narrator, and I will accompany you on your journey, giving you tips on what to do.
+	do RoomManager.change()
+	[end_timeline]
+- No.
+	\---: Goodbye...
+	do QuitGameOnDialog.quit()
+	[end_timeline]

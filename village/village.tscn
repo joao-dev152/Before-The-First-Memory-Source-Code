@@ -1,9 +1,9 @@
 [gd_scene format=4 uid="uid://brufxvu2l7sau"]
 
 [ext_resource type="Script" uid="uid://hjfxgvojpb6a" path="res://village/village.gd" id="1_feg5c"]
-[ext_resource type="PackedScene" uid="uid://c3ppvj8ltmn6q" path="res://data/world.tscn" id="2_jxqum"]
+[ext_resource type="PackedScene" uid="uid://c3ppvj8ltmn6q" path="res://data/tileset/world.tscn" id="2_jxqum"]
 [ext_resource type="Script" uid="uid://c1dg5y8m4ln1k" path="res://addons/TrackVision/TrackVision2D.gd" id="3_pa48w"]
-[ext_resource type="PackedScene" uid="uid://dtyvgx5orxb6g" path="res://data/resources.tscn" id="4_52jqx"]
+[ext_resource type="PackedScene" uid="uid://dtyvgx5orxb6g" path="res://data/tileset/resources.tscn" id="4_52jqx"]
 [ext_resource type="PackedScene" uid="uid://tdjfbm6ga3vy" path="res://actors/player.tscn" id="5_cyjsm"]
 [ext_resource type="PackedScene" uid="uid://dtoi8goafnmx3" path="res://prefabs/house.tscn" id="6_jxqum"]
 [ext_resource type="PackedScene" uid="uid://nnxs0d051wgj" path="res://Menu/pause.tscn" id="7_naskv"]

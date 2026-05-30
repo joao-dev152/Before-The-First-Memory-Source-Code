@@ -9,7 +9,6 @@ var _fireball := preload("res://prefabs/fireball.tscn")
 
 @onready var _animation_tree: AnimationTree = $AnimationTree
 @onready var fireball_spawnpoint: Marker2D = $"fireball-spawnpoint"
-@onready var dmg_anim: AnimationPlayer = $"dmg-anim"
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var animation_tree: AnimationTree = $AnimationTree
 @onready var sprite: Sprite2D = $sprite
@@ -65,7 +64,7 @@ func _attack():
 
 func _on_hurtbox_area_entered(area: Area2D) -> void:
 	life -= area.damage
-	dmg_anim.play("dmg")
+	$"dmg-anim".play("dmg")
 	$"dmg sfx".play()
 	
 	if MouseSwordControl.synergy_amulet == preload("res://amulets/SinergyAmulets/lost_ice.tres") and !is_freezed:

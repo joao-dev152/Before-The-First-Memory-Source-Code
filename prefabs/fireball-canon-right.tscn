@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://dmsihuak2nhbw"]
+
+[ext_resource type="Script" uid="uid://b4te2srqwt52w" path="res://scripts/shooter_ball.gd" id="1_wkntx"]
+[ext_resource type="Texture2D" uid="uid://bp1y52y1g3a1p" path="res://assets/fire ball canon/sheet2.png" id="2_g75xu"]
+[ext_resource type="AudioStream" uid="uid://p2oi6l7bj0pf" path="res://assets/sfx/damage.mp3" id="3_6vmdc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqvim"]
+size = Vector2(7, 2)
+
+[sub_resource type="Animation" id="Animation_gdbx1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_abg7p"]
+resource_name = "attack"
+length = 0.96666664
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.43333334, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.6),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_attack"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_fe6yt"]
+resource_name = "idle"
+length = 1.2666667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.43, 0.8666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 0, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qjprg"]
+_data = {
+&"RESET": SubResource("Animation_gdbx1"),
+&"attack": SubResource("Animation_abg7p"),
+&"idle": SubResource("Animation_fe6yt")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4aejh"]
+animation = &"attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ndx7s"]
+animation = &"die"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_woma4"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_erup6"]
+animation = &"recharge"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5ld72"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_p4y26"]
+advance_mode = 2
+advance_condition = &"can_attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xwrck"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4mno8"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gd53g"]
+advance_mode = 2
+advance_condition = &"is_dead"
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_lqyom"]
+states/Start/position = Vector2(177, 91)
+states/attack/node = SubResource("AnimationNodeAnimation_4aejh")
+states/attack/position = Vector2(413, 167)
+states/die/node = SubResource("AnimationNodeAnimation_ndx7s")
+states/die/position = Vector2(288, 197)
+states/idle/node = SubResource("AnimationNodeAnimation_woma4")
+states/idle/position = Vector2(288, 91)
+states/recharge/node = SubResource("AnimationNodeAnimation_erup6")
+states/recharge/position = Vector2(601, 91)
+transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_5ld72"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_p4y26"), "attack", "recharge", SubResource("AnimationNodeStateMachineTransition_xwrck"), "recharge", "idle", SubResource("AnimationNodeStateMachineTransition_4mno8"), "idle", "die", SubResource("AnimationNodeStateMachineTransition_gd53g")]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ce0pa"]
+size = Vector2(60, 128)
+
+[node name="fireball-canon" type="CharacterBody2D" unique_id=1776747060 groups=["Enemies"]]
+collision_layer = 4
+collision_mask = 258
+script = ExtResource("1_wkntx")
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1490845063]
+y_sort_enabled = true
+position = Vector2(0, -8)
+texture = ExtResource("2_g75xu")
+hframes = 5
+
+[node name="collision" type="CollisionShape2D" parent="." unique_id=857172126]
+position = Vector2(-2.5, -1)
+shape = SubResource("RectangleShape2D_dqvim")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1588726604]
+libraries/ = SubResource("AnimationLibrary_qjprg")
+speed_scale = 1.5
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1487723414]
+active = false
+tree_root = SubResource("AnimationNodeStateMachine_lqyom")
+anim_player = NodePath("../AnimationPlayer")
+parameters/conditions/can_attack = false
+parameters/conditions/is_dead = false
+
+[node name="find-player-area" type="Area2D" parent="." unique_id=361647811]
+position = Vector2(0, -8)
+collision_layer = 0
+
+[node name="collision" type="CollisionShape2D" parent="find-player-area" unique_id=582619880]
+visible = false
+position = Vector2(30, 1)
+shape = SubResource("RectangleShape2D_ce0pa")
+
+[node name="fireball-spawnpoint" type="Marker2D" parent="." unique_id=1166572764]
+position = Vector2(0, -8)
+
+[node name="fireball-sfx" type="AudioStreamPlayer2D" parent="." unique_id=1334281122]
+stream = ExtResource("3_6vmdc")
+volume_db = -10.0
+pitch_scale = 0.6
+bus = &"SFX"
+
+[connection signal="body_entered" from="find-player-area" to="." method="_on_findplayerarea_body_entered"]
+[connection signal="body_exited" from="find-player-area" to="." method="_on_findplayerarea_body_exited"]

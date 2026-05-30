@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://btvurk7vi6557"]
+
+[ext_resource type="Script" uid="uid://bktndsbm8pk3v" path="res://scripts/plate.gd" id="1_1rwj6"]
+[ext_resource type="Texture2D" uid="uid://mhnr8ofubolp" path="res://assets/fantasy_ [version 2.0]/forest_/forest_ [resources].png" id="2_r1vct"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ceqbe"]
+size = Vector2(12, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2q5fk"]
+size = Vector2(12, 12)
+
+[node name="plate" type="Area2D" unique_id=1233764566]
+collision_layer = 2048
+script = ExtResource("1_1rwj6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=36112764]
+y_sort_enabled = true
+position = Vector2(0, -10)
+texture = ExtResource("2_r1vct")
+region_enabled = true
+region_rect = Rect2(16, 112, 16, 32)
+
+[node name="collision_wall" type="StaticBody2D" parent="." unique_id=1980508723]
+collision_layer = 2048
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collision_wall" unique_id=1295173829]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_ceqbe")
+debug_color = Color(1.6744707e-10, 0.00014583016, 0.000206369, 0.41960785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1734452225]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_2q5fk")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Before The First Memory"
-config/version="0.4 alpha"
+config/version="0.5 alpha"
 config/tags=PackedStringArray("roguelike")
 run/main_scene="uid://f7x2hsdnnkgf"
 config/features=PackedStringArray("4.6", "GL Compatibility")
@@ -41,6 +41,9 @@ ScreenEffects="*uid://cguvspgccm4cl"
 BossUI="*uid://c8u25i1u27wrr"
 ControlFeedback="*uid://c4arpugacxpj2"
 ConsoleNoControl="*uid://bxvegnohal7ae"
+GlobalCanvasModulate="*uid://d0ijvrh2xg6s5"
+QuitGameOnDialog="*uid://bratu3ljfoubp"
+NPCFileManager="*uid://cogpw288nqfsl"
 
 [debug]
 
@@ -48,16 +51,23 @@ file_logging/enable_file_logging=true
 
 [dialogic]
 
-directories/dch_directory={}
-directories/dtl_directory={
-"tutorial-PtBr": "res://dialogs/tutorial-PtBr.dtl",
-"tutorial-english": "res://dialogs/tutorial-english.dtl",
-"tutorial-spanish": "res://dialogs/tutorial-spanish.dtl"
+directories/dch_directory={
+"---": "res://data/dialogs/characters/---.dch",
+"Narrador": "res://data/dialogs/characters/Narrador.dch",
+"Narrator": "res://data/dialogs/characters/Narrator.dch"
 }
-layout/style_directory={}
+directories/dtl_directory={
+"hallway_end-en": "res://data/dialogs/hallway_end-en.dtl",
+"hallway_end-es": "res://data/dialogs/hallway_end-es.dtl",
+"hallway_end-ptbr": "res://data/dialogs/hallway_end-ptbr.dtl"
+}
+layout/style_directory={
+"": "res://data/dialogs/Narrator_style.tres",
+"Narrator_style": "res://data/dialogs/Narrator_style.tres"
+}
 glossary/default_case_sensitive=true
-layout/style_list=[]
-layout/default_style="Default"
+layout/style_list=["res://data/dialogs/Narrator_style.tres"]
+layout/default_style="res://data/dialogs/Narrator_style.tres"
 variables={}
 extensions_folder="res://addons/dialogic_additions"
 text/letter_speed=0.01
@@ -113,7 +123,8 @@ enabled=PackedStringArray("res://addons/TrackVision/plugin.cfg", "res://addons/d
 
 folder_colors={
 "res://addons/": "gray",
-"res://data/": "gray"
+"res://data/": "gray",
+"res://data/dialogs/": "gray"
 }
 
 [global_group]
@@ -286,6 +297,9 @@ pointing/emulate_touch_from_mouse=true
 2d_physics/layer_7="player hitbox"
 2d_physics/layer_8="teleporter"
 2d_physics/layer_9="shield"
+2d_physics/layer_10="text_trigger"
+2d_physics/layer_11="house_triggers"
+2d_physics/layer_12="plates"
 
 [my_game]
 

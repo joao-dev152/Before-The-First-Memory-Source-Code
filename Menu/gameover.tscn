@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://v2c56n5y80dl" path="res://scripts/gameover.gd" id="1_et7cf"]
 [ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="2_283ng"]
-[ext_resource type="Theme" uid="uid://b3mt2ft7itg75" path="res://data/tittle-btn.tres" id="3_r4hdr"]
+[ext_resource type="Theme" uid="uid://b3mt2ft7itg75" path="res://data/themes/tittle-btn.tres" id="3_r4hdr"]
 [ext_resource type="Script" uid="uid://dv7eqsh3xa7k0" path="res://classes/ButtonTraduction.gd" id="4_0w34b"]
-[ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/pause.tres" id="5_0w34b"]
+[ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/themes/pause.tres" id="5_0w34b"]
 [ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="6_05nnf"]
 [ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="7_36pc6"]
 [ext_resource type="AudioStream" uid="uid://crw6n57wggb0r" path="res://assets/music/Fairytale Waltz.mp3" id="8_05nnf"]

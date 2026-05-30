@@ -26,6 +26,7 @@ extends Control
 func _ready() -> void:
 	Game.is_in_menu = true
 	get_tree().paused = false
+	ThunderEfect.get_node("PointLight2D").enabled = false
 	Dialogic.end_timeline()
 	start_btn.grab_focus()
 	Game.is_in_menu = true
@@ -69,7 +70,7 @@ func _ready() -> void:
 		Options.daily_seed_enabled = false
 
 func _on_startbtn_pressed() -> void:
-	Game.is_in_menu = false
+	Game.can_attack = false
 	animation_player.play("fade_out")
 
 func _on_creditsbtn_pressed() -> void:
@@ -180,4 +181,8 @@ func _on_timer_timeout() -> void:
 
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 	if anim_name == "fade_out":
-		get_tree().change_scene_to_file("res://ROOMs/room_01.tscn")
+		get_tree().change_scene_to_file("res://UX/first_cutscene.tscn")
+
+#quando o botão para ir para o gerenciador de mods for pressionado
+func _on_button_traduction_pressed() -> void:
+	get_tree().change_scene_to_file("res://Menu/menu_mods.tscn")

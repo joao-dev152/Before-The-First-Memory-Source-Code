@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://d2pnt43r1tb2b"]
+
+[ext_resource type="Script" uid="uid://du0fuud3kbk7o" path="res://scripts/menu_mods.gd" id="1_tya1l"]
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="1_yn2f0"]
+[ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="2_tya1l"]
+[ext_resource type="Script" uid="uid://dv7eqsh3xa7k0" path="res://classes/ButtonTraduction.gd" id="4_76hbx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ppg43"]
+
+[node name="MenuMods" type="Control" unique_id=1706089618]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tya1l")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2072341887]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.13333334, 0.1254902, 0.20392157, 1)
+
+[node name="tittle" type="Label" parent="." unique_id=1608030142]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -167.0
+offset_right = 167.0
+offset_bottom = 77.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_yn2f0")
+theme_override_font_sizes/font_size = 64
+text = "Seus Mods:"
+script = ExtResource("2_tya1l")
+portuguese_text = "Seus Mods:"
+english_text = "Your Mods:"
+spanish_text = "Tus Modificaciones:"
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1277575060]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = 74.0
+offset_right = -30.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=685237144]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1114024813]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1494327935]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="save_and_reload" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1014206432]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_yn2f0")
+text = "Salvar e recarregar"
+script = ExtResource("4_76hbx")
+portuguese_text = "Salvar e recarregar"
+english_text = "Save and Reload"
+spanish_text = "Guardar y recargar"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer/HBoxContainer" unique_id=725058985]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_ppg43")
+
+[node name="cancel" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1778507617]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_yn2f0")
+text = "Cancelar"
+script = ExtResource("4_76hbx")
+portuguese_text = "Cancelar"
+english_text = "Cancel"
+spanish_text = "Cancelar"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/save_and_reload" to="." method="_on_save_and_reload_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/cancel" to="." method="_on_cancel_pressed"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dx534hbsrjpof"]
 
-[ext_resource type="Script" uid="uid://c3vm3qxvv0a5" path="res://scripts/thunder_efect.gd" id="1_m508h"]
+[ext_resource type="Script" uid="uid://dmrmfkn57lhmp" path="res://autoloads/thunder_efect.gd" id="1_m508h"]
 [ext_resource type="Texture2D" uid="uid://b7befry81qq7g" path="res://assets/light resources/light2D-pixel.png" id="1_t4atn"]
 
 [sub_resource type="Animation" id="Animation_padyb"]
@@ -8,19 +8,19 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("CanvasModulate:visible")
+tracks/0/path = NodePath("PointLight2D:enabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [false]
+"values": [true]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath(".:is_playing")
+tracks/1/path = NodePath("PointLight2D:visible")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -35,19 +35,19 @@ resource_name = "thunder"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("CanvasModulate:visible")
+tracks/0/path = NodePath("PointLight2D:enabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.11, 0.21, 0.32, 0.47, 0.63, 0.81),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [false, true, false, true, false, true, false]
+"values": [true, false]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath(".:is_playing")
+tracks/1/path = NodePath("PointLight2D:visible")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -65,14 +65,9 @@ _data = {
 
 [node name="Node" type="Node" unique_id=1395474029]
 script = ExtResource("1_m508h")
-is_playing = true
 
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=991143697]
-visible = false
-color = Color(18.892157, 18.892157, 18.892157, 1)
-
-[node name="PointLight2D" type="PointLight2D" parent="CanvasModulate" unique_id=909939676]
-energy = 5.0
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=909939676]
+energy = 1.91
 texture = ExtResource("1_t4atn")
 texture_scale = 50.0
 

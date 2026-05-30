@@ -1,15 +1,18 @@
 extends Node
 
 var all_rooms = [
+	preload("res://ROOMs/room_01.tscn"),
 	preload("res://ROOMs/room_02.tscn"),
 	preload("res://ROOMs/room_03.tscn"),
 	preload("res://ROOMs/room_04.tscn"),
 	preload("res://ROOMs/room_05.tscn"),
 	preload("res://ROOMs/room_06.tscn"),
 	preload("res://ROOMs/room_07.tscn"),
-	preload("res://ROOMs/room_08.tscn"),
-	preload("res://ROOMs/room_09.tscn")
+	preload("res://ROOMs/room_08.tscn")
 ]
+
+func change():
+	get_tree().change_scene_to_packed(get_next_room())
 
 func get_next_room():
 	var boss_rooms = []

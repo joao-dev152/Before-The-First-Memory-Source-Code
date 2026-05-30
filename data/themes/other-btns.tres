@@ -1,0 +1,49 @@
+[gd_resource type="Theme" format=3 uid="uid://croumllr66hbu"]
+
+[ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="1_rccc3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jgl11"]
+bg_color = Color(0.6, 0.6, 0.6, 0.5803922)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.2784314, 0.2784314, 0.2784314, 0.49411765)
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_shjrg"]
+bg_color = Color(0.011764706, 0.8627451, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.5411765, 0.08627451, 1)
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ffk8r"]
+bg_color = Color(0.011764706, 0.7372549, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.40784314, 0.08627451, 1)
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[resource]
+Button/constants/outline_size = 4
+Button/font_sizes/font_size = 8
+Button/fonts/font = ExtResource("1_rccc3")
+Button/styles/disabled = SubResource("StyleBoxFlat_jgl11")
+Button/styles/focus = SubResource("StyleBoxFlat_shjrg")
+Button/styles/hover = SubResource("StyleBoxFlat_shjrg")
+Button/styles/normal = SubResource("StyleBoxFlat_ffk8r")
+Button/styles/pressed = SubResource("StyleBoxFlat_shjrg")

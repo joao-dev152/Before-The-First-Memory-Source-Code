@@ -9,12 +9,15 @@
 [ext_resource type="AudioStream" uid="uid://crw6n57wggb0r" path="res://assets/music/Fairytale Waltz.mp3" id="8_sue2k"]
 [ext_resource type="Texture2D" uid="uid://cxwamgxd155y4" path="res://assets/vela.png" id="9_hpjs8"]
 [ext_resource type="Texture2D" uid="uid://drwm6w81tgxh0" path="res://assets/tilemap_packed.png" id="10_2jwi8"]
-[ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/pause.tres" id="10_mb1b5"]
+[ext_resource type="Theme" uid="uid://jnbss7a6vn3s" path="res://data/themes/pause.tres" id="10_mb1b5"]
 [ext_resource type="Script" uid="uid://dv7eqsh3xa7k0" path="res://classes/ButtonTraduction.gd" id="11_2jwi8"]
 [ext_resource type="Script" uid="uid://c3ay25rn33ovp" path="res://classes/LabelTraduction.gd" id="13_8o66q"]
 [ext_resource type="FontFile" uid="uid://bovsceiph217n" path="res://assets/PixelifySans-VariableFont_wght.ttf" id="13_8sjtf"]
 [ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="13_yr66m"]
 [ext_resource type="PackedScene" uid="uid://nnxs0d051wgj" path="res://Menu/pause.tscn" id="15_8sjtf"]
+[ext_resource type="Texture2D" uid="uid://bl7bm8mcbr347" path="res://assets/book.png" id="16_d2laq"]
+[ext_resource type="Texture2D" uid="uid://1uh4ejsfetbn" path="res://assets/Folding & Cutout Paper UI SpriteSheet.png" id="17_0s8j8"]
+[ext_resource type="Theme" uid="uid://croumllr66hbu" path="res://data/themes/other-btns.tres" id="18_tfgl1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yxxec"]
 texture = ExtResource("1_his6o")
@@ -491,7 +494,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:material:shader_parameter/intensity_1")
+tracks/0/path = NodePath("sprite:material:shader_parameter/intensity_1")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -503,7 +506,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Sprite2D:material:shader_parameter/intensity_2")
+tracks/1/path = NodePath("sprite:material:shader_parameter/intensity_2")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -515,7 +518,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("Sprite2D:material:shader_parameter/intensity_3")
+tracks/2/path = NodePath("sprite:material:shader_parameter/intensity_3")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -527,7 +530,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Sprite2D:material:shader_parameter/intensity_4")
+tracks/3/path = NodePath("sprite:material:shader_parameter/intensity_4")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -543,7 +546,7 @@ loop_mode = 2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:material:shader_parameter/intensity_1")
+tracks/0/path = NodePath("sprite:material:shader_parameter/intensity_1")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -555,7 +558,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Sprite2D:material:shader_parameter/intensity_2")
+tracks/1/path = NodePath("sprite:material:shader_parameter/intensity_2")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -567,7 +570,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("Sprite2D:material:shader_parameter/intensity_3")
+tracks/2/path = NodePath("sprite:material:shader_parameter/intensity_3")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -579,7 +582,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Sprite2D:material:shader_parameter/intensity_4")
+tracks/3/path = NodePath("sprite:material:shader_parameter/intensity_4")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -755,6 +758,9 @@ _data = {
 &"show-prompt": SubResource("Animation_d2laq")
 }
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0s8j8"]
+size = Vector2(9, 8)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yr66m"]
 bg_color = Color(0, 0, 0, 0.50980395)
 border_width_left = 1
@@ -796,6 +802,7 @@ speed_scale = 0.5
 
 [node name="player" parent="." unique_id=653032509 instance=ExtResource("3_npvbb")]
 position = Vector2(40, 224)
+collision_mask = 1026
 _move_speed = 64.0
 
 [node name="Camera" type="Camera2D" parent="." unique_id=1634345672]
@@ -825,13 +832,14 @@ autoplay = true
 
 [node name="save-lamp" type="Area2D" parent="." unique_id=1030045023]
 position = Vector2(176, 24)
+collision_layer = 1024
 
-[node name="Sprite2D" type="Sprite2D" parent="save-lamp" unique_id=929389577]
+[node name="sprite" type="Sprite2D" parent="save-lamp" unique_id=929389577]
 material = SubResource("ShaderMaterial_h237i")
 position = Vector2(0, -8)
 texture = ExtResource("9_hpjs8")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="save-lamp" unique_id=261171721]
+[node name="Collision" type="CollisionShape2D" parent="save-lamp" unique_id=261171721]
 position = Vector2(0, 11)
 shape = SubResource("RectangleShape2D_mb1b5")
 
@@ -860,8 +868,40 @@ texture = ExtResource("10_2jwi8")
 region_enabled = true
 region_rect = Rect2(112, 0, 16, 16)
 
+[node name="mission_note" type="Area2D" parent="." unique_id=371368007]
+position = Vector2(161, 19)
+collision_layer = 1024
+
+[node name="sprite" type="Sprite2D" parent="mission_note" unique_id=1289106799]
+texture = ExtResource("16_d2laq")
+
+[node name="collision" type="CollisionShape2D" parent="mission_note" unique_id=21391824]
+position = Vector2(1, 16)
+shape = SubResource("RectangleShape2D_0s8j8")
+
+[node name="fade-prompt" type="AnimationPlayer" parent="mission_note" unique_id=549814625]
+libraries/ = SubResource("AnimationLibrary_0s8j8")
+speed_scale = 2.0
+
+[node name="prompt" type="Sprite2D" parent="mission_note" unique_id=917394534]
+z_index = 10
+position = Vector2(0, 8)
+scale = Vector2(1e-05, 1e-05)
+texture = ExtResource("10_2jwi8")
+region_enabled = true
+region_rect = Rect2(272, 160, 16, 16)
+
+[node name="prompt-joystick" type="Sprite2D" parent="mission_note" unique_id=2107403385]
+z_index = 10
+position = Vector2(0, 8)
+scale = Vector2(1e-05, 1e-05)
+texture = ExtResource("10_2jwi8")
+region_enabled = true
+region_rect = Rect2(112, 0, 16, 16)
+
 [node name="save screen" type="CanvasLayer" parent="." unique_id=50183419]
 process_mode = 3
+visible = false
 
 [node name="Control" type="Control" parent="save screen" unique_id=1973384132]
 layout_mode = 3
@@ -1066,11 +1106,89 @@ shortcut = SubResource("Shortcut_8o66q")
 icon = ExtResource("13_yr66m")
 
 [node name="pause" parent="." unique_id=390987501 instance=ExtResource("15_8sjtf")]
+visible = false
+
+[node name="mission_screen" type="CanvasLayer" parent="." unique_id=561377742]
+visible = false
+
+[node name="Control" type="Control" parent="mission_screen" unique_id=1343948482]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="NinePatchRectHolder" type="MarginContainer" parent="mission_screen/Control" unique_id=2012629233]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 64
+
+[node name="book_placeholder" type="NinePatchRect" parent="mission_screen/Control/NinePatchRectHolder" unique_id=2089964864]
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("17_0s8j8")
+region_rect = Rect2(64, 2288, 768, 560)
+patch_margin_left = 45
+patch_margin_top = 44
+patch_margin_right = 45
+patch_margin_bottom = 76
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="book_paper" type="NinePatchRect" parent="mission_screen/Control/NinePatchRectHolder" unique_id=1312915431]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("17_0s8j8")
+region_rect = Rect2(48, 768, 624, 528)
+patch_margin_left = 49
+patch_margin_top = 66
+patch_margin_right = 84
+patch_margin_bottom = 72
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="menu" type="MarginContainer" parent="mission_screen/Control" unique_id=2072964930]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 450
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 450
+theme_override_constants/margin_bottom = 128
+
+[node name="Button" type="Button" parent="mission_screen/Control/menu" unique_id=1792946974]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme = ExtResource("18_tfgl1")
+theme_override_font_sizes/font_size = 32
+text = "Ir para a floresta"
+script = ExtResource("11_2jwi8")
+portuguese_text = "Ir para a floresta"
+english_text = "Go to the forest"
+spanish_text = "Ir al bosque"
+metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [connection signal="body_entered" from="exit" to="." method="_on_exit_body_entered"]
 [connection signal="body_entered" from="save-lamp" to="." method="_on_savelamp_body_entered"]
 [connection signal="body_exited" from="save-lamp" to="." method="_on_savelamp_body_exited"]
+[connection signal="body_entered" from="mission_note" to="." method="_on_mission_note_body_entered"]
+[connection signal="body_exited" from="mission_note" to="." method="_on_mission_note_body_exited"]
 [connection signal="pressed" from="save screen/Control/MarginContainer/VBoxContainer/Panel01/slot-01" to="." method="_on_slot_01_pressed"]
 [connection signal="pressed" from="save screen/Control/MarginContainer/VBoxContainer/Panel02/slot-02" to="." method="_on_slot_02_pressed"]
 [connection signal="pressed" from="save screen/Control/MarginContainer/VBoxContainer/Panel03/slot-03" to="." method="_on_slot_03_pressed"]
 [connection signal="pressed" from="save screen/Control/MarginContainer/quit" to="." method="_on_quitcfg_pressed"]
+[connection signal="pressed" from="mission_screen/Control/menu/Button" to="." method="_on_go_to_forest_pressed"]

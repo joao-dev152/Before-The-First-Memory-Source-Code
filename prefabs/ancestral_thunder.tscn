@@ -15,5 +15,6 @@ script = ExtResource("1_ee5ld")
 shape = SubResource("CircleShape2D_padyb")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=2121958246]
+energy = 5.0
 texture = ExtResource("3_5xoic")
 texture_scale = 0.2
