@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="NPC_resource" format=3 uid="uid://b5l8y1uvsxcyh"]
+
+[ext_resource type="Script" uid="uid://bi7tginww8d14" path="res://classes/NPC_resource.gd" id="1_r4lif"]
+
+[resource]
+script = ExtResource("1_r4lif")
+NPC_name = "Robson"
+metadata/_custom_type_script = "uid://bi7tginww8d14"

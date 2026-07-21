@@ -5,16 +5,16 @@
 &"color": Color(0, 0.0627451, 1, 1),
 &"custom_info": {
 "prefix": "",
-"sound_mood_default": "",
+"sound_mood_default": "Mood 1",
 "sound_moods": {},
-"style": "",
+"style": "narrator",
 "suffix": ""
 },
 &"default_portrait": "",
-&"description": "Narrator for english",
-&"display_name": "Narrator",
+&"description": "The game narrator",
+&"display_name": "NARRATOR",
 &"mirror": false,
-&"nicknames": ["Narrator"],
+&"nicknames": ["NARRATOR"],
 &"offset": Vector2(0, 0),
 &"portraits": {},
 &"scale": 1.0

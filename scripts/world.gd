@@ -6,7 +6,6 @@ extends Node2D
 @export var must_clear : bool
 @export var boss_id : String
 @export var weight := 10
-@export var player: Player
 @export var exit:Area2D
 @export var exit_barrier:StaticBody2D
 
@@ -19,7 +18,7 @@ func _ready() -> void:
 	Game.is_in_menu = false
 	Game.can_attack = true
 	Game.is_in_village = false
-	Game.player = player
+	Game.is_in_forest = false
 	Game.input_enable = true
 	MemoryShield.reset_counter()
 	if must_clear and exit:
@@ -43,7 +42,7 @@ func _on_exit_body_entered(_body: Node2D) -> void:
 	Game.input_enable = false
 	if room_type == Enums.RoomType.BOSS:
 		await get_tree().create_timer(0.01).timeout
-		get_tree().change_scene_to_file("res://village/village.tscn")
+		get_tree().change_scene_to_file("res://memory.tscn")
 		return
 	
 	await  get_tree().create_timer(0.01).timeout

@@ -19,12 +19,11 @@ size = Vector2(40, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p1bl1"]
 size = Vector2(40, 20)
 
-[node name="room" type="Node2D" unique_id=2067472914 node_paths=PackedStringArray("player", "exit", "exit_barrier")]
+[node name="room" type="Node2D" unique_id=2067472914 node_paths=PackedStringArray("exit", "exit_barrier")]
 script = ExtResource("1_00hbh")
 max_progress = 1
 must_clear = true
 weight = 9
-player = NodePath("y-sort/player")
 exit = NodePath("exit")
 exit_barrier = NodePath("exit-barrier")
 

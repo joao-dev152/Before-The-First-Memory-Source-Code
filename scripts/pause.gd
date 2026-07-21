@@ -1,7 +1,6 @@
 extends Control
 
 @onready var resume_btn: ButtonTraduction = $"MarginContainer/HBoxContainer/VBoxContainer/resume-btn"
-@onready var language_button: OptionButton = $"../options/MarginContainer/HBoxContainer/VBoxContainer/LanguageButton"
 @onready var options: Control = $"../options"
 @onready var daily_run: CheckBoxTraduction = $"../options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun"
 @onready var back_to_village: ButtonTraduction = $"MarginContainer/HBoxContainer/VBoxContainer/back-to-village"
@@ -14,14 +13,6 @@ func _ready() -> void:
 	visible = false
 	$"../ColorRect".visible = false
 	options.visible = false
-	
-	match Options.languages:
-		Enums.Languages.PORTUGUESE:
-			language_button.select(0)
-		Enums.Languages.ENGLISH:
-			language_button.select(1)
-		Enums.Languages.SPANISH:
-			language_button.select(2)
 	
 	daily_run.button_pressed = Options.daily_seed_enabled
 
@@ -62,7 +53,7 @@ func _on_quitcfg_pressed() -> void:
 func _on_config_pressed() -> void:
 	options.visible = true
 	visible = false
-	language_button.grab_focus()
+	daily_run.grab_focus()
 
 func _on_daily_run_pressed() -> void:
 	if !Options.daily_seed_enabled:

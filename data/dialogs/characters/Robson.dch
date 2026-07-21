@@ -1,0 +1,42 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(1, 1, 1, 1),
+&"custom_info": {
+"prefix": "",
+"sound_mood_default": "Mood 1",
+"sound_moods": {},
+"style": "default-box",
+"suffix": ""
+},
+&"default_portrait": "default",
+&"description": "A good shopper",
+&"display_name": "ROBSON",
+&"mirror": false,
+&"nicknames": ["ROBSONSHOPPER"],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"default": {
+"export_overrides": {
+"image": "\"res://assets/portraits/Robson/default.png\""
+},
+"ignore_char_scale": false,
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 0.5,
+"scene": ""
+},
+"listening": {
+"export_overrides": {
+"image": "\"res://assets/portraits/Robson/listening.png\""
+},
+"ignore_char_scale": false,
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 0.5,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

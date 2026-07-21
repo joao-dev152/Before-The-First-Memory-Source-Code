@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://4jjj76bkxrsj"]
+
+[ext_resource type="Script" uid="uid://cmyy0ygrsgdkp" path="res://classes/NPC.gd" id="1_l6dbs"]
+[ext_resource type="Texture2D" uid="uid://lyfkoujj4oxr" path="res://assets/NPCs/Robson.png" id="2_gvj6f"]
+[ext_resource type="Resource" uid="uid://b5l8y1uvsxcyh" path="res://NPCs/Robson.tres" id="3_gvj6f"]
+
+[node name="robson" type="Node2D" unique_id=1818102129]
+script = ExtResource("1_l6dbs")
+texture = ExtResource("2_gvj6f")
+resource = ExtResource("3_gvj6f")
+dialogue = "Robson-forest-dialogue"
+npc_location = 1
+metadata/_custom_type_script = "uid://cmyy0ygrsgdkp"

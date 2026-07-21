@@ -232,12 +232,9 @@ theme_override_colors/font_outline_color = Color(0.39688927, 0.39688927, 0.39688
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("3_spqux")
 theme_override_font_sizes/font_size = 32
-text = "Um Jogo de JGminidev"
+text = "AGAMEBY"
 horizontal_alignment = 1
 script = ExtResource("4_nodus")
-portuguese_text = "Um Jogo de JGminidev"
-english_text = "A Game by JGminidev"
-spanish_text = "Un Juego de JGminidev"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1977417933]

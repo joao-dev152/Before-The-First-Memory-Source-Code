@@ -216,11 +216,8 @@ offset_right = 184.0
 offset_bottom = 63.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 12
-text = "!#@... É você?"
+text = "PROLOGUEF1"
 script = ExtResource("8_m1aa0")
-portuguese_text = "!#@... É você?"
-english_text = "!#@... It's you?"
-spanish_text = "!#@... ¿Es tú?"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -232,11 +229,8 @@ offset_right = 256.0
 offset_bottom = 167.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Um caminhão..."
+text = "PROLOGUEF2"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Um caminhão..."
-english_text = "A Truck..."
-spanish_text = "Un camión..."
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -248,11 +242,8 @@ offset_right = 368.0
 offset_bottom = 71.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Mouse + amuleto = arma poderosa"
+text = "PROLOGUEF3"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Mouse + amuleto = arma poderosa"
-english_text = "Mouse + amulet = powerful weapon"
-spanish_text = "Ratón + amuleto = arma poderosa"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -264,11 +255,8 @@ offset_right = 504.0
 offset_bottom = 167.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Clique esquerdo... ataque"
+text = "PROLOGUEF4"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Clique esquerdo... ataque"
-english_text = "Left click...attack"
-spanish_text = "Clic izquierdo...atacar"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -280,11 +268,8 @@ offset_right = 581.0
 offset_bottom = 63.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Clique direito... habilidade?"
+text = "PROLOGUEF5"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Clique direito... habilidade?"
-english_text = "Right-click... skill?"
-spanish_text = "Clic derecho... ¿habilidad?"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -296,11 +281,8 @@ offset_right = 288.0
 offset_bottom = 63.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Sinergia... Funciona sem comando?"
+text = "PROLOGUEF6"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Sinergia... Funciona sem comando?"
-english_text = "Synergy... Does it work without being commanded?"
-spanish_text = "Sinergia... ¿Funciona sin necesidad de órdenes?"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -312,11 +294,8 @@ offset_right = 656.0
 offset_bottom = 55.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Não sei onde estou?"
+text = "PROLOGUEF7"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Não sei onde estou?"
-english_text = "I don't know where I am?"
-spanish_text = "No sé dónde estoy."
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -328,11 +307,8 @@ offset_right = 772.0
 offset_bottom = 175.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Está escuro, mas claro"
+text = "PROLOGUEF8"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Está escuro, mas claro"
-english_text = "It's dark, but bright."
-spanish_text = "Está oscuro, pero luminoso."
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -344,11 +320,8 @@ offset_right = 832.0
 offset_bottom = 71.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Como..."
+text = "PROLOGUEF9"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Como..."
-english_text = "As..."
-spanish_text = "Como..."
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -360,11 +333,8 @@ offset_right = 920.0
 offset_bottom = 71.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Acorde..."
+text = "PROLOGUEF10"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Acorde..."
-english_text = "Get up..."
-spanish_text = "Acorde..."
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 
@@ -376,11 +346,8 @@ offset_right = 976.0
 offset_bottom = 167.0
 theme_override_fonts/font = ExtResource("7_qu56p")
 theme_override_font_sizes/font_size = 8
-text = "Volte..."
+text = "PROLOGUEF11"
 script = ExtResource("8_m1aa0")
-portuguese_text = "Volte..."
-english_text = "Come back..."
-spanish_text = "Regresar..."
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 metadata/_edit_use_anchors_ = true
 

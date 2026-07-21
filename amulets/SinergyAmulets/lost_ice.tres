@@ -6,11 +6,7 @@
 [resource]
 script = ExtResource("1_wy3jw")
 icon = ExtResource("1_dxja6")
-description_pt_br = "Este amuleto faz com que todos os inimigos atingidos por seus ataques sejam completamente congelados por um período de 8 segundos."
-description_en = "This amulet causes all enemies hit by its attacks to be completely frozen for a period of 8 seconds."
-description_es = "Este amuleto provoca que todos los enemigos alcanzados por sus ataques queden completamente congelados durante un período de 8 segundos."
+description = "lost_ice-desc"
 id = "lost_ice"
-amulet_name_pt_br = "Gelo Perdido"
-amulet_name_en = "Lost Ice"
-amulet_name_es = "Hielo Perdido"
+amulet_name = "lost_ice"
 metadata/_custom_type_script = "uid://gycsxccfnt3g"

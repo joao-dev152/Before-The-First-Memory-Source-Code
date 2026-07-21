@@ -1,0 +1,458 @@
+key,pt_BR,en,es,es_MX
+CREDITS,"[center][font_size=36]CRÉDITOS[/font_size][/center]
+
+
+[center][font_size=24][color=#4db6ac]DESENVOLVIMENTO E CRIAÇÃO[/color][/font_size][/center]
+
+[b]Desenvolvido por:[/b] JGminidev
+[b]Localizado por:[/b] JGminidev
+
+[b]Godot TrackVision Plugin[/b] ([url]https://github.com/joao-dev152/Godot-TrackVision[/url])
+    - Criado por JGminidev em fevereiro de 2025.
+    - Licença: MIT License.
+
+[b]Código e Programação:[/b]
+    - Lógica de jogo e sistemas desenvolvidos por JGminidev.
+
+[b]Arte e Design:[/b]
+    - Assets de inimigos e design original por JGminidev.
+
+[center][color=#666666]------------------------------------------------------------[/color][/center]
+
+[center][font_size=20][color=#ffb74d]Engine[/color][/font_size][/center]
+[b]Godot Engine[/b]
+    Copyright (c) 2014-present Godot Engine contributors
+    Licensed under the MIT License
+
+[center][font_size=20][color=#ffb74d]Códigos e Plugins[/color][/font_size][/center]
+[b]Dialogic[/b] - por Emilio Coppola
+    Licensed under the MIT License
+
+
+[center][font_size=24][color=#64b5f6] Música e Som[/color][/font_size][/center]
+
+Veil of Shattered Memories – por Loudly
+
+Ossuary 2, Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4, Water Prelude, Phantom from Space, Ghostpocalypse 4 Temptress, Dreamlike, Gnarled Situation, Noble Race, Constance, Exotic Battle, To the Ends, Arcadia – por Kevin MacLeod  ([url]incompetech.com[/url])
+    - Licença: Creative Commons: By Attribution 4.0 License
+
+
+[center][font_size=24][color=#81c784] Arte e Assets Visuais[/color][/font_size][/center]
+
+[b]Character Templates Pack[/b] – por Erisesra - [[url]https://erisesra.itch.io/character-templates-pack[/url]]
+    - [i]Licença: Gratuito para uso em projetos comerciais e não comerciais[/i]
+
+[b]Fantasy Asset Pack[/b] – por Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/fantasy[/url]]
+    - [i]CC0 1.0 Universal License (domínio público)[/i]
+
+[b]Mini FX, Items & UI[/b] – por GrafxKid - [[url]https://grafxkid.itch.io/mini-fx-items-ui[/url]]
+    - [i]Licença: Gratuito para uso em projetos comerciais e não comerciais[/i]
+
+[b]RPG Icons Pack[/b] – por ZeroMatrix - [[url]https://zeromatrix.itch.io/rpgiab-icons[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]UI Essential[/b] - por Crusenho - [[url]https://crusenho.itch.io/complete-ui-essential-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]Input Prompts Pixel 16×[/b] - por Kenney - [[url]https://kenney-assets.itch.io/input-prompts-pixel-16[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]Gamepad UI / Controller Prompts Pack[/b] - por greatdocbrown - [[url]https://greatdocbrown.itch.io/gamepad-ui[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]forestVillage_[/b] - por Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/village[/url]]
+    - [i]CC0 1.0 Universal License (domínio público)[/i]
+
+[b]Gizmo Pixel Art FREE 16 x16 items pack[/b] - por lhthhh - [[url]https://lht-hhh.itch.io/gizmo-pixel-art[/url]]
+    - [i]Licença: Gratuito para uso em projetos comerciais e não comerciais[/i]
+
+[b]Pocket Inventory Series #5 : Player Status[/b] - por Humble Pixel - [[url]https://humblepixel.itch.io/pocket-inventory-series-5-player-status[/url]]
+    - [i]Licença: Gratuito para uso em projetos comerciais e não comerciais[/i]
+
+[b]Kyrise's Free 16x16 RPG Icon Pack[/b] - por Kyrise - [[url]https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]shikashis-fantasy-icons-pack[/b] - por Matt Firth (shikashipx) e game-icons.net - [[url]https://shikashipx.itch.io/shikashis-fantasy-icons-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+
+[center][font_size=24][color=#ba68c8]Fontes[/color][/font_size][/center]
+
+[b]at01[/b] - por GrafxKid - [[url]https://grafxkid.itch.io/at01[/url]]
+    - [i]CC0 1.0 Universal License (domínio público)[/i]
+
+[b]PixelifySans[/b] - por Stefie Justprince - [[url]https://fonts.google.com/specimen/Pixelify+Sans?query=pixel[/url]]
+    - [i]SIL Open Font License, Version 1.1 [[url]https://openfontlicense.org/open-font-license-official-text/[/url]][/i]
+
+
+[b]Muito obrigado por jogar e por contribuir com o projeto![/b]","[center][font_size=36]CREDITS[/font_size][/center]
+
+
+[center][font_size=24][color=#4db6ac]DEVELOPMENT & CREATION[/color][/font_size][/center]
+
+[b]Developed by:[/b] JGminidev
+[b]Localized by:[/b] JGminidev
+
+[b]Godot TrackVision Plugin[/b] ([url]https://github.com/joao-dev152/Godot-TrackVision[/url])
+    - Created by JGminidev in February 2025.
+    - License: MIT License.
+
+[b]Code & Programming:[/b]
+    - Game logic and systems developed by JGminidev.
+
+[b]Art & Design:[/b]
+    - Enemy assets and original design by JGminidev.
+
+[center][color=#666666]------------------------------------------------------------[/color][/center]
+
+[center][font_size=20][color=#ffb74d]Engine[/color][/font_size][/center]
+[b]Godot Engine[/b]
+    Copyright (c) 2014-present Godot Engine contributors
+    Licensed under the MIT License
+
+[center][font_size=20][color=#ffb74d]Codes & Plugins[/color][/font_size][/center]
+[b]Dialogic[/b] - by Emilio Coppola
+    Licensed under the MIT License
+
+
+[center][font_size=24][color=#64b5f6] Music & Sound[/color][/font_size][/center]
+
+Veil of Shattered Memories – by Loudly
+
+Ossuary 2, Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4, Water Prelude, Phantom from Space, Ghostpocalypse 4 Temptress, Dreamlike, Gnarled Situation, Noble Race, Constance, Exotic Battle, To the Ends, Arcadia – by Kevin MacLeod  ([url]incompetech.com[/url])
+    - Licensed under Creative Commons: By Attribution 4.0 License
+
+
+[center][font_size=24][color=#81c784] Art & Visual Assets[/color][/font_size][/center]
+
+[b]Character Templates Pack[/b] – by Erisesra - [[url]https://erisesra.itch.io/character-templates-pack[/url]]
+    - [i]License: Free to use for commercial and non-commercial projects[/i]
+
+[b]Fantasy Asset Pack[/b] – by Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/fantasy[/url]]
+    - [i]CC0 1.0 Universal License (public domain)[/i]
+
+[b]Mini FX, Items & UI[/b] – by GrafxKid - [[url]https://grafxkid.itch.io/mini-fx-items-ui[/url]]
+    - [i]License: Free to use for commercial and non-commercial projects[/i]
+
+[b]RPG Icons Pack[/b] – by ZeroMatrix - [[url]https://zeromatrix.itch.io/rpgiab-icons[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]UI Essential[/b] - by Crusenho - [[url]https://crusenho.itch.io/complete-ui-essential-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]Input Prompts Pixel 16×[/b] - by Kenney - [[url]https://kenney-assets.itch.io/input-prompts-pixel-16[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]Gamepad UI / Controller Prompts Pack[/b] - by greatdocbrown - [[url]https://greatdocbrown.itch.io/gamepad-ui[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]forestVillage_[/b] - by Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/village[/url]]
+    - [i]CC0 1.0 Universal License (public domain)[/i]
+
+[b]Gizmo Pixel Art FREE 16 x16 items pack[/b] - by lhthhh - [[url]https://lht-hhh.itch.io/gizmo-pixel-art[/url]]
+    - [i]License: Free to use for commercial and non-commercial projects[/i]
+
+[b]Pocket Inventory Series #5 : Player Status[/b] - by Humble Pixel - [[url]https://humblepixel.itch.io/pocket-inventory-series-5-player-status[/url]]
+    - [i]License: Free to use for commercial and non-commercial projects[/i]
+
+[b]Kyrise's Free 16x16 RPG Icon Pack[/b] - by Kyrise - [[url]https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]shikashis-fantasy-icons-pack[/b] - by Matt Firth (shikashipx) and game-icons.net - [[url]https://shikashipx.itch.io/shikashis-fantasy-icons-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+
+[center][font_size=24][color=#ba68c8]Fonts[/color][/font_size][/center]
+
+[b]at01[/b] - by GrafxKid - [[url]https://grafxkid.itch.io/at01[/url]]
+    - [i]CC0 1.0 Universal License (public domain)[/i]
+
+[b]PixelifySans[/b] - by Stefie Justprince - [[url]https://fonts.google.com/specimen/Pixelify+Sans?query=pixel[/url]]
+    - [i]SIL Open Font License, Version 1.1 [[url]https://openfontlicense.org/open-font-license-official-text/[/url]][/i]
+
+
+[b]Thank you for playing and contributing to the project![/b]","[center][font_size=36]CRÉDITOS[/font_size][/center]
+
+
+[center][font_size=24][color=#4db6ac]DESARROLLO Y CREACIÓN[/color][/font_size][/center]
+
+[b]Desarrollado por:[/b] JGminidev
+[b]Localizado por:[/b] JGminidev
+
+[b]Godot TrackVision Plugin[/b] ([url]https://github.com/joao-dev152/Godot-TrackVision[/url])
+    - Creado por JGminidev en febrero de 2025.
+    - Licencia: MIT License.
+
+[b]Código y programación:[/b]
+    - Lógica de juego y sistemas desarrollados por JGminidev.
+
+[b]Arte y diseño:[/b]
+    - Assets de enemigos y diseño original por JGminidev.
+
+[center][color=#666666]------------------------------------------------------------[/color][/center]
+
+[center][font_size=20][color=#ffb74d]Engine[/color][/font_size][/center]
+[b]Godot Engine[/b]
+    Copyright (c) 2014-present Godot Engine contributors
+    Licensed under the MIT License
+
+[center][font_size=20][color=#ffb74d]Códigos y plugins[/color][/font_size][/center]
+[b]Dialogic[/b] - por Emilio Coppola
+    Licensed under the MIT License
+
+
+[center][font_size=24][color=#64b5f6] Música y sonido[/color][/font_size][/center]
+
+Veil of Shattered Memories – por Loudly
+
+Ossuary 2, Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4, Water Prelude, Phantom from Space, Ghostpocalypse 4 Temptress, Dreamlike, Gnarled Situation, Noble Race, Constance, Exotic Battle, To the Ends, Arcadia – por Kevin MacLeod  ([url]incompetech.com[/url])
+    - Licencia: Creative Commons: By Attribution 4.0 License
+
+
+[center][font_size=24][color=#81c784] Arte y assets visuales[/color][/font_size][/center]
+
+[b]Character Templates Pack[/b] – por Erisesra - [[url]https://erisesra.itch.io/character-templates-pack[/url]]
+    - [i]Licencia: Gratis para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]Fantasy Asset Pack[/b] – por Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/fantasy[/url]]
+    - [i]CC0 1.0 Universal License (dominio público)[/i]
+
+[b]Mini FX, Items & UI[/b] – por GrafxKid - [[url]https://grafxkid.itch.io/mini-fx-items-ui[/url]]
+    - [i]Licencia: Gratis para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]RPG Icons Pack[/b] – por ZeroMatrix - [[url]https://zeromatrix.itch.io/rpgiab-icons[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]UI Essential[/b] - por Crusenho - [[url]https://crusenho.itch.io/complete-ui-essential-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]Input Prompts Pixel 16×[/b] - por Kenney - [[url]https://kenney-assets.itch.io/input-prompts-pixel-16[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]Gamepad UI / Controller Prompts Pack[/b] - por greatdocbrown - [[url]https://greatdocbrown.itch.io/gamepad-ui[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]forestVillage_[/b] - por Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/village[/url]]
+    - [i]CC0 1.0 Universal License (dominio público)[/i]
+
+[b]Gizmo Pixel Art FREE 16 x16 items pack[/b] - por lhthhh - [[url]https://lht-hhh.itch.io/gizmo-pixel-art[/url]]
+    - [i]Licencia: Gratis para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]Pocket Inventory Series #5 : Player Status[/b] - por Humble Pixel - [[url]https://humblepixel.itch.io/pocket-inventory-series-5-player-status[/url]]
+    - [i]Licencia: Gratis para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]Kyrise's Free 16x16 RPG Icon Pack[/b] - por Kyrise - [[url]https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]shikashis-fantasy-icons-pack[/b] - por Matt Firth (shikashipx) y game-icons.net - [[url]https://shikashipx.itch.io/shikashis-fantasy-icons-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+
+[center][font_size=24][color=#ba68c8]Fuentes[/color][/font_size][/center]
+
+[b]at01[/b] - por GrafxKid - [[url]https://grafxkid.itch.io/at01[/url]]
+    - [i]CC0 1.0 Universal License (dominio público)[/i]
+
+[b]PixelifySans[/b] - por Stefie Justprince - [[url]https://fonts.google.com/specimen/Pixelify+Sans?query=pixel[/url]]
+    - [i]SIL Open Font License, Version 1.1 [[url]https://openfontlicense.org/open-font-license-official-text/[/url]][/i]
+
+
+[b]¡Muchas gracias por jugar y por colaborar con el proyecto![/b]","[center][font_size=36]CRÉDITOS[/font_size][/center]
+
+
+[center][font_size=24][color=#4db6ac]DESARROLLO Y CREACIÓN[/color][/font_size][/center]
+
+[b]Desarrollado por:[/b] JGminidev
+[b]Localizado por:[/b] JGminidev
+
+[b]Godot TrackVision Plugin[/b] ([url]https://github.com/joao-dev152/Godot-TrackVision[/url])
+    - Creado por JGminidev en febrero de 2025.
+    - Licencia: MIT License.
+
+[b]Código y programación:[/b]
+    - Lógica de juego y sistemas desarrollados por JGminidev.
+
+[b]Arte y diseño:[/b]
+    - Assets de enemigos y diseño original por JGminidev.
+
+[center][color=#666666]------------------------------------------------------------[/color][/center]
+
+[center][font_size=20][color=#ffb74d]Engine[/color][/font_size][/center]
+[b]Godot Engine[/b]
+    Copyright (c) 2014-present Godot Engine contributors
+    Licensed under the MIT License
+
+[center][font_size=20][color=#ffb74d]Códigos y plugins[/color][/font_size][/center]
+[b]Dialogic[/b] - por Emilio Coppola
+    Licensed under the MIT License
+
+
+[center][font_size=24][color=#64b5f6] Música y sonido[/color][/font_size][/center]
+
+Veil of Shattered Memories – por Loudly
+
+Ossuary 2, Turn, Mystic Force, Mirage, Fairytale Waltz, Comfortable Mystery 3 & 4, Water Prelude, Phantom from Space, Ghostpocalypse 4 Temptress, Dreamlike, Gnarled Situation, Noble Race, Constance, Exotic Battle, To the Ends, Arcadia – por Kevin MacLeod  ([url]incompetech.com[/url])
+    - Licencia: Creative Commons: By Attribution 4.0 License
+
+
+[center][font_size=24][color=#81c784] Arte y assets visuales[/color][/font_size][/center]
+
+[b]Character Templates Pack[/b] – por Erisesra - [[url]https://erisesra.itch.io/character-templates-pack[/url]]
+    - [i]Licencia: Gratuito para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]Fantasy Asset Pack[/b] – por Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/fantasy[/url]]
+    - [i]CC0 1.0 Universal License (dominio público)[/i]
+
+[b]Mini FX, Items & UI[/b] – por GrafxKid - [[url]https://grafxkid.itch.io/mini-fx-items-ui[/url]]
+    - [i]Licencia: Gratuito para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]RPG Icons Pack[/b] – por ZeroMatrix - [[url]https://zeromatrix.itch.io/rpgiab-icons[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]UI Essential[/b] - por Crusenho - [[url]https://crusenho.itch.io/complete-ui-essential-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]Input Prompts Pixel 16×[/b] - por Kenney - [[url]https://kenney-assets.itch.io/input-prompts-pixel-16[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]Gamepad UI / Controller Prompts Pack[/b] - por greatdocbrown - [[url]https://greatdocbrown.itch.io/gamepad-ui[/url]]
+    - [i]CC0 1.0 Universal License[/i]
+
+[b]forestVillage_[/b] - por Kevin's Mom's House - [[url]https://kevins-moms-house.itch.io/village[/url]]
+    - [i]CC0 1.0 Universal License (dominio público)[/i]
+
+[b]Gizmo Pixel Art FREE 16 x16 items pack[/b] - por lhthhh - [[url]https://lht-hhh.itch.io/gizmo-pixel-art[/url]]
+    - [i]Licencia: Gratuito para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]Pocket Inventory Series #5 : Player Status[/b] - por Humble Pixel - [[url]https://humblepixel.itch.io/pocket-inventory-series-5-player-status[/url]]
+    - [i]Licencia: Gratuito para su uso en proyectos comerciales y no comerciales[/i]
+
+[b]Kyrise's Free 16x16 RPG Icon Pack[/b] - por Kyrise - [[url]https://kyrise.itch.io/kyrises-free-16x16-rpg-icon-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+[b]shikashis-fantasy-icons-pack[/b] - por Matt Firth (shikashipx) y game-icons.net - [[url]https://shikashipx.itch.io/shikashis-fantasy-icons-pack[/url]]
+    - [i]CC BY 4.0 License [[url]https://creativecommons.org/licenses/by/4.0/[/url]][/i]
+
+
+[center][font_size=24][color=#ba68c8]Fuentes[/color][/font_size][/center]
+
+[b]at01[/b] - por GrafxKid - [[url]https://grafxkid.itch.io/at01[/url]]
+    - [i]CC0 1.0 Universal License (dominio público)[/i]
+
+[b]PixelifySans[/b] - por Stefie Justprince - [[url]https://fonts.google.com/specimen/Pixelify+Sans?query=pixel[/url]]
+    - [i]SIL Open Font License, Version 1.1 [[url]https://openfontlicense.org/open-font-license-official-text/[/url]][/i]
+
+
+[b]¡Muchas gracias por jugar y por contribuir al proyecto![/b]"
+CONTINUE,Continuar,Continue,Continuar,Continuar
+QUIT,Sair,Quit,Salir,Salir
+E-SLOT,Espaço Vazio,Empty Slot,Ranura vacía,Ranura vacía
+CANCEL,Cancelar,Cancel,Cancelar,Cancelar
+SandR,Salvar e Recarregar,Save and Reload,Guardar y recargar,Guardar y recargar
+YMODS,Seus Mods:,Your Mods:,Tus mods:,Tus mods:
+RESUME,Retomar,Resume,Reanudar,Reanudar
+BtoV,Voltar para a Vila,Back to the village,Volver a la aldea,Volver al pueblo
+DAILYRUN,Desafio Diário,Daily Run,Partida diaria,Partida diaria
+DAILYRDESCRIPTION,Ative para melhor desempenho em speedruns,Enable for better performance in speedruns,Activar para un mejor rendimiento en speedruns,Activar para un mejor rendimiento en speedruns
+GOTOMM,Ir para o gerenciador de mods,Go to the mod manager,Ir al gestor de mods,Ir al gestor de mods
+SLOT1,Espaço 01,Slot 01,Ranura 01,Ranura 01
+SLOT2,Espaço 02,Slot 02,Ranura 02,Ranura 02
+SLOT3,Espaço 03,Slot 03,Ranura 03,Ranura 03
+NEWGAME,Novo Jogo,New Game,Nueva partida,Nueva partida
+CREDITS-BTN,Créditos,Credits,Créditos,Créditos
+ROBSON,Robson,Robson,Robson,Robson
+explosion,Explosão,Explosion,Explosión,Explosión
+boomerang_gun,Arma Bumerangue,Boomerang Gun,Arma bumerán,Arma bumerán
+ancestral_thunder,Trovão Ancestral,Ancestral Thunder,Trueno ancestral,Trueno ancestral
+lost_ice,Gelo Perdido,Lost Ice,Hielo perdido,Hielo perdido
+static_charge,Carga Estática,Static Charge,Carga estática,Carga estática
+dash,Arrancada,Dash,Esprint,Impulso
+memory_shield,Escudo da Memória,Memory Shield,Escudo de memoria,Escudo de memoria
+explosion-desc,"Este amuleto cria uma explosão de baixo dano, mas é muito útil para o começo.","This amulet creates a low-damage explosion, but it's very useful for the beginning.","Este amuleto crea una explosión de daño bajo, pero es muy útil para el principio.","Este amuleto crea una explosión de bajo daño, pero es muy útil para el comienzo."
+boomerang_gun-desc,"Este amuleto cria um bumerangue que viaja da sua posição atual até o local desejado e retorna para você, mesmo se você se mover durante o arremesso. No entanto, há um limite onde você só pode arremessar 5 bumerangues ao mesmo tempo.","This amulet creates a boomerang that travels from your current position to the desired location and returns to you even if you move during the throw. However, it has a limit where you can only throw 5 boomerangs at the same time.","Este amuleto crea un bumerán que viaja desde tu posición actual hasta el lugar deseado y regresa a ti incluso si te mueves durante el lanzamiento. Sin embargo, tiene un límite en el que solo puedes lanzar 5 bumeranes al mismo tiempo.","Este amuleto crea un bumerán que viaja desde tu posición actual hasta el lugar deseado y regresa a ti incluso si te mueves durante el lanzamiento. Sin embargo, tiene un límite en el que solo puedes lanzar 5 bumeranes al mismo tiempo."
+ancestral_thunder-desc,"Este amuleto cria um trovão poderoso no local do ataque, tornando-o extremamente útil e rápido.","This amulet creates a powerful thunderclap at the site of the attack, making it extremely useful and fast.","Este amuleto crea un poderoso trueno en el lugar del ataque, lo que lo hace extremadamente útil y rápido.","Este amuleto crea un poderoso trueno en el lugar del ataque, lo que lo hace extremadamente útil y rápido."
+lost_ice-desc,Este amuleto faz com que todos os inimigos atingidos por seus ataques fiquem completamente congelados por um período de 8 segundos.,This amulet causes all enemies hit by its attacks to be completely frozen for a period of 8 seconds.,Este amuleto hace que todos los enemigos alcanzados por sus ataques queden completamente congelados durante un periodo de 8 segundos.,Este amuleto hace que todos los enemigos alcanzados por sus ataques queden completamente congelados por un periodo de 8 segundos.
+static_charge-desc,Este amuleto faz com que seu próximo ataque seja duas vezes maior e cause o dobro de dano toda vez que você usar uma habilidade.,This amulet causes your next attack to be twice as large and damaging every time you use a skill.,Este amuleto hace que tu próximo ataque sea el doble de grande y dañino cada vez que usas una habilidad.,Este amuleto hace que tu próximo ataque sea el doble de grande y cause el doble de daño cada vez que usas una habilidad.
+dash-desc,Este amuleto permite que você viaje rapidamente da sua posição atual para o local desejado sem receber dano ou esbarrar em paredes pelo caminho.,This amulet allows you to quickly travel from your current position to your desired location without taking damage or bumping into walls along the way.,Este amuleto te permite viajar rápidamente desde tu posición actual hasta el lugar deseado sin recibir daño ni chocar con las paredes en el camino.,Este amuleto te permite viajar rápidamente desde tu posición atual hasta el lugar deseado sem receber daño ni chocar con las paredes en el camino.
+memory_shield-desc,Este amuleto permite criar um escudo com 50 de Vida que impede a aproximação de inimigos e protege você de ataques. Você só pode usar três deles por sala.,This amulet allows you to create a shield with 50 HP that prevents enemies from approaching and protects you from attacks. You can only use three of them per room.,Este amuleto te permite crear un escudo con 50 PV que evita que los enemigos se acerquen y te protege de los ataques. Solo puedes usar tres de ellos por sala.,Este amuleto te permite crear un escudo con 50 HP que evita que los enemigos se acerquen y te protege de los ataques. Solo puedes usar tres de ellos por habitación.
+---,???,???,???,???
+NARRATOR,Narrador,Narrator,Narrador,Narrador
+ROBSONSHOPPER,"Robson, o vendedor",Robson The Salesman,Robson el Vendedor,Robson el Vendedor
+PLAYER,Você,You,Tú,Tú
+ACTAMULET,Amuleto de Ação,Action Amulet,Amuleto de acción,Amuleto de acción
+CLICKPOS,Posição do Clique,Click position,Posición del clic,Posición del clic
+PROJECTILE,Projétil,Projectile,Proyectil,Proyectil
+SKILLAMULET,Amuleto de Habilidade,Skill amulet,Amuleto de habilidad,Amuleto de habilidad
+SYNERGYAMULET,Amuleto de Sinergia,Synergy amulet,Amuleto de sinergia,Amuleto de sinergia
+NOCOTROLLERALERT,Conecte um controle para continuar.,Connect a controller to continue.,Conecta un mando para continuar.,Conecta un control para continuar.
+FIRSTLINE,Onde eu estou?,Where am I?,¿Dónde estoy?,¿Dónde estoy?
+YES,Sim.,Yes.,Sí.,Sí.
+NO,Não.,No.,No.,No.
+D1L1,"De aqui em diante, você terá que enfrentar todo tipo de ameaça e perigo que puder imaginar.","From here on out, you'll have to face every kind of threat and danger you can imagine.","A partir de ahora, tendrás que enfrentarte a todo tipo de amenazas y peligros que puedas imaginar.","A partir de ahora, tendrás que enfrentarte a todo tipo de amenazas y peligros que puedas imaginar."
+D1L2,Você tem certeza de que quer continuar?,Are you sure you want to continue?,¿Seguro que quieres continuar?,¿Seguro que quieres continuar?
+D1L3A,Uma escolha corajosa... ou talvez tola. Deixe-me preparar você para o que vem a seguir.,A courageous choice... or perhaps a foolish one. Let me prepare you for what comes next.,Una elección valiente... o tal vez insensata. Deja que te prepare para lo que viene a continuación.,Una elección valiente... o tal vez insensata. Deja que te prepare para lo que viene a continuación.
+D1L4A,Você usará este mouse na sua tela para se proteger. Sua vontade se manifesta através do clique esquerdo: seu Amuleto de Ação atacará.,You will use this mouse on your screen to protect yourself. Your will is manifested through the left click: your Action Amulet will attack.,Usarás este ratón en tu pantalla para protegerte. Tu voluntad se manifiesta a través del clic izquierdo: tu amuleto de acción atacará.,Usarás este mouse en tu pantalla para protegerte. Tu voluntad se manifiesta a través del clic izquierdo: tu amuleto de acción atacará.
+D1L5A,Sua habilidade vive no clique direito: seu Amuleto de Habilidade será usado.,Your skill lives in the right click: your Skill Amulet will be used.,Tu habilidad reside en el clic derecho: se usará tu amuleto de habilidad.,Tu habilidad reside en el clic derecho: se usará tu amuleto de habilidad.
+D1L6A,Os Amuletos de Sinergia são passivos e fornecerão vantagens sob certas condições.,Synergy Amulets are passive and will give you advantages under certain conditions.,Los amuletos de sinergia son pasivos y te otorgarán ventajas bajo ciertas condiciones.,Los amuletos de sinergia son pasivos y te otorgarán ventajas bajo ciertas condiciones.
+D1L7A,"De agora em diante, você decidiu que enfrentará grandes perigos para descobrir sua origem.","From now on, you have decided that you will face great dangers to discover your origin.","A partir de ahora, has decidido que te enfrentarás a grandes peligros para descubrir tu origen.","A partir de ahora, has decidido que te enfrentarás a grandes peligros para descubrir tu origen."
+D1L8A,"Desculpe, esqueci de me apresentar. Eu sou O Narrador, e vou acompanhar você em sua jornada, dando dicas do que fazer.","I'm sorry, I forgot to introduce myself. I am The Narrator, and I will accompany you on your journey, giving you tips on what to do.","Lo siento, olvidé presentarme. Yo soy El Narrador, y te acompañaré en tu viaje, dándote consejos sobre qué hacer.","Lo siento, olvidé presentarme. Yo soy El Narrador, y te acompañaré en tu viaje, dándote consejos sobre qué hacer."
+D1L3B,Adeus...,Goodbye...,Adiós...,Adiós...
+PFOREST1,"Este caminho leva à vila. Indo para a esquerda, você entrará na floresta","This path leads to the village. Going left, you will enter the forest.","Este camino lleva a la aldea. Si vas a la izquierda, entrarás en el bosque.","Este camino lleva a la aldea. Si vas a la izquierda, entrarás en el bosque."
+PFOREST2,Cuidado com os sentinelas. Elas são muito perigosas e resistentes.,Be careful of the sentinels. They are very dangerous and resilient.,Cuidado con los centinelas. Son muy peligrosos y resistentes.,Cuidado con los centinelas. Son muy peligrosos y resistentes.
+PZONE01,Esta é a zona 1 da floresta.,This is zone 1 of the forest.,Esta es la zona 1 del bosque.,Esta es la zona 1 del bosque.
+PHOUSE,Casa do Kael,Kael's House,Casa de Kael,Casa de Kael
+PPATHCOMB1,Este caminho leva a uma zona muito perigosa e instável.,This path leads to a very dangerous and unstable zone.,Este camino lleva a una zona muy peligrosa e inestable.,Este camino lleva a una zona muy peligrosa e inestable.
+PPATHCOMB2,"Esta zona está cheia de monstros e muda constantemente, tornando-se um caminho difícil de voltar.","This zone is full of monsters and is constantly changing, making it a difficult path to return from.","Esta zona está llena de monstruos y cambia constantemente, lo que hace que sea un camino difícil de retornar.","Esta zona está llena de monstruos y cambia constantemente, lo que hace que sea un camino difícil de regresar."
+PPATHFOREST1,Este caminho leva à floresta. Costumava ser uma área muito segura.,This path leads to the forest. It used to be a very safe area.,Este camino lleva al bosque. Solía ser una zona muy segura.,Este camino lleva al bosque. Solía ser una zona muy segura.
+PPATHFOREST2,"Mas recentemente, aqueles monstros invadiram a área e a deixaram cheia de sentinelas perigosas e agressivas.","But recently, those monsters invaded the area and left it full of dangerous and aggressive sentinels.","Pero recientemente, esos monstruos invadieron la zona y la dejaron llena de centinelas peligrosos y agresivos.","Pero recientemente, esos monstruos invadieron la zona y la dejaron llena de centinelas peligrosos y agresivos."
+D2L1,Quem é você? O que está fazendo neste lugar?,Who are you? What are you doing in this place?,¿Quién eres? ¿Qué haces en este lugar?,¿Quién eres? ¿Qué haces en este lugar?
+D2L2,Estou perdido. Você poderia me ajudar?,I'm lost. Could you help me?,Estoy perdido. ¿Podrías ayudarme?,Estoy perdido. ¿Podrías ayudarte?
+D2L3,Claro que posso. Vou levar você para um lugar onde possa ficar.,Of course I can. I'll take you somewhere you can stay.,Claro que sí. Te llevaré a un lugar donde puedas quedarte.,Claro que sí. Te llevaré a un lugar donde puedas quedarte.
+D2L4,"Uau, meu amigo, isso foi rápido!","Wow, my friend, that was fast!","¡Vaya, amigo mío, eso ha sido rápido!","¡Vaya, amigo mío, eso fue rápido!"
+D2L5,"Ele poderia ficar lá na nossa vila, meu amigo, Kael!","He could stay there in our village, my friend, Kael!","¡Podría quedarse allí en nuestra aldea, amigo mío, Kael!","¡Podría quedarse allí en nuestra aldea, amigo mío, Kael!"
+D2L6,Na vila? Que ótima ideia.,In the village? What a great idea.,¿En la aldea? Qué gran idea.,¿En la aldea? Qué gran idea.
+D2L7,Como você descobriu o meu nome?,How did you find out my name?,¿Cómo has sabido mi nombre?,¿Cómo supiste mi nome?
+D2L8,Eu sei muito mais do que você imagina!,I know far more than you can imagine!,¡Sé mucho más de lo que imaginas!,¡Sé mucho más de lo que imaginas!
+D2L9,"Tá bom... A propósito, qual é o seu nome?","Okay... By the way, what's your name?","Vale... Por cierto, ¿cómo te llamas?","Okay... Por cierto, ¿cómo te llamas?"
+D2L10,"Meu nome é Robson. Robson, o Vendedor.",My name is Robson. Robson the Salesman.,Mi nombre es Robson. Robson el Vendedor.,Mi nombre es Robson. Robson el Vendedor.
+D2L11,Um vendedor? Isso pode ser muito bom.,A salesperson? That could be very good.,¿Un vendedor? Eso podría ser muy bueno.,¿Un vendedor? Eso podría ser muy bueno.
+D2L12,"Sim, mas a minha loja foi destruída.","Yes, but my store was destroyed.","Sí, pero mi tienda fue destruida.","Sí, pero mi tienda fue destruida."
+D2L13,"... Tá ... Mesmo assim, você pode ficar na nossa vila. Certo, Narrador?","... Ok ...Even so, you can stay in our village. Right, Narrator?","... Vale ... Aun así, puedes quedarte en nuestra aldea. ¿Verdad, Narrador?","... Okay ... Aun así, puedes quedarte en nuestra aldea. ¿Verdad, Narrador?"
+D2L14,"Com certeza! Inclusive, Kael, você pode ajudá-lo a reconstruir a loja dele! Existem vários baús com recursos espalhados pela floresta, mas agora, vamos para a vila!! Há! Há!","Of course! In fact, Kael, you can help him rebuild his shop! There are several chests with resources throughout the forest, but now, let's go to the village!! Ha! Ha!","¡Por supuesto! De hecho, Kael, ¡puedes ayudarle a reconstruir su tienda! Hay varios cofres com recursos por todo el bosque, pero ahora, ¡¡vamos a la aldea!! ¡Ja! ¡Ja!","¡Por supuesto! De hecho, Kael, ¡puedes ayudarlo a reconstruir su tienda! Hay varios cofres con recursos por todo el bosque, pero ahora, ¡¡vamos a la aldea!! ¡Ja! ¡Ja!"
+D3L1,"Olá, meu amigo, a sua vila é realmente muito confortável.","Hello, my friend, your village is truly very comfortable.","Hola, amigo mío, tu aldea es realmente muy cómoda.","Hola, amigo mío, tu aldea es realmente muy cómoda."
+D3L2,Você já conseguiu os recursos para eu reconstruir a minha loja?,Have you managed to get the resources for me to rebuild my shop yet?,¿Has conseguido já los recursos para que pueda reconstruir mi tienda?,¿Ya conseguiste los recursos para que pueda reconstruir mi tienda?
+D3L3,Eu preciso que você consiga 10 tábuas de madeira e 5 barras de ferro.,I need you to get 10 wood planks and 5 iron bars.,Necesito que consigas 10 tablones de madera y 5 barras de hierro.,Necesito que consigas 10 tablones de madera y 5 barras de hierro.
+D3L4A,"Muito obrigado, meu amigo! Agora eu posso reconstruir a minha loja na sua vila. Você vai gostar muito das coisas que eu tenho na loja.","Thank you so much, my friend! Now, I can rebuild my shop in your village. You are going to really like the things I have in the shop.","¡Muchas gracias, amigo mío! Ahora puedo reconstruir mi tienda en tu aldea. Te van a gustar mucho las cosas que tengo en la tienda.","¡Muchas gracias, amigo mío! Ahora puedo reconstruir mi tienda en tu aldea. Te van a gustar mucho las cosas que tengo en la tienda."
+D3L4B,Tudo bem. Você pode encontrar recursos em baús espalhados por toda a floresta. Volte aqui quando conseguir os recursos necessários.,That's alright. You can find resources in chests scattered throughout the forest. Come back here when you get the necessary resources.,No pasa nada. Puedes encontrar recursos en cofres repartidos por todo el bosque. Vuelve aquí cuando consigas los recursos necesarios.,No hay problema. Puedes encontrar recursos en cofres repartidos por todo el bosque. Vuelve aquí cuando consigas los recursos necesarios.
+AGAMEBY,Um jogo por JGminidev,A Game by JGminidev,Un juego de JGminidev,Un juego de JGminidev
+PROLOGUEF1,!#@... É você?,!#@... Is you?,!#@... ¿Eres tú?,!#@... ¿Eres tú?
+PROLOGUEF2,Um caminhão...,A truck...,Un camión...,Un camión...
+PROLOGUEF3,Mouse + amuleto = arma poderosa,Mouse + amulet = powerful weapon,Ratón + amuleto = arma poderosa,Mouse + amuleto = arma poderosa
+PROLOGUEF4,Clique esquerdo... atacar,Left click...attack,Clic izquierdo... atacar,Clic izquierdo... atacar
+PROLOGUEF5,Clique direito... habilidade?,Right click... skill?,Clic derecho... ¿habilidad?,Clic derecho... ¿habilidad?
+PROLOGUEF6,Sinergia... Funciona sem receber comandos?,Synergy... Does it work without being commanded?,Sinergia... ¿Funciona sin recibir órdenes?,Sinergia... ¿Funciona sin recibir comandos?
+PROLOGUEF7,Não sei onde estou,I don't know where I am,No sé dónde estoy,No sé dónde estoy
+PROLOGUEF8,"Está escuro, mas brilhante.","It's dark, but bright.","Está oscuro, pero brillante.","Está oscuro, pero brillante."
+PROLOGUEF9,Como...,How...,Cómo...,Cómo...
+PROLOGUEF10,Levante-se...,Get up...,Levántate...,Levántate...
+PROLOGUEF11,Volte...,Come back...,Vuelve...,Vuelve...
+EQUIPMENT,Equipamento,Equipment ,Equipamiento,Equipo
+ITENS,Itens:,Itens:,Objetos:,Ítems:
+D4L1,Quem é esse cara?,Who is this guy?,¿Quién es este chico?,¿Quién es este chico?
+D4L2,... Eu não sei.,... I don't know.,... No lo sé.,... No lo sé.
+D4L3,Ele tira notas boas na escola.,He gets good grades on school.,Saca buenas notas en el colegio.,Él saca buenas notas en la escuela.
+D4L4,Quem é essa garota? Ela é tão bonita.,Who is this girl? She's so beatiful.,¿Quién es esta chica? Es tan bonita.,¿Quién es esta chica? Es tan bonita.
+D4L5,Estou indo embora agora!,I'm leaving now!,¡Me voy ahora mismo!,¡Me voy ahora mismo!
+D4L6,Shh! Não consigo ouvir o que eles estão falando.,Shh! I can't listen what they are speaking.,¡Shh! No puedo oír lo que están hablando.,¡Shh! No puedo escuchar lo que están hablando.
+D4L7,Adeus por enquanto!,Goodbye for now!,¡Adiós por ahora!,¡Adiós por ahora!
+D4L8,"Ei, Iris! Como você está?","Hey, Iris! How are you?","¡Hola, Iris! ¿Cómo estás?","¡Hola, Iris! ¿Cómo estás?"
+D4L9,"Oi, Kael. Estou bem... Você tirou notas boas?","Hi, Kael. I'm fine... Do you get good grades?","Hola, Kael. Estoy bien... ¿Has sacado buenas notas?","Hola, Kael. Estoy bien... ¿Sacaste buenas notas?"
+D4L10,Sim. E você?,Yes. And you?,Sí. ¿Y tú?,Sí. ¿Y tú?
+D4L11,Sim.,Yes.,Sí.,Sí.
+D4L12,Você quer ir ao parque depois da escola?,Do you want to go to the park after school?,¿Quieres ir al parque después del colegio?,¿Quieres ir al parque después de la escuela?
+D4L13,Sim!,Yes!,¡Sí!,¡Sí!
+D4L14,"Kael, Iris, prestem atenção na aula, por favor.","Kael, Iris, pay atention in the class please.","Kael, Iris, prestad atención en clase, por favor.","Kael, Iris, presten atención en la clase, por favor."
+D4L15,"Desculpe, professor.","I'm sorry, teacher.","Lo siento, profesor.","Lo siento, profesor(a)."
+D4L16,... Esse sou eu? Meu nome é... Kael?,... This is me? My name is... Kael?,... ¿Este soy yo? Mi nombre es... ¿Kael?,... ¿Este soy yo? Mi nombre es... ¿Kael?
+D4L17,O que está acontecendo? O que é essa luz?! Ahhh!,What's happening? What's this light?! Ahhh!,¿Qué está pasando? ¡¿Qué es esta luz?! ¡Ahhh!,¿Qué está pasando? ¡¿Qué es esta luz?! ¡Ahhh!
+TEACHER,Professor,Teacher,Profesor,Profesor

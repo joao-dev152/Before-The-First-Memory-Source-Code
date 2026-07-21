@@ -2,12 +2,173 @@
 
 [ext_resource type="Script" uid="uid://bktndsbm8pk3v" path="res://scripts/plate.gd" id="1_1rwj6"]
 [ext_resource type="Texture2D" uid="uid://mhnr8ofubolp" path="res://assets/fantasy_ [version 2.0]/forest_/forest_ [resources].png" id="2_r1vct"]
+[ext_resource type="Texture2D" uid="uid://drwm6w81tgxh0" path="res://assets/tilemap_packed.png" id="3_r1vct"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ceqbe"]
 size = Vector2(12, 6)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2q5fk"]
 size = Vector2(12, 12)
+
+[sub_resource type="Animation" id="Animation_8o66q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("prompt:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("prompt:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 8)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("prompt-joystick:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 8)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("prompt-joystick:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="Animation" id="Animation_shrmi"]
+resource_name = "hide-prompt"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("prompt:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1e-05, 1e-05)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("prompt:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(16, -16), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("prompt-joystick:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(16, -16), Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("prompt-joystick:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="Animation" id="Animation_c151t"]
+resource_name = "show-prompt"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("prompt:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("prompt:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(16, -16)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("prompt-joystick:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(16, -16)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("prompt-joystick:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ceqbe"]
+_data = {
+&"RESET": SubResource("Animation_8o66q"),
+&"hide-prompt": SubResource("Animation_shrmi"),
+&"show-prompt": SubResource("Animation_c151t")
+}
 
 [node name="plate" type="Area2D" unique_id=1233764566]
 collision_layer = 2048
@@ -21,7 +182,7 @@ region_enabled = true
 region_rect = Rect2(16, 112, 16, 32)
 
 [node name="collision_wall" type="StaticBody2D" parent="." unique_id=1980508723]
-collision_layer = 2048
+collision_layer = 2050
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="collision_wall" unique_id=1295173829]
 position = Vector2(0, -3)
@@ -31,6 +192,26 @@ debug_color = Color(1.6744707e-10, 0.00014583016, 0.000206369, 0.41960785)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1734452225]
 position = Vector2(0, -3)
 shape = SubResource("RectangleShape2D_2q5fk")
+
+[node name="fade-prompt" type="AnimationPlayer" parent="." unique_id=1508341449]
+libraries/ = SubResource("AnimationLibrary_ceqbe")
+speed_scale = 2.0
+
+[node name="prompt" type="Sprite2D" parent="." unique_id=1236957500]
+z_index = 10
+position = Vector2(0, 8)
+scale = Vector2(1e-05, 1e-05)
+texture = ExtResource("3_r1vct")
+region_enabled = true
+region_rect = Rect2(272, 160, 16, 16)
+
+[node name="prompt-joystick" type="Sprite2D" parent="." unique_id=870629712]
+z_index = 10
+position = Vector2(0, 8)
+scale = Vector2(1e-05, 1e-05)
+texture = ExtResource("3_r1vct")
+region_enabled = true
+region_rect = Rect2(64, 0, 16, 16)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

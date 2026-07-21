@@ -14,7 +14,7 @@ config/name="Before The First Memory"
 config/version="0.5 alpha"
 config/tags=PackedStringArray("roguelike")
 run/main_scene="uid://f7x2hsdnnkgf"
-config/features=PackedStringArray("4.6", "GL Compatibility")
+config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/image="uid://lbx3uj5qtoel"
 config/icon="uid://o3vycfesnut4"
 
@@ -43,7 +43,6 @@ ControlFeedback="*uid://c4arpugacxpj2"
 ConsoleNoControl="*uid://bxvegnohal7ae"
 GlobalCanvasModulate="*uid://d0ijvrh2xg6s5"
 QuitGameOnDialog="*uid://bratu3ljfoubp"
-NPCFileManager="*uid://cogpw288nqfsl"
 
 [debug]
 
@@ -53,21 +52,32 @@ file_logging/enable_file_logging=true
 
 directories/dch_directory={
 "---": "res://data/dialogs/characters/---.dch",
-"Narrador": "res://data/dialogs/characters/Narrador.dch",
-"Narrator": "res://data/dialogs/characters/Narrator.dch"
+"Iris": "res://data/dialogs/characters/Iris.dch",
+"Kael": "res://data/dialogs/characters/Kael.dch",
+"Narrator": "res://data/dialogs/characters/Narrator.dch",
+"Robson": "res://data/dialogs/characters/Robson.dch",
+"teacher": "res://data/dialogs/characters/teacher.dch",
+"you": "res://data/dialogs/characters/you.dch"
 }
 directories/dtl_directory={
-"hallway_end-en": "res://data/dialogs/hallway_end-en.dtl",
-"hallway_end-es": "res://data/dialogs/hallway_end-es.dtl",
-"hallway_end-ptbr": "res://data/dialogs/hallway_end-ptbr.dtl"
+"First Memory": "res://data/dialogs/first-memory.dtl",
+"Robson-forest-dialogue": "res://data/dialogs/Robson-forest-dialogue.dtl",
+"forest-enter-plate": "res://data/dialogs/forest-enter-plate.dtl",
+"hallway_end": "res://data/dialogs/hallway_end.dtl",
+"house-enter": "res://data/dialogs/house-enter.dtl",
+"path-to-combat": "res://data/dialogs/path-to-combat.dtl",
+"path-to-forest": "res://data/dialogs/path-to-forest.dtl",
+"robson_village_dialogue": "res://data/dialogs/robson_village_dialogue.dtl",
+"zone-1": "res://data/dialogs/zone-1.dtl"
 }
 layout/style_directory={
-"": "res://data/dialogs/Narrator_style.tres",
-"Narrator_style": "res://data/dialogs/Narrator_style.tres"
+"": "res://data/dialogs/default-box.tres",
+"default-box": "res://data/dialogs/default-box.tres",
+"narrator": "res://data/dialogs/narrator.tres"
 }
 glossary/default_case_sensitive=true
-layout/style_list=["res://data/dialogs/Narrator_style.tres"]
-layout/default_style="res://data/dialogs/Narrator_style.tres"
+layout/style_list=["res://data/dialogs/default-box.tres", "res://data/dialogs/narrator.tres"]
+layout/default_style="res://data/dialogs/default-box.tres"
 variables={}
 extensions_folder="res://addons/dialogic_additions"
 text/letter_speed=0.01
@@ -76,11 +86,11 @@ text/text_reveal_skip_delay=0.1
 text/advance_delay=0.1
 text/autoadvance_per_character_delay=0.1
 text/autoadvance_ignored_characters_enabled=true
-animations/join_default_length=0.5
+animations/join_default_length=0.3
 animations/join_default_wait=true
-animations/leave_default_length=0.5
+animations/leave_default_length=0.3
 animations/leave_default_wait=true
-animations/cross_fade_default_length=0.5
+animations/cross_fade_default_length=0.3
 choices/autofocus_first=true
 choices/delay=0.2
 choices/reveal_delay=0
@@ -102,6 +112,13 @@ audio/channel_defaults={
 "volume": 0.0
 }
 }
+translation/enabled=true
+translation/original_locale="en"
+translation/file_mode=1
+translation/translation_folder=""
+translation/save_mode=0
+translation/add_separator=false
+audio/type_sound_bus="SFX"
 
 [display]
 
@@ -286,6 +303,10 @@ dialogic_default_action={
 
 pointing/emulate_touch_from_mouse=true
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://assets/translations/translations.en.translation", "res://assets/translations/translations.es.translation", "res://assets/translations/translations.es_MX.translation", "res://assets/translations/translations.pt_BR.translation")
+
 [layer_names]
 
 2d_physics/layer_1="player"
@@ -300,6 +321,7 @@ pointing/emulate_touch_from_mouse=true
 2d_physics/layer_10="text_trigger"
 2d_physics/layer_11="house_triggers"
 2d_physics/layer_12="plates"
+2d_physics/layer_13="npc_trigger"
 
 [my_game]
 

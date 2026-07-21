@@ -9,6 +9,8 @@ extends Control
 @onready var amulet_name: LabelTraduction = $"amulet-general/amulet name"
 @onready var amulet_type: LabelTraduction = $"amulet-general/VBoxContainer/amulet type"
 @onready var action_amulet_type: LabelTraduction = $"amulet-general/VBoxContainer/action amulet type"
+@onready var wood_counter: Label= $item_counter/VBoxContainer/wood/counter
+@onready var iron_counter: Label= $item_counter/VBoxContainer/iron/counter
 
 var is_working := false
 
@@ -18,9 +20,15 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	set_amulet_info()
+	set_item_counters()
 	if is_working:
 		Game.can_attack = false
 		Game.is_in_menu = true
+
+#faz o ajuste da quantidade de itens
+func set_item_counters():
+	wood_counter.text = "X " + str("%02d" % Game.wood)
+	iron_counter.text = "X " + str("%02d" % Game.iron)
 
 #faz o ajuste da descrição do amuleto atual
 func set_amulet_info():
@@ -39,15 +47,11 @@ func set_amulet_info():
 			return
 		
 		#prepara a descrição
-		description.portuguese_text = amulet.description_pt_br
-		description.english_text = amulet.description_en
-		description.spanish_text = amulet.description_es
+		description.text = tr(amulet.description)
 		
 		#prepara o nome do amuleto e o ícone
 		amulet_icon.texture = amulet.icon
-		amulet_name.portuguese_text = amulet.amulet_name_pt_br
-		amulet_name.english_text = amulet.amulet_name_en
-		amulet_name.spanish_text = amulet.amulet_name_es
+		amulet_name.text = tr(amulet.amulet_name)
 		
 		#prepara o tipo do amuleto
 		if amulet is ActionAmulet:
@@ -60,42 +64,28 @@ func set_amulet_info():
 #função para definir o tipo do amuleto para ação
 func set_amulet_type_action(amulet):
 	#define o texto do tipo de amuleto
-	amulet_type.portuguese_text = "Amuleto de Ação"
-	amulet_type.english_text = "Action Amulet"
-	amulet_type.spanish_text = "Amuleto de Acción"
+	amulet_type.text = tr("ACTAMULET")
 	#define o tipo do amuleto de ação
 	if amulet.action_type == Enums.ActionType.CLICK_POS:
-		action_amulet_type.portuguese_text = "Na posição do clique"
-		action_amulet_type.english_text = "Click position"
-		action_amulet_type.spanish_text = "En la posición de clic"
+		action_amulet_type.text = tr("CLICKPOS")
 	else:
-		action_amulet_type.portuguese_text = "Projétil"
-		action_amulet_type.english_text = "Projectile"
-		action_amulet_type.spanish_text = "Proyectil"
+		action_amulet_type.text = tr("PROJECTILE")
 
 #função para definir o tipo do amuleto para habilidade
 func set_amulet_type_skill():
 	#remove o texto do tipo de ação
-	action_amulet_type.portuguese_text = ""
-	action_amulet_type.english_text = ""
-	action_amulet_type.spanish_text = ""
+	action_amulet_type.text = ""
 
 	#define o texto do tipo de amuleto
-	amulet_type.portuguese_text = "Amuleto de habilidade"
-	amulet_type.english_text = "Skill amulet"
-	amulet_type.spanish_text = "Amuleto de habilidad"
+	amulet_type.text = tr("SKILLAMULET")
 
 #função para definir o tipo de amuleto para sinergia
 func set_amulet_type_synergy():
 	#remove o texto do tipo de ação
-	action_amulet_type.portuguese_text = ""
-	action_amulet_type.english_text = ""
-	action_amulet_type.spanish_text = ""
+	action_amulet_type.text = ""
 	
 	#define o texto do tipo de amuleto
-	amulet_type.portuguese_text = "Amuleto de sinergia"
-	amulet_type.english_text = "Synergy amulet"
-	amulet_type.spanish_text = "Amuleto de sinergia"
+	amulet_type.text = tr("SYNERGYAMULET")
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("open_inventory"):

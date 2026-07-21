@@ -3,7 +3,6 @@ extends Control
 @onready var start_btn: Button = $"MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/start-btn"
 @onready var menu: MarginContainer = $MarginContainer
 @onready var options: Control = $options
-@onready var language_selector: OptionButton = $"options/MarginContainer/HBoxContainer/VBoxContainer/Language-selector"
 @onready var daily_run: CheckBoxTraduction = $options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun
 @onready var continue_btn: ButtonTraduction = $"MarginContainer/MarginContainer/HBoxContainer/VBoxContainer/continue-btn"
 @onready var slot_01: ButtonTraduction = $"LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01/slot-01"
@@ -56,14 +55,6 @@ func _ready() -> void:
 	else:
 		slot_03.disabled = true
 	
-	match Options.languages:
-		Enums.Languages.PORTUGUESE:
-			language_selector.select(0)
-		Enums.Languages.ENGLISH:
-			language_selector.select(1)
-		Enums.Languages.SPANISH:
-			language_selector.select(2)
-	
 	if Options.daily_seed_enabled:
 		daily_run.button_pressed = true
 	else:
@@ -71,13 +62,14 @@ func _ready() -> void:
 
 func _on_startbtn_pressed() -> void:
 	Game.can_attack = false
+	Game.clear_progress()
 	animation_player.play("fade_out")
 
 func _on_creditsbtn_pressed() -> void:
-	pass # Replace with function body.
+	get_tree().change_scene_to_file("res://Menu/credits.tscn")
 
 func _on_config_pressed() -> void:
-	language_selector.grab_focus()
+	daily_run.grab_focus()
 	options.visible = true
 	menu.visible = false
 	load_menu.visible = false

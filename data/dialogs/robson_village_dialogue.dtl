@@ -1,0 +1,11 @@
+join Robson (default) rightmost
+join you (listening) leftmost
+Robson: D3L1
+Robson: D3L2
+Robson: D3L3
+if Game.iron >= 5 and Game.wood >= 10:
+    Robson: D3L4A
+    do Game.enable_input()
+else:
+    Robson: D3L4B
+    do Game.enable_input()

@@ -1,0 +1,28 @@
+join you (default) leftmost
+join Robson (listening) rightmost
+you (default): D2L1
+update you (listening)
+Robson (default): D2L2
+update Robson (listening)
+you (default): D2L3
+update you (listening)
+update Robson (listening)
+Narrator: D2L4
+Narrator: D2L5
+you (default): D2L6
+you (default): D2L7
+update you (listening)
+Narrator: D2L8
+you (default): D2L9
+update you (listening)
+Robson (default): D2L10
+update Robson (listening)
+you (default): D2L11
+update you (listening)
+Robson (default): D2L12
+update Robson (listening)
+you (default): D2L13
+update Robson (listening)
+update you (listening)
+Narrator: D2L14
+do Game.rescue_npc("res://NPCs/Robson.tres")

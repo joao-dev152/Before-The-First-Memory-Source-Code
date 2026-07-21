@@ -1,0 +1,16 @@
+[style name="Narrator_style"]
+\---: D1L1
+\---: D1L2
+- YES
+	\---: D1L3A
+	\---: D1L4A
+	\---: D1L5A
+	\---: D1L6A
+	\---: D1L7A
+	Narrator: D1L8A
+	do RoomManager.change()
+	[end_timeline]
+- NO
+	\---: D1L3B
+	do QuitGameOnDialog.quit()
+	[end_timeline]

@@ -1,6 +1,7 @@
 extends Node
 
-var languages : Enums.Languages = Enums.Languages.PORTUGUESE
+signal controller_changed
+
 var daily_seed_enabled := false
 var using_controler := false
 
@@ -15,12 +16,10 @@ func _ready() -> void:
 
 	var data = Savesystem.load_file_without_pass(Savesystem.config_path)
 	
-	languages = data.get("languages", Enums.Languages.PORTUGUESE)
 	daily_seed_enabled = data.get("daily_seed_enabled", false)
 
 func update_config():
 	var new_setting = {
-		"languages": languages,
 		"daily_seed_enabled": daily_seed_enabled
 	}
 	
@@ -29,6 +28,7 @@ func update_config():
 @warning_ignore("unused_parameter")
 func _on_joy_conenection_changed(device_id: int, connected: bool):
 	if connected:
+		controller_changed.emit()
 		using_controler = true
 		ControlFeedback.control_show_connect()
 		if no_controller_error:
@@ -36,6 +36,7 @@ func _on_joy_conenection_changed(device_id: int, connected: bool):
 			get_tree().paused = false
 			ConsoleNoControl.hide()
 	else:
+		controller_changed.emit()
 		using_controler = false
 		ControlFeedback.control_show_disconnect()
 		if PlatformManager.platform == Enums.Platforms.CONSOLE:
@@ -46,5 +47,6 @@ func _on_joy_conenection_changed(device_id: int, connected: bool):
 func _check_initial_controlers():
 	var controllers = Input.get_connected_joypads()
 	if controllers.size() > 0:
+		controller_changed.emit()
 		using_controler = true
 		ControlFeedback.control_show_connect()

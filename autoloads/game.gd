@@ -1,5 +1,9 @@
 extends Node
 
+signal npcs_updated
+signal entered_in_village
+
+var is_in_forest = false
 var player: Player
 var max_life := 100
 var player_life := 100
@@ -11,6 +15,9 @@ var input_enable := true
 var room_to_boss = 0
 var cleaned_rooms = 0
 var is_in_village = false
+var gold := 0
+var iron := 0
+var wood := 0
 var defeated_bosses := {}
 var recent_rooms = []
 var recent_limit = 5
@@ -26,6 +33,12 @@ var all_amulets := [
 var collected_amulets := [
 	preload("res://amulets/ActionAmulets/explosion_amulet.tres")
 ]
+
+var all_npcs := [
+	preload("res://assets/NPCs/Robson.png")
+]
+var rescued_npcs := []
+var helped_npcs := []
 
 var rng = RandomNumberGenerator.new()
 
@@ -44,6 +57,8 @@ func set_rng():
 func _process(_delta: float) -> void:
 	if player_life > max_life and not is_diyng:
 		player_life = 100
+	
+
 	
 	if not can_attack:
 		for node in get_tree().get_nodes_in_group("Attacks"):
@@ -73,14 +88,26 @@ func update_file(slot:int):
 	for amulet in collected_amulets:
 		if amulet is Amulets and amulet != null:
 			collected_paths.append(amulet.resource_path)
+	var rescued_paths := []
+	for npc in rescued_npcs:
+		if npc is NPC_resource and npc != null:
+			rescued_paths.append(npc.resource_path)
+	var helped_paths := []
+	for npc in helped_npcs:
+		if npc is NPC_resource and npc != null:
+			helped_paths.append(npc.resource_path)
 	
 	var new_file = {
 		"progress": progress,
 		"defeated_bosses": defeated_bosses,
 		"collected_amulets": collected_paths,
+		"rescued_npcs": rescued_paths,
+		"helped_npcs": helped_paths,
 		"action_path": MouseSwordControl.action_amulet.resource_path if MouseSwordControl.action_amulet != null else "",
 		"skill_path": MouseSwordControl.skill_amulet.resource_path if MouseSwordControl.skill_amulet != null else "",
-		"synergy_path": MouseSwordControl.synergy_amulet.resource_path if MouseSwordControl.synergy_amulet != null else ""
+		"synergy_path": MouseSwordControl.synergy_amulet.resource_path if MouseSwordControl.synergy_amulet != null else "",
+		"wood": wood,
+		"iron": iron
 	}
 	
 	match slot:
@@ -97,10 +124,22 @@ func load_save_file(file_path: String):
 	
 	var file = Savesystem.load_file(file_path)
 	
+	collected_amulets.clear()
+	rescued_npcs.clear()
+	helped_npcs.clear()
+	
 	progress = file.get("progress", 0)
 	for amulet in file.get("collected_amulets", ["res://amulets/ActionAmulets/explosion_amulet.tres"]):
 		if load(amulet) is Amulets:
 			collected_amulets.append(load(amulet))
+	for npc in file.get("rescued_npcs", []):
+		if load(npc) is NPC_resource:
+			rescued_npcs.append(load(npc))
+	for npc in file.get("helped_npcs", []):
+		if load(npc) is NPC_resource:
+			helped_npcs.append(load(npc))
+	wood = file.get("wood", 0)
+	iron = file.get("iron", 0)
 	defeated_bosses = file.get("defeated_bosses", [])
 	MouseSwordControl.action_amulet = load(file.get("action_path", "res://amulets/ActionAmulets/explosion_amulet.tres")) if file.get("action_path") != "" else preload("res://amulets/ActionAmulets/explosion_amulet.tres")
 	MouseSwordControl.skill_amulet = load(file.get("skill_path")) if file.get("skill_path") != "" else null
@@ -119,7 +158,7 @@ func load_save_file(file_path: String):
 			room_to_boss = randi_range(6, 9)
 		11, 12, 13, 14, 15:
 			#pós game
-			room_to_boss = randi_range(7, 15)
+			room_to_boss = randi_range(10, 15)
 	
 	is_in_village = true
 	get_tree().change_scene_to_file("res://village/village.tscn")
@@ -136,5 +175,51 @@ func calculate_progress(file_slot: int):
 	
 	var prog_ponts = file.get("progress") * 3
 	var collectable_points = file.get("collected_amulets").size()
+	var npc_points := 0
+	if file.has("rescued_npcs") and file.has("helped_npcs"):
+		npc_points = file.get("rescued_npcs", []).size() + file.get("helped_npcs").size()
 	
-	return int(prog_ponts + collectable_points)
+	return int(prog_ponts + collectable_points + npc_points)
+
+func rescue_npc(npc_path: String):
+	var npc := load(npc_path)
+	rescued_npcs.append(npc)
+	npcs_updated.emit()
+	input_enable = true
+
+func help_npc(npc_path: String):
+	var npc := load(npc_path)
+	
+	helped_npcs.append(npc)
+	npcs_updated.emit()
+	input_enable = true
+
+func to_village():
+	get_tree().change_scene_to_file("res://village/village.tscn")
+	#espera uma mudança na árvore de nós
+	await get_tree().tree_changed
+	
+	#verifica se entrou na cena da vila
+	if get_tree().root.name == "village":
+		#impedir que algo seja feito enquanto a cena não for carregada
+		if not get_tree().current_scene.is_node_ready():
+			await get_tree().current_scene.ready
+		#emite o sinal
+		entered_in_village.emit()
+
+func clear_progress():
+	progress = 0
+	is_in_forest = false
+	is_in_village = false
+	collected_amulets = [preload("res://amulets/ActionAmulets/explosion_amulet.tres")]
+	rescued_npcs.clear()
+	helped_npcs.clear()
+	room_to_boss = 0
+	gold = 0
+	iron = 0
+	wood = 0
+	defeated_bosses.clear()
+	recent_rooms.clear()
+
+func enable_input():
+	input_enable = true

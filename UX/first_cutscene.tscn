@@ -77,11 +77,9 @@ layout_mode = 2
 size_flags_vertical = 8
 theme_override_fonts/font = ExtResource("2_7yp53")
 theme_override_font_sizes/font_size = 32
+text = "FIRSTLINE"
 horizontal_alignment = 1
 script = ExtResource("1_b6i1x")
-portuguese_text = "Aonde eu tô?"
-english_text = "Where am I?"
-spanish_text = "¿Dónde estoy?"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1251130501]

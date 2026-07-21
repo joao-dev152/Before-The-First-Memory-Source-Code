@@ -29,3 +29,15 @@ enum ActionType{
 	CLICK_POS,
 	PROJECTILES
 }
+#localizações possíveis para um npc
+enum PossibleLocations{
+	VILLAGE,
+	FOREST
+}
+#tipos de placas
+enum Platetypes{
+	PLATE_WOOD,
+	PLATE_STONE1,
+	PLATE_STONE2,
+	PLATE_STONE3
+}

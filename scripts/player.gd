@@ -19,6 +19,8 @@ var _state_machine
 var _shield := preload("res://prefabs/shield.tscn")
 
 func _ready() -> void:
+	#define o player global como self]
+	Game.player = self
 	#define a state machine como o playback do animation_tree
 	_state_machine = _animation_tree["parameters/playback"]
 

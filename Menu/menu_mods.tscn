@@ -36,11 +36,9 @@ offset_bottom = 77.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("1_yn2f0")
 theme_override_font_sizes/font_size = 64
-text = "Seus Mods:"
+text = "YMODS"
+horizontal_alignment = 1
 script = ExtResource("2_tya1l")
-portuguese_text = "Seus Mods:"
-english_text = "Your Mods:"
-spanish_text = "Tus Modificaciones:"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1277575060]
@@ -77,11 +75,8 @@ size_flags_vertical = 8
 [node name="save_and_reload" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1014206432]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_yn2f0")
-text = "Salvar e recarregar"
+text = "SandR"
 script = ExtResource("4_76hbx")
-portuguese_text = "Salvar e recarregar"
-english_text = "Save and Reload"
-spanish_text = "Guardar y recargar"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="VSeparator" type="VSeparator" parent="MarginContainer/HBoxContainer" unique_id=725058985]
@@ -91,11 +86,8 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_ppg43")
 [node name="cancel" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1778507617]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_yn2f0")
-text = "Cancelar"
+text = "CANCEL"
 script = ExtResource("4_76hbx")
-portuguese_text = "Cancelar"
-english_text = "Cancel"
-spanish_text = "Cancelar"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [connection signal="pressed" from="MarginContainer/HBoxContainer/save_and_reload" to="." method="_on_save_and_reload_pressed"]

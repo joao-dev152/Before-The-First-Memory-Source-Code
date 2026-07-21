@@ -39,6 +39,7 @@ color = Color(0, 0, 0, 0.43137255)
 
 [node name="Control" type="Control" parent="." unique_id=1974077106]
 process_mode = 3
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -72,31 +73,22 @@ size_flags_vertical = 4
 layout_mode = 2
 theme = ExtResource("1_ym1l5")
 shortcut = SubResource("Shortcut_bnxpl")
-text = "Retomar"
+text = "RESUME"
 script = ExtResource("2_ie01w")
-portuguese_text = "Retomar"
-english_text = "Resume"
-spanish_text = "Reanudar"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="back-to-title-btn" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=110135266]
 layout_mode = 2
 theme = ExtResource("1_ym1l5")
-text = "Sair"
+text = "QUIT"
 script = ExtResource("2_ie01w")
-portuguese_text = "Sair"
-english_text = "Quit"
-spanish_text = "Salir"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="back-to-village" type="Button" parent="Control/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1828630491]
 layout_mode = 2
 theme = ExtResource("1_ym1l5")
-text = "Voltar à vila"
+text = "BtoV"
 script = ExtResource("2_ie01w")
-portuguese_text = "Voltar à vila"
-english_text = "Back to the village"
-spanish_text = "Regreso al pueblo"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="config" type="Button" parent="Control/MarginContainer" unique_id=582900830]
@@ -140,43 +132,18 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxEmpty_bnxpl")
 
-[node name="LanguageButton" type="OptionButton" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1487392345]
-layout_mode = 2
-selected = 0
-item_count = 3
-popup/item_0/text = "Português"
-popup/item_0/id = 0
-popup/item_1/text = "English"
-popup/item_1/id = 1
-popup/item_2/text = "Español"
-popup/item_2/id = 2
-
-[node name="HSeparator3" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=655718874]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_72ij8")
-
-[node name="HSeparator4" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1280916636]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_bnxpl")
-
 [node name="DailyRun" type="CheckBox" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=194353196]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_785i7")
-text = "Daily Run"
+text = "DAILYRUN"
 script = ExtResource("6_c61q8")
-portuguese_text = "Run Diária"
-english_text = "Daily Run"
-spanish_text = "Ejecución diaria"
 metadata/_custom_type_script = "uid://bolw450yoaetq"
 
 [node name="LabelTraduction" type="Label" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=728962609]
 layout_mode = 2
 theme_override_font_sizes/font_size = 10
-text = "Ative para obter melhor desempenho em speedruns"
+text = "DAILYRDESCRIPTION"
 script = ExtResource("7_c61q8")
-portuguese_text = "Ative para obter melhor desempenho em speedruns"
-english_text = "Enable for better performance in speedruns"
-spanish_text = "Habilitar para un mejor rendimiento en speedruns"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="options/MarginContainer" unique_id=2128859609]
@@ -194,6 +161,5 @@ icon = ExtResource("4_yifk1")
 [connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/back-to-title-btn" to="Control" method="_on_backtotitlebtn_pressed"]
 [connection signal="pressed" from="Control/MarginContainer/HBoxContainer/VBoxContainer/back-to-village" to="Control" method="_on_backtovillage_pressed"]
 [connection signal="pressed" from="Control/MarginContainer/config" to="Control" method="_on_config_pressed"]
-[connection signal="item_selected" from="options/MarginContainer/HBoxContainer/VBoxContainer/LanguageButton" to="Control" method="_on_option_button_item_selected"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun" to="Control" method="_on_daily_run_pressed"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer2/quit-cfg" to="Control" method="_on_quitcfg_pressed"]

@@ -1,0 +1,417 @@
+[gd_scene format=3 uid="uid://dwqqltw4grya0"]
+
+[ext_resource type="Script" uid="uid://dkts821ffybl" path="res://memory.gd" id="1_kh0cx"]
+
+[sub_resource type="Gradient" id="Gradient_kh0cx"]
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_1m6u6"]
+gradient = SubResource("Gradient_kh0cx")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fx0hl"]
+particle_flag_disable_z = true
+gravity = Vector3(0, -98, 0)
+tangential_accel_min = -50.0
+tangential_accel_max = 49.999996
+damping_min = 27.781002
+damping_max = 80.0
+scale_min = 0.0
+scale_max = 15.82
+color_ramp = SubResource("GradientTexture1D_1m6u6")
+
+[node name="Control" type="Control" unique_id=1799287815]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kh0cx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1725448731]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.13333334, 0.1254902, 0.20392157, 1)
+
+[node name="particles" type="Node" parent="." unique_id=1960091365]
+
+[node name="0" type="GPUParticles2D" parent="particles" unique_id=481754545]
+position = Vector2(643, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="1" type="GPUParticles2D" parent="particles" unique_id=898695688]
+position = Vector2(658, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="2" type="GPUParticles2D" parent="particles" unique_id=1647631414]
+position = Vector2(625, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="3" type="GPUParticles2D" parent="particles" unique_id=283248286]
+position = Vector2(692, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="4" type="GPUParticles2D" parent="particles" unique_id=280059246]
+position = Vector2(707, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="5" type="GPUParticles2D" parent="particles" unique_id=1836200321]
+position = Vector2(674, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="6" type="GPUParticles2D" parent="particles" unique_id=14068109]
+position = Vector2(596, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="7" type="GPUParticles2D" parent="particles" unique_id=1233870084]
+position = Vector2(611, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="8" type="GPUParticles2D" parent="particles" unique_id=629282349]
+position = Vector2(578, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="9" type="GPUParticles2D" parent="particles" unique_id=422125301]
+position = Vector2(782, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="10" type="GPUParticles2D" parent="particles" unique_id=920552702]
+position = Vector2(797, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="11" type="GPUParticles2D" parent="particles" unique_id=781717175]
+position = Vector2(764, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="12" type="GPUParticles2D" parent="particles" unique_id=31913058]
+position = Vector2(831, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="13" type="GPUParticles2D" parent="particles" unique_id=137822821]
+position = Vector2(846, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="14" type="GPUParticles2D" parent="particles" unique_id=806404208]
+position = Vector2(813, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="15" type="GPUParticles2D" parent="particles" unique_id=608304370]
+position = Vector2(735, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="16" type="GPUParticles2D" parent="particles" unique_id=837993460]
+position = Vector2(750, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="17" type="GPUParticles2D" parent="particles" unique_id=1579876758]
+position = Vector2(717, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="18" type="GPUParticles2D" parent="particles" unique_id=1943283534]
+position = Vector2(499, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="19" type="GPUParticles2D" parent="particles" unique_id=2058234751]
+position = Vector2(514, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="20" type="GPUParticles2D" parent="particles" unique_id=1431549346]
+position = Vector2(481, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="21" type="GPUParticles2D" parent="particles" unique_id=1538847072]
+position = Vector2(548, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="22" type="GPUParticles2D" parent="particles" unique_id=1946160947]
+position = Vector2(563, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="23" type="GPUParticles2D" parent="particles" unique_id=1998163298]
+position = Vector2(530, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="24" type="GPUParticles2D" parent="particles" unique_id=143695886]
+position = Vector2(452, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="25" type="GPUParticles2D" parent="particles" unique_id=1998237945]
+position = Vector2(467, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="26" type="GPUParticles2D" parent="particles" unique_id=800327049]
+position = Vector2(434, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="27" type="GPUParticles2D" parent="particles" unique_id=648674962]
+position = Vector2(930, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="28" type="GPUParticles2D" parent="particles" unique_id=151522028]
+position = Vector2(945, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="29" type="GPUParticles2D" parent="particles" unique_id=1710876504]
+position = Vector2(912, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="30" type="GPUParticles2D" parent="particles" unique_id=760345430]
+position = Vector2(979, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="31" type="GPUParticles2D" parent="particles" unique_id=97782204]
+position = Vector2(994, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="32" type="GPUParticles2D" parent="particles" unique_id=265507522]
+position = Vector2(961, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="33" type="GPUParticles2D" parent="particles" unique_id=225802797]
+position = Vector2(883, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="34" type="GPUParticles2D" parent="particles" unique_id=985768684]
+position = Vector2(898, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="35" type="GPUParticles2D" parent="particles" unique_id=1422040921]
+position = Vector2(865, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="36" type="GPUParticles2D" parent="particles" unique_id=185907990]
+position = Vector2(344, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="37" type="GPUParticles2D" parent="particles" unique_id=192145950]
+position = Vector2(359, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="38" type="GPUParticles2D" parent="particles" unique_id=970672192]
+position = Vector2(326, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="39" type="GPUParticles2D" parent="particles" unique_id=1189320523]
+position = Vector2(393, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="40" type="GPUParticles2D" parent="particles" unique_id=224829588]
+position = Vector2(408, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="41" type="GPUParticles2D" parent="particles" unique_id=647763212]
+position = Vector2(375, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="42" type="GPUParticles2D" parent="particles" unique_id=817468351]
+position = Vector2(297, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="43" type="GPUParticles2D" parent="particles" unique_id=1239135974]
+position = Vector2(312, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="44" type="GPUParticles2D" parent="particles" unique_id=1478595072]
+position = Vector2(279, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="45" type="GPUParticles2D" parent="particles" unique_id=1193532890]
+position = Vector2(1090, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="46" type="GPUParticles2D" parent="particles" unique_id=1765157328]
+position = Vector2(1105, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="47" type="GPUParticles2D" parent="particles" unique_id=1770109132]
+position = Vector2(1072, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="48" type="GPUParticles2D" parent="particles" unique_id=889647278]
+position = Vector2(1139, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="49" type="GPUParticles2D" parent="particles" unique_id=332840931]
+position = Vector2(1154, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="50" type="GPUParticles2D" parent="particles" unique_id=1366918243]
+position = Vector2(1121, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="51" type="GPUParticles2D" parent="particles" unique_id=450254125]
+position = Vector2(1043, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="52" type="GPUParticles2D" parent="particles" unique_id=1007805921]
+position = Vector2(1058, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="53" type="GPUParticles2D" parent="particles" unique_id=2077023349]
+position = Vector2(1025, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="54" type="GPUParticles2D" parent="particles" unique_id=347152465]
+position = Vector2(187, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="55" type="GPUParticles2D" parent="particles" unique_id=2051917009]
+position = Vector2(202, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="56" type="GPUParticles2D" parent="particles" unique_id=1654297686]
+position = Vector2(169, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="57" type="GPUParticles2D" parent="particles" unique_id=983444350]
+position = Vector2(236, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="58" type="GPUParticles2D" parent="particles" unique_id=459697911]
+position = Vector2(251, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="59" type="GPUParticles2D" parent="particles" unique_id=752848156]
+position = Vector2(218, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="60" type="GPUParticles2D" parent="particles" unique_id=1995345885]
+position = Vector2(140, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="61" type="GPUParticles2D" parent="particles" unique_id=1788658083]
+position = Vector2(155, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")
+
+[node name="62" type="GPUParticles2D" parent="particles" unique_id=1073225860]
+position = Vector2(122, 803)
+amount = 4
+lifetime = 7.699999999999999
+process_material = SubResource("ParticleProcessMaterial_fx0hl")

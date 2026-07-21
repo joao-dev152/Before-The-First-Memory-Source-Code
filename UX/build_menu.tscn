@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://pb1r0g2slyb3" path="res://assets/UI/UI_Flat_Frame01a.png" id="1_5oslu"]
 [ext_resource type="Script" uid="uid://dfq277iu4vcd4" path="res://scripts/inventory.gd" id="1_icm5y"]
+[ext_resource type="Script" uid="uid://cn6he6pr6pfnx" path="res://scripts/build-menu-manager.gd" id="1_m4r8l"]
+[ext_resource type="Texture2D" uid="uid://drwm6w81tgxh0" path="res://assets/tilemap_packed.png" id="1_rf6p8"]
 [ext_resource type="Texture2D" uid="uid://csek3irbnbr3n" path="res://assets/UI/UI_Flat_Banner02a.png" id="2_cxorc"]
 [ext_resource type="Texture2D" uid="uid://b5x5ggri31pfa" path="res://assets/extra icons/variable.png" id="2_sxtrk"]
 [ext_resource type="FontFile" uid="uid://lwxvk0rx6ijs" path="res://assets/at01.ttf" id="3_brc0a"]
@@ -19,6 +21,11 @@
 [ext_resource type="Script" uid="uid://bq3khrtf4w2c0" path="res://classes/build-slot-button.gd" id="15_s41nd"]
 [ext_resource type="Resource" uid="uid://b4rf3l1q1ot0b" path="res://amulets/SkillAmulets/memory-shield.tres" id="15_tdyfb"]
 [ext_resource type="Resource" uid="uid://dtme6sonso2jl" path="res://amulets/SinergyAmulets/lost_ice.tres" id="17_pm2p4"]
+[ext_resource type="Texture2D" uid="uid://cxre36jlleex6" path="res://assets/spritesheet_16x16.png" id="22_fu7yp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4r8l"]
+atlas = ExtResource("1_rf6p8")
+region = Rect2(96, 0, 16, 16)
 
 [sub_resource type="InputEventAction" id="InputEventAction_s41nd"]
 action = &"open_inventory"
@@ -30,6 +37,14 @@ events = [SubResource("InputEventAction_s41nd")]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s41nd"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxvnt"]
+atlas = ExtResource("22_fu7yp")
+region = Rect2(208, 336, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujg0p"]
+atlas = ExtResource("22_fu7yp")
+region = Rect2(32, 192, 16, 16)
+
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_tdyfb"]
 thickness = 2
 
@@ -38,6 +53,35 @@ thickness = 2
 vertical = true
 
 [node name="build-menu" type="CanvasLayer" unique_id=2083953788]
+script = ExtResource("1_m4r8l")
+
+[node name="prompt" type="MarginContainer" parent="." unique_id=805328922]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="prompt" unique_id=42317916]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="TextureRect" type="TextureRect" parent="prompt/HBoxContainer" unique_id=646274124]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = SubResource("AtlasTexture_m4r8l")
+
+[node name="LabelTraduction" type="Label" parent="prompt/HBoxContainer" unique_id=700693825]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_n7y8o")
+text = "open inventory"
+script = ExtResource("4_sxtrk")
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="Control" type="Control" parent="." unique_id=461583531]
 layout_mode = 3
@@ -104,12 +148,10 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("3_brc0a")
 theme_override_font_sizes/font_size = 48
+text = "EQUIPMENT"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_sxtrk")
-portuguese_text = "Equipamento"
-english_text = "Equipment"
-spanish_text = "Equipo"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="Labels" type="Control" parent="Control" unique_id=686935748]
@@ -130,13 +172,10 @@ offset_bottom = 439.0
 theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("9_n7y8o")
 theme_override_font_sizes/font_size = 16
-text = "Ações:"
+text = "Actions:"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_sxtrk")
-portuguese_text = "Ações:"
-english_text = "Actions:"
-spanish_text = "acciones:"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="HabilityLabel" type="Label" parent="Control/Labels" unique_id=1220741463]
@@ -148,13 +187,10 @@ offset_bottom = 439.0
 theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("9_n7y8o")
 theme_override_font_sizes/font_size = 16
-text = "Habilidades:"
+text = "Skills"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_sxtrk")
-portuguese_text = "Habilidades:"
-english_text = "Skills"
-spanish_text = "Habilidades"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="SinergyLabel" type="Label" parent="Control/Labels" unique_id=1143798806]
@@ -166,13 +202,10 @@ offset_bottom = 439.0
 theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("9_n7y8o")
 theme_override_font_sizes/font_size = 16
-text = "Sinergias:"
+text = "Synergies:"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_sxtrk")
-portuguese_text = "Sinergias:"
-english_text = "Synergies:"
-spanish_text = "Sinergias"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="LabelTraduction" type="Label" parent="Control/Labels" unique_id=2128404696]
@@ -184,11 +217,8 @@ offset_bottom = 462.0
 theme_override_constants/outline_size = 4
 theme_override_fonts/font = ExtResource("9_n7y8o")
 theme_override_font_sizes/font_size = 16
-text = "Artefatos Ativos"
+text = "Active Artifacts"
 script = ExtResource("4_sxtrk")
-portuguese_text = "Artefatos Ativos"
-english_text = "Active Artifacts"
-spanish_text = "Artefactos activos"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="quit-holder" type="MarginContainer" parent="Control" unique_id=1011215399]
@@ -605,9 +635,6 @@ theme_override_fonts/font = ExtResource("9_n7y8o")
 horizontal_alignment = 1
 vertical_alignment = 2
 script = ExtResource("4_sxtrk")
-portuguese_text = "Descrição:"
-english_text = "Description:"
-spanish_text = "Descripción:"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="Description" type="Label" parent="Control/amulet-description" unique_id=130010967]
@@ -674,6 +701,63 @@ theme_override_fonts/font = ExtResource("9_n7y8o")
 horizontal_alignment = 1
 script = ExtResource("4_sxtrk")
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="item_counter" type="MarginContainer" parent="Control" unique_id=86814221]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -384.0
+offset_right = -40.0
+offset_bottom = -264.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/item_counter" unique_id=1665803334]
+layout_mode = 2
+
+[node name="LabelTraduction" type="Label" parent="Control/item_counter/VBoxContainer" unique_id=91495769]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("9_n7y8o")
+text = "ITENS"
+horizontal_alignment = 2
+script = ExtResource("4_sxtrk")
+metadata/_custom_type_script = "uid://c3ay25rn33ovp"
+
+[node name="wood" type="HBoxContainer" parent="Control/item_counter/VBoxContainer" unique_id=795567715]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="TextureRect" type="TextureRect" parent="Control/item_counter/VBoxContainer/wood" unique_id=1119136704]
+layout_mode = 2
+texture = SubResource("AtlasTexture_dxvnt")
+
+[node name="counter" type="Label" parent="Control/item_counter/VBoxContainer/wood" unique_id=2016099302]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("9_n7y8o")
+text = "X 00"
+
+[node name="iron" type="HBoxContainer" parent="Control/item_counter/VBoxContainer" unique_id=871274306]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="TextureRect" type="TextureRect" parent="Control/item_counter/VBoxContainer/iron" unique_id=459704554]
+layout_mode = 2
+texture = SubResource("AtlasTexture_ujg0p")
+
+[node name="counter" type="Label" parent="Control/item_counter/VBoxContainer/iron" unique_id=941818730]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("9_n7y8o")
+text = "X 00"
 
 [node name="HSeparator" type="HSeparator" parent="Control" unique_id=564394627]
 layout_mode = 1

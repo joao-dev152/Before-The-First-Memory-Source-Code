@@ -575,11 +575,8 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_2ei4j")
 [node name="start-btn" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=865678712]
 layout_mode = 2
 theme = ExtResource("3_xijtx")
-text = "Novo Jogo"
+text = "NEWGAME"
 script = ExtResource("5_bmgog")
-portuguese_text = "Novo Jogo"
-english_text = "New Game"
-spanish_text = "Nuevo Juego"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="HSeparator7" type="HSeparator" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=78269059]
@@ -594,11 +591,8 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_2ei4j")
 layout_mode = 2
 theme = ExtResource("3_xijtx")
 disabled = true
-text = "Continuar"
+text = "CONTINUE"
 script = ExtResource("5_bmgog")
-portuguese_text = "Continuar"
-english_text = "Continue"
-spanish_text = "Continuar"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="HSeparator9" type="HSeparator" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1303695768]
@@ -612,11 +606,8 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_2ei4j")
 [node name="credits-btn" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=110651448]
 layout_mode = 2
 theme = ExtResource("3_xijtx")
-text = "Créditos"
+text = "CREDITS-BTN"
 script = ExtResource("5_bmgog")
-portuguese_text = "Créditos"
-english_text = "Credits"
-spanish_text = "Créditos"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="config" type="Button" parent="MarginContainer/MarginContainer" unique_id=1762016653]
@@ -707,11 +698,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("13_d2bdk")
-text = "Slot 01"
+text = "SLOT1"
 script = ExtResource("5_bmgog")
-portuguese_text = "Slot 01"
-english_text = "Slot 01"
-spanish_text = "Slot 01"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="Label1" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel01" unique_id=1442244131]
@@ -739,10 +727,8 @@ offset_top = -23.0
 grow_horizontal = 0
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("8_dq8gj")
+text = "E-SLOT"
 script = ExtResource("10_yhj8i")
-portuguese_text = "Slot Vazio"
-english_text = "Empty Slot"
-spanish_text = "Ranura vacía"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="HSeparator3" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=828430648]
@@ -762,11 +748,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("13_d2bdk")
-text = "Slot 02"
+text = "SLOT2"
 script = ExtResource("5_bmgog")
-portuguese_text = "Slot 02"
-english_text = "Slot 02"
-spanish_text = "Slot 02"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="Label2" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02" unique_id=140983249]
@@ -794,10 +777,8 @@ offset_top = -23.0
 grow_horizontal = 0
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("8_dq8gj")
+text = "E-SLOT"
 script = ExtResource("10_yhj8i")
-portuguese_text = "Slot Vazio"
-english_text = "Empty Slot"
-spanish_text = "Ranura vacía"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="HSeparator4" type="HSeparator" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer" unique_id=246898445]
@@ -817,11 +798,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("13_d2bdk")
-text = "Slot 03"
+text = "SLOT3"
 script = ExtResource("5_bmgog")
-portuguese_text = "Slot 03"
-english_text = "Slot 03"
-spanish_text = "Slot 03"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="Label3" type="Label" parent="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03" unique_id=971382205]
@@ -849,10 +827,8 @@ offset_top = -23.0
 grow_horizontal = 0
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("8_dq8gj")
+text = "E-SLOT"
 script = ExtResource("10_yhj8i")
-portuguese_text = "Slot Vazio"
-english_text = "Empty Slot"
-spanish_text = "Ranura vacía"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="cancel" type="Button" parent="LoadMenu/MarginContainer" unique_id=619125647]
@@ -863,6 +839,7 @@ shortcut = SubResource("Shortcut_7ki6o")
 icon = ExtResource("7_ieuy6")
 
 [node name="options" type="Control" parent="." unique_id=283530498]
+visible = false
 z_index = 1
 layout_mode = 1
 anchors_preset = 15
@@ -906,45 +883,18 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_ieuy6")
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxEmpty_bmgog")
 
-[node name="Language-selector" type="OptionButton" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=662454432]
-layout_mode = 2
-size_flags_horizontal = 0
-alignment = 1
-selected = 0
-item_count = 3
-popup/item_0/text = "Português"
-popup/item_0/id = 0
-popup/item_1/text = "English"
-popup/item_1/id = 1
-popup/item_2/text = "Español"
-popup/item_2/id = 2
-
-[node name="HSeparator3" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1746147952]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_ieuy6")
-
-[node name="HSeparator4" type="HSeparator" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1312148598]
-layout_mode = 2
-theme_override_styles/separator = SubResource("StyleBoxEmpty_bmgog")
-
 [node name="DailyRun" type="CheckBox" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=2011349884]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("8_dq8gj")
-text = "Daily Run"
+text = "DAILYRUN"
 script = ExtResource("8_tekb3")
-portuguese_text = "Run Diária"
-english_text = "Daily Run"
-spanish_text = "Ejecución diaria"
 metadata/_custom_type_script = "uid://bolw450yoaetq"
 
 [node name="LabelTraduction" type="Label" parent="options/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1198783696]
 layout_mode = 2
 theme_override_font_sizes/font_size = 10
-text = "Ative para obter melhor desempenho em speedruns"
+text = "DAILYRDESCRIPTION"
 script = ExtResource("10_yhj8i")
-portuguese_text = "Ative para obter melhor desempenho em speedruns"
-english_text = "Enable for better performance in speedruns"
-spanish_text = "Habilitar para un mejor rendimiento en speedruns"
 metadata/_custom_type_script = "uid://c3ay25rn33ovp"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="options/MarginContainer" unique_id=1620674257]
@@ -963,11 +913,8 @@ layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 8
 theme_override_fonts/font = ExtResource("8_dq8gj")
-text = "Ir para o gerenciador de mods"
+text = "GOTOMM"
 script = ExtResource("5_bmgog")
-portuguese_text = "Ir para o gerenciador de mods"
-english_text = "Go to the mod manager"
-spanish_text = "Ve al administrador de mods"
 metadata/_custom_type_script = "uid://dv7eqsh3xa7k0"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2118783275]
@@ -1004,7 +951,6 @@ autoplay = &"fade_in"
 [connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel02/slot-02" to="." method="_on_02_slot_pressed"]
 [connection signal="pressed" from="LoadMenu/MarginContainer/HBoxContainer/VBoxContainer/Panel03/slot-03" to="." method="_on_03_slot_pressed"]
 [connection signal="pressed" from="LoadMenu/MarginContainer/cancel" to="." method="_on_cancel_pressed"]
-[connection signal="item_selected" from="options/MarginContainer/HBoxContainer/VBoxContainer/Language-selector" to="." method="_on_option_button_item_selected"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer/VBoxContainer/DailyRun" to="." method="_on_daily_run_pressed"]
 [connection signal="pressed" from="options/MarginContainer/HBoxContainer2/quit-cfg" to="." method="_on_quitcfg_pressed"]
 [connection signal="pressed" from="options/MarginContainer/ButtonTraduction" to="." method="_on_button_traduction_pressed"]

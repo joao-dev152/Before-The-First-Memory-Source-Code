@@ -8,11 +8,7 @@
 script = ExtResource("1_picg4")
 action_scene = ExtResource("1_7y2dg")
 icon = ExtResource("1_tbul4")
-description_pt_br = "Este amuleto cria uma explosão de baixo dano, mas sendo muito útil para o começo."
-description_en = "This amulet creates a low-damage explosion, but it's very useful for the beginning."
-description_es = "Este amuleto crea una explosión de bajo daño, pero es muy útil al principio."
+description = "explosion-desc"
 id = "explosion"
-amulet_name_pt_br = "Explosão"
-amulet_name_en = "Explosion"
-amulet_name_es = "Explosión"
+amulet_name = "explosion"
 metadata/_custom_type_script = "uid://bl8b5pp1dsow3"

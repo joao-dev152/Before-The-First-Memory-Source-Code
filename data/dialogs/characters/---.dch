@@ -5,16 +5,16 @@
 &"color": Color(1, 1, 1, 1),
 &"custom_info": {
 "prefix": "",
-"sound_mood_default": "",
+"sound_mood_default": "Mood 1",
 "sound_moods": {},
-"style": "",
+"style": "narrator",
 "suffix": ""
 },
 &"default_portrait": "",
 &"description": "mistery characters",
-&"display_name": "???",
+&"display_name": "---",
 &"mirror": false,
-&"nicknames": ["???"],
+&"nicknames": ["---"],
 &"offset": Vector2(0, 0),
 &"portraits": {},
 &"scale": 1.0
